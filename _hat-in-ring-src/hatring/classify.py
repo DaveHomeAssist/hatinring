@@ -33,7 +33,7 @@ RULES: list[tuple[str, re.Pattern]] = [
     # the spurious ruledOut when softConsidering also fired (M1). The (2028 )? slot lets
     # "open to a 2028 run" match (M5).
     ("softConsidering", re.compile(r"\b(not?(t)? ruling (it )?out|won'?t rule (it )?out|would(n'?t)? rule (it )?out|refuses? to rule (it )?out|can'?t rule (it|anything|that) out|never say never|nothing off the table|leaves? (the )?door open|open to (a |the )?(2028 )?(presidential )?(run|bid|idea|campaign)|hasn'?t ruled out|doesn'?t rule out|keeping (his|her|their) name|keeps? (his|her|their) options)\b", re.I)),
-    ("ruledOut", re.compile(r"\b(not running|won'?t run|rules? out|ruled out|no plans to run|will not (run|seek)|takes? (himself|herself) out|bows? out|not seeking)\b", re.I)),
+    ("ruledOut", re.compile(r"\b(not running|won'?t run|rules? out|ruled out|no plans to run|will not (run|seek)|takes? (himself|herself) out|bows? out|not seeking|definitely not|shoots? down)\b", re.I)),
 ]
 
 # Hedged / second-hand paraphrase markers: a "considering" signal wrapped in these
@@ -50,6 +50,79 @@ BEHAVIOUR: list[tuple[str, re.Pattern]] = [
     ("staffing", re.compile(r"\b(hires?|campaign manager|chief strategist|consultants?|staffs? up|adds? (a |an )?(veteran|operative))\b", re.I)),
     ("mediaBlitz", re.compile(r"\b(Sunday show|podcast|book tour|memoir|media (tour|blitz)|sit-down interview)\b", re.I)),
 ]
+
+# ---- escalation guard (2026-10-19) ------------------------------------------
+# A keyword hit is not a fact. "if he launches a presidential campaign",
+# "may have launched his campaign", "suggests Cruz announce a bid" and "jokes
+# check if I relapsed if he ever announces a run" all tripped `declared` and put
+# five non-candidates on the live board as Declared. Two layers now apply:
+#   1. CONDITIONAL: an escalation phrase inside a clause that is hedged,
+#      conditional, hypothetical or a question does not count. declared /
+#      exploratory are dropped; consideringQuote is demoted to softConsidering.
+#   2. NEGATION: if the item also carries an explicit denial ("not running",
+#      "won't run", "rules out", "definitely not", "shoots down"), every
+#      escalation key is dropped; the denial itself still goes to human review.
+# Trust gating (merge.apply_news) is the third layer: even an unhedged
+# declared/exploratory only reaches the board from a TRUSTED_SOURCES outlet,
+# the candidate's own official domain, the FEC, or a human-confirmed review.
+ESCALATION_KEYS = ("declared", "exploratory")
+CONDITIONAL = re.compile(
+    r"\b(if|whether|unless|may|might|could|would|should|ever|considering|"
+    r"weighing|mulling|eyeing|expected to|likely|poised to|set to|ready to|"
+    r"plans? to|preparing to|urges?|urged|suggests?|suggested|calls? (on|for)|"
+    r"pushes|wants? (him|her|them) to|before|when will|will (he|she|they)|"
+    r"is (he|she)|opinion)\b", re.I)
+_CLAUSE_BREAK = re.compile(r"[.!;:|\u2014\u2013]|\s-\s")
+_CLAUSE_WINDOW = 90
+
+
+def _clause_around(text: str, start: int, end: int) -> tuple[str, str]:
+    """(text before the match, text after it) limited to the same clause."""
+    lo = max(0, start - _CLAUSE_WINDOW)
+    before = text[lo:start]
+    cuts = list(_CLAUSE_BREAK.finditer(before))
+    if cuts:
+        before = before[cuts[-1].end():]
+    after = text[end:end + _CLAUSE_WINDOW]
+    m = _CLAUSE_BREAK.search(after)
+    if m:
+        after = after[:m.start()]
+    return before, after
+
+
+def unconditional_hit(rx: re.Pattern, text: str) -> bool:
+    """True if `rx` matches at least once OUTSIDE a conditional/hedged/question
+    clause. 'if he launches a campaign' -> False; 'X launches campaign' -> True."""
+    for m in rx.finditer(text):
+        before, after = _clause_around(text, m.start(), m.end())
+        if CONDITIONAL.search(before) or "?" in after or "?" in m.group(0):
+            continue
+        return True
+    return False
+
+
+# Outlets / channels allowed to put a Declared or Exploratory status on the
+# live board without a human. Matched on the item's source display name or
+# its URL host. Anything else is routed to the review queue (kind=escalation).
+TRUSTED_SOURCES = {
+    "Associated Press", "AP News", "AP", "Reuters", "The New York Times",
+    "New York Times", "The Washington Post", "Washington Post", "Politico",
+    "POLITICO", "FEC",
+}
+TRUSTED_DOMAINS = ("apnews.com", "reuters.com", "nytimes.com",
+                   "washingtonpost.com", "politico.com", "fec.gov")
+
+
+def is_trusted(source: str, url: str, official_domains=()) -> bool:
+    """Allowlisted outlet, the FEC, or the candidate's own official domain."""
+    if (source or "").strip() in TRUSTED_SOURCES:
+        return True
+    host = re.sub(r"^https?://", "", (url or "").lower()).split("/")[0].split(":")[0]
+    if host.startswith("www."):
+        host = host[4:]
+    doms = tuple(TRUSTED_DOMAINS) + tuple(d.lower().lstrip(".") for d in (official_domains or ()))
+    return any(host == d or host.endswith("." + d) for d in doms)
+
 
 STRENGTH = {"declared": 5, "exploratory": 4, "consideringQuote": 3,
             "ruledOut": 3, "softConsidering": 2}
@@ -92,6 +165,7 @@ class Classified:
     quote: str = ""
     matched_alias: str | None = None
     discovery: bool = False           # True -> name not on watchlist
+    trusted: bool = False             # allowlisted source -> may escalate (see is_trusted)
     tags: list[str] = field(default_factory=list)
     states: list[str] = field(default_factory=list)   # early-state codes (IA/NH/SC/NV)
 
@@ -146,8 +220,13 @@ def classify_item(item, watchlist: list[dict]) -> Classified | None:
         return None
     keys: list[str] = []
     for key, rx in RULES:
-        if rx.search(text):
-            keys.append(key)
+        if not rx.search(text):
+            continue
+        if key in ESCALATION_KEYS and not unconditional_hit(rx, text):
+            continue                                # "if he launches a campaign"
+        if key == "consideringQuote" and not unconditional_hit(rx, text):
+            key = "softConsidering"                 # "may consider a 2028 run"
+        keys.append(key)
     for key, rx in BEHAVIOUR:
         if rx.search(text):
             keys.append(key)
@@ -161,6 +240,14 @@ def classify_item(item, watchlist: list[dict]) -> Classified | None:
     # on-record quote — demote it from consideringQuote (tier 3) to softConsidering.
     if "consideringQuote" in keys and HEDGE.search(text):
         keys = ["softConsidering" if k == "consideringQuote" else k for k in keys]
+    # Negation: an explicit denial anywhere in the item cancels every escalation
+    # ("will not run ... if Harris enters the race", "definitely not running").
+    # Evaluated BEFORE M1 so an open "won't rule out" (softConsidering) is not
+    # mistaken for a denial: those phrases are blanked first.
+    ruled_rx = dict(RULES)["ruledOut"]
+    soft_rx = dict(RULES)["softConsidering"]
+    if ruled_rx.search(soft_rx.sub(" ", text)):
+        keys = [k for k in keys if k not in ESCALATION_KEYS and k != "consideringQuote"]
     keys = list(dict.fromkeys(keys))                # dedup, preserve order
     if not keys:
         return None                                 # no political signal -> drop
@@ -172,6 +259,8 @@ def classify_item(item, watchlist: list[dict]) -> Classified | None:
     confidence = _min_conf(item.confidence_ceiling, sig_conf)
 
     pid, alias = _match_person(text, watchlist)
+    official = next((w.get("official_domains") or [] for w in watchlist if w.get("id") == pid), [])
+    trusted = is_trusted(item.source, item.url, official)
     # Parody/satire never auto-applies to the live board: force it to review
     # (discovery) and cap confidence to Noise, even for a matched watchlist person.
     satire = bool(_SATIRE_RX.search(text)) or item.source in _SATIRE_SOURCES
@@ -191,6 +280,7 @@ def classify_item(item, watchlist: list[dict]) -> Classified | None:
         headline=item.title.strip(),
         url=item.url, source=item.source, date=item.published,
         matched_alias=alias, discovery=(pid is None) or satire,
+        trusted=trusted and not satire,
         tags=[item.source] if item.source else [],
         states=states,
     )

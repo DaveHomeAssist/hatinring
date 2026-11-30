@@ -33,12 +33,14 @@ TODAY = date(2026, 6, 12)
 # helpers
 # --------------------------------------------------------------------------- #
 def news(pid, keys, headline, *, quote="", date_="2026-06-10",
-         discovery=False, url=None, name=None):
+         discovery=False, url=None, name=None, trusted=True):
+    # source is AP News (allowlisted), so the default mirrors classify.is_trusted.
     return Classified(
         person_id=pid, name_guess=name or pid or "Someone", keys=list(keys),
         confidence="High", headline=headline,
         url=url or ("http://example/" + headline.replace(" ", "_")),
         source="AP News", date=date_, quote=quote, discovery=discovery,
+        trusted=trusted,
     )
 
 

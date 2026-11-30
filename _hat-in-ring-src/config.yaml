@@ -55,6 +55,8 @@ feeds:
 #   id       : must match the dataset record id (data/seed.json)
 #   aliases  : strings to look for in headlines (first is the query term)
 #   fec_ids  : FEC candidate ids, once a person files (enables exact matching)
+#   official_domains : the candidate's own site(s); a launch announced there is
+#              a trusted source for Declared (see classify.is_trusted)
 # Records in the dataset but absent here are auto-watched by full name.
 watchlist:
   - {id: newsom,    name: Gavin Newsom,            aliases: ["Gavin Newsom", "Newsom"]}
@@ -77,3 +79,10 @@ watchlist:
   - {id: paul,      name: Rand Paul,               aliases: ["Rand Paul"]}
   - {id: gabbard,   name: Tulsi Gabbard,           aliases: ["Tulsi Gabbard", "Gabbard"]}
   - {id: moore,     name: Wes Moore,               aliases: ["Wes Moore"]}
+  - {id: greaney,   name: Dan Greaney,             aliases: ["Dan Greaney", "Greaney"], fec_ids: ["P80009384"]}
+  # TODO(Dave): Royce White's status is an open question. He announced on
+  #   Aug 12 2026 and filed Form 2 (P80010549, Sep 21 2026), but his committee
+  #   filed an FEC TERMINATION report on Nov 23 2026 ($0). He is intentionally
+  #   NOT in data/candidates.json and NOT on this watchlist, so nothing can put
+  #   him on the board as Declared automatically. Decide (Declared / Ended /
+  #   omit), then add a reviewed record and a watchlist line here.

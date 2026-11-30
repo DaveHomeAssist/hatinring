@@ -2,15 +2,6 @@
   "date": "2026-11-30",
   "movers": [
     {
-      "id": "rubio",
-      "name": "Marco Rubio",
-      "party": "Republican",
-      "delta": 45,
-      "score": 45,
-      "tier": 5,
-      "statusLabel": "Declared"
-    },
-    {
       "id": "shapiro",
       "name": "Josh Shapiro",
       "party": "Democrat",
@@ -20,85 +11,57 @@
       "statusLabel": "Actively considering"
     },
     {
-      "id": "hunter",
-      "name": "Hunter Biden",
+      "id": "greaney",
+      "name": "Dan Greaney",
+      "party": "Republican",
+      "delta": 15,
+      "score": 55,
+      "tier": 5,
+      "statusLabel": "Declared"
+    },
+    {
+      "id": "bacon",
+      "name": "Don Bacon",
+      "party": "Republican",
+      "delta": 15,
+      "score": 35,
+      "tier": 3,
+      "statusLabel": "Actively considering"
+    },
+    {
+      "id": "buttigieg",
+      "name": "Pete Buttigieg",
       "party": "Democrat",
-      "delta": 28,
+      "delta": 13,
+      "score": 60,
+      "tier": 3,
+      "statusLabel": "Actively considering"
+    },
+    {
+      "id": "slotkin",
+      "name": "Elissa Slotkin",
+      "party": "Democrat",
+      "delta": 13,
       "score": 45,
-      "tier": 5,
-      "statusLabel": "Declared"
+      "tier": 3,
+      "statusLabel": "Actively considering"
     },
     {
-      "id": "aoc",
-      "name": "Alexandria Ocasio-Cortez",
+      "id": "beshear",
+      "name": "Andy Beshear",
       "party": "Democrat",
-      "delta": 20,
-      "score": 70,
-      "tier": 5,
-      "statusLabel": "Declared"
-    },
-    {
-      "id": "khanna",
-      "name": "Ro Khanna",
-      "party": "Democrat",
-      "delta": 20,
-      "score": 65,
-      "tier": 5,
-      "statusLabel": "Declared"
-    },
-    {
-      "id": "lemon",
-      "name": "Don Lemon",
-      "party": "Democrat",
-      "delta": 20,
-      "score": 50,
-      "tier": 5,
-      "statusLabel": "Declared"
+      "delta": 10,
+      "score": 60,
+      "tier": 3,
+      "statusLabel": "Actively considering"
     }
   ],
-  "new_filers": [
-    {
-      "id": "newsom",
-      "name": "Gavin Newsom",
-      "tier": 5,
-      "statusLabel": "Declared"
-    },
-    {
-      "id": "kelly",
-      "name": "Mark Kelly",
-      "tier": 5,
-      "statusLabel": "Declared"
-    },
-    {
-      "id": "khanna",
-      "name": "Ro Khanna",
-      "tier": 5,
-      "statusLabel": "Declared"
-    },
-    {
-      "id": "cruz",
-      "name": "Ted Cruz",
-      "tier": 5,
-      "statusLabel": "Declared"
-    },
-    {
-      "id": "lemon",
-      "name": "Don Lemon",
-      "tier": 5,
-      "statusLabel": "Declared"
-    },
-    {
-      "id": "aoc",
-      "name": "Alexandria Ocasio-Cortez",
-      "tier": 5,
-      "statusLabel": "Declared"
-    }
-  ],
+  "new_filers": [],
   "transitions": [],
   "review_count": 279,
   "totals": {
     "tracked": 41,
     "formal": 3,
-    "considering": 15
+    "considering": 22
   }
 }

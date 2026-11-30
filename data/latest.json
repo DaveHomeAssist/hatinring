@@ -4,15 +4,6 @@
     "date": "2026-11-30",
     "movers": [
       {
-        "delta": 45,
-        "id": "rubio",
-        "name": "Marco Rubio",
-        "party": "Republican",
-        "score": 45,
-        "statusLabel": "Declared",
-        "tier": 5
-      },
-      {
         "delta": 40,
         "id": "shapiro",
         "name": "Josh Shapiro",
@@ -22,83 +13,55 @@
         "tier": 3
       },
       {
-        "delta": 28,
-        "id": "hunter",
-        "name": "Hunter Biden",
+        "delta": 15,
+        "id": "greaney",
+        "name": "Dan Greaney",
+        "party": "Republican",
+        "score": 55,
+        "statusLabel": "Declared",
+        "tier": 5
+      },
+      {
+        "delta": 15,
+        "id": "bacon",
+        "name": "Don Bacon",
+        "party": "Republican",
+        "score": 35,
+        "statusLabel": "Actively considering",
+        "tier": 3
+      },
+      {
+        "delta": 13,
+        "id": "buttigieg",
+        "name": "Pete Buttigieg",
+        "party": "Democrat",
+        "score": 60,
+        "statusLabel": "Actively considering",
+        "tier": 3
+      },
+      {
+        "delta": 13,
+        "id": "slotkin",
+        "name": "Elissa Slotkin",
         "party": "Democrat",
         "score": 45,
-        "statusLabel": "Declared",
-        "tier": 5
+        "statusLabel": "Actively considering",
+        "tier": 3
       },
       {
-        "delta": 20,
-        "id": "aoc",
-        "name": "Alexandria Ocasio-Cortez",
+        "delta": 10,
+        "id": "beshear",
+        "name": "Andy Beshear",
         "party": "Democrat",
-        "score": 70,
-        "statusLabel": "Declared",
-        "tier": 5
-      },
-      {
-        "delta": 20,
-        "id": "khanna",
-        "name": "Ro Khanna",
-        "party": "Democrat",
-        "score": 65,
-        "statusLabel": "Declared",
-        "tier": 5
-      },
-      {
-        "delta": 20,
-        "id": "lemon",
-        "name": "Don Lemon",
-        "party": "Democrat",
-        "score": 50,
-        "statusLabel": "Declared",
-        "tier": 5
+        "score": 60,
+        "statusLabel": "Actively considering",
+        "tier": 3
       }
     ],
-    "new_filers": [
-      {
-        "id": "newsom",
-        "name": "Gavin Newsom",
-        "statusLabel": "Declared",
-        "tier": 5
-      },
-      {
-        "id": "kelly",
-        "name": "Mark Kelly",
-        "statusLabel": "Declared",
-        "tier": 5
-      },
-      {
-        "id": "khanna",
-        "name": "Ro Khanna",
-        "statusLabel": "Declared",
-        "tier": 5
-      },
-      {
-        "id": "cruz",
-        "name": "Ted Cruz",
-        "statusLabel": "Declared",
-        "tier": 5
-      },
-      {
-        "id": "lemon",
-        "name": "Don Lemon",
-        "statusLabel": "Declared",
-        "tier": 5
-      },
-      {
-        "id": "aoc",
-        "name": "Alexandria Ocasio-Cortez",
-        "statusLabel": "Declared",
-        "tier": 5
-      }
-    ],
+    "new_filers": [],
     "review_count": 279,
     "totals": {
-      "considering": 15,
+      "considering": 22,
       "formal": 3,
       "tracked": 41
     },
@@ -108,7 +71,7 @@
     {
       "bucket": "considering",
       "conf": "High",
-      "delta": 5,
+      "delta": 0,
       "early_states": {
         "NH": 5,
         "NV": 5,
@@ -127,8 +90,7 @@
         "earlyState",
         "donors",
         "staffing",
-        "mediaBlitz",
-        "declared"
+        "mediaBlitz"
       ],
       "lastSignal": "2026-11-24",
       "name": "Gavin Newsom",
@@ -136,7 +98,7 @@
       "pollLead": "Dem poll leader",
       "quote": "I'd be lying if I said I wasn't seriously thinking about it.",
       "role": "Governor of California",
-      "score": 80,
+      "score": 60,
       "series": [
         {
           "d": "2026-06-15",
@@ -166,63 +128,63 @@
         {
           "d": "2026-08-11",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-08-22",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-09-02",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-09-13",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-09-24",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-10-05",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-10-16",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-10-28",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-11-08",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-11-19",
           "s": 80,
-          "t": 5
+          "t": 3
         },
         {
           "d": "2026-11-30",
           "s": 80,
-          "t": 5
+          "t": 3
         }
       ],
       "slope30": 0,
       "slope7": 0,
       "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVnJSYVZFWkJ2OTRXVDJRZWdjaG42UkkzZ0RmSGV2TUxUaUFrd3d4MDhoZGx4SlI0eV96dDRnRWhKcVVLc0d0bU56dGpsNDVyaUZiY3pRY1U1ZWxqaWJHWnFZSmxIdndybnBnQUlYY3Z2NXZHak8ybWFhOFg3T08weDg5X0hZX2M0bEhvMF9B?oc=5",
-      "statusLabel": "Declared",
+      "statusLabel": "Actively considering",
       "tags": [
         "governor lane",
         "frontrunner",
@@ -230,629 +192,8 @@
       ],
       "thumb": "assets/candidates/newsom/01_governor_of_california_gavin_newsom_cropped_3x4_jp-thumb-96.webp",
       "thumb2x": "assets/candidates/newsom/01_governor_of_california_gavin_newsom_cropped_3x4_jp-thumb-192.webp",
-      "tier": 5,
+      "tier": 3,
       "why": "Polling frontrunner actively staking out a 2028 lane; a national billionaires-tax pitch and a Biden embrace are already drawing intra-party fire (Khanna)."
-    },
-    {
-      "bucket": "considering",
-      "conf": "High",
-      "delta": 5,
-      "early_states": {
-        "IA": 3
-      },
-      "early_states_last": {
-        "IA": "2026-11-16"
-      },
-      "headline": "Sen. Ted Cruz addresses 2028 presidential bid while in Iowa - KWTX",
-      "id": "cruz",
-      "img": "assets/candidates/cruz/01_ted_cruz_official_116th_portrait_3x4_cropped_jpg.jpg",
-      "keys": [
-        "consideringQuote",
-        "donors",
-        "staffing",
-        "earlyState",
-        "mediaBlitz",
-        "declared"
-      ],
-      "lastSignal": "2026-11-16",
-      "name": "Ted Cruz",
-      "party": "Republican",
-      "quote": "",
-      "role": "U.S. Senator (TX)",
-      "score": 80,
-      "series": [
-        {
-          "d": "2026-06-15",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-06-27",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-07-08",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-07-19",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-07-31",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-08-11",
-          "s": 40,
-          "t": 3
-        },
-        {
-          "d": "2026-08-22",
-          "s": 40,
-          "t": 3
-        },
-        {
-          "d": "2026-09-02",
-          "s": 60,
-          "t": 3
-        },
-        {
-          "d": "2026-09-13",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-09-24",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-10-05",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-10-16",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-10-28",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-11-08",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-11-19",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-11-30",
-          "s": 80,
-          "t": 5
-        }
-      ],
-      "slope30": 0,
-      "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rUWNZN0FnbW5PYk5aUC1ZXzZ3UlJKQmdNTFpLNU9WaTd6RkNKWVNkVVVtOFpRVTVMVzJQRlNadzdIRjBPMWRRb2N6R3hGTEF0V2VpOVpvcE5pMHdMaXZMak52VnBaWTFPNUF0UlNSU0c0R1dKcWRLYkxHWWV3emc?oc=5",
-      "statusLabel": "Declared",
-      "tags": [
-        "senate",
-        "anti-Vance lane"
-      ],
-      "thumb": "assets/candidates/cruz/01_ted_cruz_official_116th_portrait_3x4_cropped_jpg-thumb-96.webp",
-      "thumb2x": "assets/candidates/cruz/01_ted_cruz_official_116th_portrait_3x4_cropped_jpg-thumb-192.webp",
-      "tier": 5,
-      "why": "2016 infrastructure & donor base; explicit intra-MAGA lane."
-    },
-    {
-      "bucket": "soft",
-      "conf": "Medium",
-      "delta": 10,
-      "early_states": {
-        "IA": 9,
-        "SC": 1
-      },
-      "early_states_last": {
-        "IA": "2026-09-18",
-        "SC": "2026-11-05"
-      },
-      "headline": "Sorry, Marco ... Trump turns to Vance as his successor and tells donors to back vice president in 2028: report - the-independent.com",
-      "id": "vance",
-      "img": "assets/candidates/vance/01_march_2026_official_vice_presidential_portrait_of_.jpg",
-      "keys": [
-        "donors",
-        "staffing",
-        "mediaBlitz",
-        "earlyState",
-        "consideringQuote",
-        "exploratory",
-        "declared",
-        "softConsidering"
-      ],
-      "lastSignal": "2026-11-13",
-      "name": "J.D. Vance",
-      "party": "Republican",
-      "pollLead": "GOP poll leader (~35%)",
-      "quote": "I'm not a potential future candidate. I'm a Vice President.",
-      "role": "Vice President",
-      "score": 80,
-      "series": [
-        {
-          "d": "2026-01-14",
-          "s": null,
-          "t": 3
-        },
-        {
-          "d": "2026-06-26",
-          "s": 60,
-          "t": 3
-        },
-        {
-          "d": "2026-07-07",
-          "s": 60,
-          "t": 3
-        },
-        {
-          "d": "2026-07-19",
-          "s": 60,
-          "t": 3
-        },
-        {
-          "d": "2026-07-30",
-          "s": 60,
-          "t": 3
-        },
-        {
-          "d": "2026-08-10",
-          "s": 60,
-          "t": 3
-        },
-        {
-          "d": "2026-08-21",
-          "s": 60,
-          "t": 3
-        },
-        {
-          "d": "2026-09-01",
-          "s": 60,
-          "t": 3
-        },
-        {
-          "d": "2026-09-13",
-          "s": 70,
-          "t": 4
-        },
-        {
-          "d": "2026-09-24",
-          "s": 70,
-          "t": 4
-        },
-        {
-          "d": "2026-10-05",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-10-16",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-10-27",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-11-08",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-11-19",
-          "s": 80,
-          "t": 5
-        },
-        {
-          "d": "2026-11-30",
-          "s": 80,
-          "t": 5
-        }
-      ],
-      "slope30": 0,
-      "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSE9fOW83TE12NUxwMkJlV3Bqc0pBRmZIaXNMTVJtZmwxcGlIWFozNkIzcHF2ekNoSmc3VEZyZ3lXM0xBWkx2UFhkcExJTXlXR3c3b1BCUlAxMU95TS1PMlU4aHg4aTA3cUhIU040aWVOSXhUbkpXVkZaNjVoLUZMc0pIR0cwWTJMZEdRTFAzNm1kb3dVVU45S3ZlN2djV19UT1BjaThHY1dsRE0?oc=5",
-      "statusLabel": "Declared",
-      "tags": [
-        "heir-apparent",
-        "downplaying",
-        "USA Today"
-      ],
-      "thumb": "assets/candidates/vance/01_march_2026_official_vice_presidential_portrait_of_-thumb-96.webp",
-      "thumb2x": "assets/candidates/vance/01_march_2026_official_vice_presidential_portrait_of_-thumb-192.webp",
-      "tier": 5,
-      "why": "Presumptive GOP frontrunner; succession speculation around the sitting VP is building as a 2028 strategy takes shape."
-    },
-    {
-      "bucket": "considering",
-      "conf": "Medium",
-      "delta": 5,
-      "early_states": {
-        "IA": 4,
-        "SC": 1
-      },
-      "early_states_last": {
-        "IA": "2026-08-14",
-        "SC": "2026-10-02"
-      },
-      "headline": "Arizona Sen. Mark Kelly to headline Iowa Democratic Wing Ding - thegazette.com",
-      "id": "kelly",
-      "img": "assets/candidates/kelly/01_sen_mark_kelly_d_az_official_portrait_119th_congre.jpg",
-      "keys": [
-        "consideringQuote",
-        "staffing",
-        "donors",
-        "declared",
-        "earlyState"
-      ],
-      "lastSignal": "2026-11-20",
-      "name": "Mark Kelly",
-      "party": "Democrat",
-      "quote": "",
-      "role": "U.S. Senator (AZ)",
-      "score": 75,
-      "series": [
-        {
-          "d": "2026-02-19",
-          "s": null,
-          "t": 5
-        },
-        {
-          "d": "2026-06-26",
-          "s": 50,
-          "t": 5
-        },
-        {
-          "d": "2026-07-07",
-          "s": 50,
-          "t": 5
-        },
-        {
-          "d": "2026-07-19",
-          "s": 50,
-          "t": 5
-        },
-        {
-          "d": "2026-07-30",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-08-10",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-08-21",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-09-01",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-09-13",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-09-24",
-          "s": 70,
-          "t": 5
-        },
-        {
-          "d": "2026-10-05",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-10-16",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-10-27",
-          "s": 75,
-          "t": 5
-        },
-        {
-          "d": "2026-11-08",
-          "s": 70,
-          "t": 5
-        },
-        {
-          "d": "2026-11-19",
-          "s": 70,
-          "t": 5
-        },
-        {
-          "d": "2026-11-30",
-          "s": 75,
-          "t": 5
-        }
-      ],
-      "slope30": 0,
-      "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZVl2amttNldJaHdPb1R4UmJ3SXB5b05FUndRUTgzd1ZYdWdQc1hvaGVhQnJxazNaZEJmUV9mV1k0eVJ0QnNKMk5DazFseTFUZUYxMEI0eEg1TzVNM0xlRU04NEUxbzRRSWE5SjNmZEZDektYTmhzTVFJYjlXMzlwd2h5R05GbjFld1ptZ2x3S1FSUzJCV2NfY0E5VDgzcWRHYnpUelRodm5lcEtwQ2NNZ1ZoNVd5QlBLWWw0MzVCNHYzSXI3ZkFUS1ZYX21IUzExQzNqaE1mVHZaX0J3LWU1U1ZlWFR4SXM?oc=5",
-      "statusLabel": "Declared",
-      "tags": [
-        "senate",
-        "swing-state"
-      ],
-      "thumb": "assets/candidates/kelly/01_sen_mark_kelly_d_az_official_portrait_119th_congre-thumb-96.webp",
-      "thumb2x": "assets/candidates/kelly/01_sen_mark_kelly_d_az_official_portrait_119th_congre-thumb-192.webp",
-      "tier": 5,
-      "why": "Swing-state, astronaut/veteran profile draws operative interest."
-    },
-    {
-      "bucket": "soft",
-      "conf": "Medium",
-      "delta": 20,
-      "early_states": {
-        "NH": 4,
-        "NV": 1
-      },
-      "early_states_last": {
-        "NH": "2026-07-26",
-        "NV": "2026-10-20"
-      },
-      "headline": "Alexandria Ocasio-Cortez won't rule out running for senator or president in 2028 - NBC New York",
-      "id": "aoc",
-      "img": "assets/candidates/aoc/01_alexandria_ocasio_cortez_official_portrait_jpg.jpg",
-      "keys": [
-        "donors",
-        "mediaBlitz",
-        "softConsidering",
-        "earlyState",
-        "consideringQuote",
-        "declared"
-      ],
-      "lastSignal": "2026-11-19",
-      "name": "Alexandria Ocasio-Cortez",
-      "party": "Democrat",
-      "quote": "",
-      "role": "U.S. Rep (NY)",
-      "score": 70,
-      "series": [
-        {
-          "d": "2026-06-15",
-          "s": 15,
-          "t": 2
-        },
-        {
-          "d": "2026-06-27",
-          "s": 32,
-          "t": 2
-        },
-        {
-          "d": "2026-07-08",
-          "s": 27,
-          "t": 2
-        },
-        {
-          "d": "2026-07-19",
-          "s": 27,
-          "t": 2
-        },
-        {
-          "d": "2026-07-31",
-          "s": 42,
-          "t": 2
-        },
-        {
-          "d": "2026-08-11",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-08-22",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-09-02",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-09-13",
-          "s": 45,
-          "t": 3
-        },
-        {
-          "d": "2026-09-24",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-10-05",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-10-16",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-10-28",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-11-08",
-          "s": 50,
-          "t": 3
-        },
-        {
-          "d": "2026-11-19",
-          "s": 70,
-          "t": 5
-        },
-        {
-          "d": "2026-11-30",
-          "s": 70,
-          "t": 5
-        }
-      ],
-      "slope30": 20,
-      "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFNvVDNlemVmbHIyRnRXSk04R2xsWlB0Z2N6aDhCTEl5UUJkR1hRSTJIUThUUlgzdFdQWTVqZUp5TlotRmJKbnktX05QTy1vNXpRdUlpNHB6SEpmNkItbVlDUm9ubTd6VEhVWEJHQ2FYUktTQXZJa3hVU2xtZjROREVXdWNpdk1ZVUtxdGVobWNUSkd2VVdHd0I1VmJINUxwaTFHN20xMGx3NFRDWXJrVU84SUg4YTZHbmNjRGN5WTRRand2b3fSAc4BQVVfeXFMTUx6MHNBal9aR2I3LW9PQUdYdldvMWg3YTZmYXppakZrNEtrVmhwTmJuQ0YtR2JTblUwcVpnd2pyVFo1RFVSMXoxUl9jSU00ZHl5Z1dOSFFHMnFaV0lHVjBsMDRrVExlcU5zX2w0eHpUQmM4Zmp4VTJwNmRmZFZNdHU2Ul9UN0ZxVFRIYnhKckpiZWdGNTM5dVV2VVU0TDNObGd0eG5palpySDBYWUtISmplTDB1aHc3UXFONVNMZGFSc2FST0Y2V25DeGR2NGc?oc=5",
-      "statusLabel": "Declared",
-      "tags": [
-        "progressive",
-        "grassroots"
-      ],
-      "thumb": "assets/candidates/aoc/01_alexandria_ocasio_cortez_official_portrait_jpg-thumb-96.webp",
-      "thumb2x": "assets/candidates/aoc/01_alexandria_ocasio_cortez_official_portrait_jpg-thumb-192.webp",
-      "tier": 5,
-      "why": "Massive small-dollar base; leads some progressive polls."
-    },
-    {
-      "bucket": "considering",
-      "conf": "High",
-      "delta": 20,
-      "early_states": {
-        "IA": 2,
-        "NH": 1,
-        "NV": 2
-      },
-      "early_states_last": {
-        "IA": "2026-10-12",
-        "NH": "2026-07-20",
-        "NV": "2026-06-13"
-      },
-      "headline": "Khanna finishes another New Hampshire visit as he considers White House run - WMUR",
-      "id": "khanna",
-      "img": "assets/candidates/khanna/01_ro_khanna_official_portrait_115th_congress_3x4_jpg.jpg",
-      "keys": [
-        "consideringQuote",
-        "earlyState",
-        "donors",
-        "declared"
-      ],
-      "lastSignal": "2026-11-18",
-      "name": "Ro Khanna",
-      "party": "Democrat",
-      "quote": "We'll look at that after the midterms.",
-      "role": "U.S. Rep (CA)",
-      "score": 65,
-      "series": [
-        {
-          "d": "2026-06-15",
-          "s": 20,
-          "t": 3
-        },
-        {
-          "d": "2026-06-27",
-          "s": 35,
-          "t": 3
-        },
-        {
-          "d": "2026-07-08",
-          "s": 35,
-          "t": 3
-        },
-        {
-          "d": "2026-07-19",
-          "s": 30,
-          "t": 3
-        },
-        {
-          "d": "2026-07-31",
-          "s": 30,
-          "t": 3
-        },
-        {
-          "d": "2026-08-11",
-          "s": 35,
-          "t": 3
-        },
-        {
-          "d": "2026-08-22",
-          "s": 30,
-          "t": 3
-        },
-        {
-          "d": "2026-09-02",
-          "s": 45,
-          "t": 3
-        },
-        {
-          "d": "2026-09-13",
-          "s": 45,
-          "t": 3
-        },
-        {
-          "d": "2026-09-24",
-          "s": 45,
-          "t": 3
-        },
-        {
-          "d": "2026-10-05",
-          "s": 40,
-          "t": 3
-        },
-        {
-          "d": "2026-10-16",
-          "s": 45,
-          "t": 3
-        },
-        {
-          "d": "2026-10-28",
-          "s": 45,
-          "t": 3
-        },
-        {
-          "d": "2026-11-08",
-          "s": 65,
-          "t": 5
-        },
-        {
-          "d": "2026-11-19",
-          "s": 65,
-          "t": 5
-        },
-        {
-          "d": "2026-11-30",
-          "s": 65,
-          "t": 5
-        }
-      ],
-      "slope30": 20,
-      "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3FxVTcyc3RiR2xzaXBwNUJ3TDdKTHV1MzJYQS1NLWZSWTcxbDZZdkN3YTFDWmhfRE1VR18zWUt6UDlKdEFySk9kX1pTNHk1ckwzMG1MOU5JUXpadTZrRmJ4dE1OVE4zeXltLUhSNHdNNUp4bUVycUVSQ1ZKYU5xZXhlYk5hMU1mYkE?oc=5",
-      "statusLabel": "Declared",
-      "tags": [
-        "post-midterms",
-        "progressive"
-      ],
-      "thumb": "assets/candidates/khanna/01_ro_khanna_official_portrait_115th_congress_3x4_jpg-thumb-96.webp",
-      "thumb2x": "assets/candidates/khanna/01_ro_khanna_official_portrait_115th_congress_3x4_jpg-thumb-192.webp",
-      "tier": 5,
-      "why": "First clear public timeline from the progressive-pragmatist lane."
     },
     {
       "bucket": "considering",
@@ -1237,6 +578,127 @@
       "why": "Aggressive media tour to project vitality and viability."
     },
     {
+      "bucket": "considering",
+      "conf": "High",
+      "delta": 0,
+      "early_states": {
+        "IA": 3
+      },
+      "early_states_last": {
+        "IA": "2026-11-16"
+      },
+      "headline": "Sen. Ted Cruz addresses 2028 presidential bid while in Iowa - KWTX",
+      "id": "cruz",
+      "img": "assets/candidates/cruz/01_ted_cruz_official_116th_portrait_3x4_cropped_jpg.jpg",
+      "keys": [
+        "consideringQuote",
+        "donors",
+        "staffing",
+        "earlyState",
+        "mediaBlitz"
+      ],
+      "lastSignal": "2026-11-16",
+      "name": "Ted Cruz",
+      "party": "Republican",
+      "quote": "",
+      "role": "U.S. Senator (TX)",
+      "score": 60,
+      "series": [
+        {
+          "d": "2026-06-15",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-06-27",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-07-08",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-07-19",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-07-31",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-08-11",
+          "s": 40,
+          "t": 3
+        },
+        {
+          "d": "2026-08-22",
+          "s": 40,
+          "t": 3
+        },
+        {
+          "d": "2026-09-02",
+          "s": 60,
+          "t": 3
+        },
+        {
+          "d": "2026-09-13",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-09-24",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-10-05",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-10-16",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-10-28",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-11-08",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-11-19",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-11-30",
+          "s": 80,
+          "t": 3
+        }
+      ],
+      "slope30": 0,
+      "slope7": 0,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rUWNZN0FnbW5PYk5aUC1ZXzZ3UlJKQmdNTFpLNU9WaTd6RkNKWVNkVVVtOFpRVTVMVzJQRlNadzdIRjBPMWRRb2N6R3hGTEF0V2VpOVpvcE5pMHdMaXZMak52VnBaWTFPNUF0UlNSU0c0R1dKcWRLYkxHWWV3emc?oc=5",
+      "statusLabel": "Actively considering",
+      "tags": [
+        "senate",
+        "anti-Vance lane"
+      ],
+      "thumb": "assets/candidates/cruz/01_ted_cruz_official_116th_portrait_3x4_cropped_jpg-thumb-96.webp",
+      "thumb2x": "assets/candidates/cruz/01_ted_cruz_official_116th_portrait_3x4_cropped_jpg-thumb-192.webp",
+      "tier": 3,
+      "why": "2016 infrastructure & donor base; explicit intra-MAGA lane."
+    },
+    {
       "bucket": "soft",
       "conf": "Medium",
       "delta": 13,
@@ -1366,6 +828,132 @@
       "why": "Back on the trail and openly weighing a run; consistently near the top of Democratic primary polls."
     },
     {
+      "bucket": "soft",
+      "conf": "Medium",
+      "delta": 0,
+      "early_states": {
+        "IA": 9,
+        "SC": 1
+      },
+      "early_states_last": {
+        "IA": "2026-09-18",
+        "SC": "2026-11-05"
+      },
+      "headline": "Sorry, Marco ... Trump turns to Vance as his successor and tells donors to back vice president in 2028: report - the-independent.com",
+      "id": "vance",
+      "img": "assets/candidates/vance/01_march_2026_official_vice_presidential_portrait_of_.jpg",
+      "keys": [
+        "donors",
+        "staffing",
+        "mediaBlitz",
+        "earlyState",
+        "consideringQuote",
+        "softConsidering"
+      ],
+      "lastSignal": "2026-11-13",
+      "name": "J.D. Vance",
+      "party": "Republican",
+      "pollLead": "GOP poll leader (~35%)",
+      "quote": "I'm not a potential future candidate. I'm a Vice President.",
+      "role": "Vice President",
+      "score": 60,
+      "series": [
+        {
+          "d": "2026-01-14",
+          "s": null,
+          "t": 3
+        },
+        {
+          "d": "2026-06-26",
+          "s": 60,
+          "t": 3
+        },
+        {
+          "d": "2026-07-07",
+          "s": 60,
+          "t": 3
+        },
+        {
+          "d": "2026-07-19",
+          "s": 60,
+          "t": 3
+        },
+        {
+          "d": "2026-07-30",
+          "s": 60,
+          "t": 3
+        },
+        {
+          "d": "2026-08-10",
+          "s": 60,
+          "t": 3
+        },
+        {
+          "d": "2026-08-21",
+          "s": 60,
+          "t": 3
+        },
+        {
+          "d": "2026-09-01",
+          "s": 60,
+          "t": 3
+        },
+        {
+          "d": "2026-09-13",
+          "s": 70,
+          "t": 3
+        },
+        {
+          "d": "2026-09-24",
+          "s": 70,
+          "t": 3
+        },
+        {
+          "d": "2026-10-05",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-10-16",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-10-27",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-11-08",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-11-19",
+          "s": 80,
+          "t": 3
+        },
+        {
+          "d": "2026-11-30",
+          "s": 80,
+          "t": 3
+        }
+      ],
+      "slope30": 0,
+      "slope7": 0,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSE9fOW83TE12NUxwMkJlV3Bqc0pBRmZIaXNMTVJtZmwxcGlIWFozNkIzcHF2ekNoSmc3VEZyZ3lXM0xBWkx2UFhkcExJTXlXR3c3b1BCUlAxMU95TS1PMlU4aHg4aTA3cUhIU040aWVOSXhUbkpXVkZaNjVoLUZMc0pIR0cwWTJMZEdRTFAzNm1kb3dVVU45S3ZlN2djV19UT1BjaThHY1dsRE0?oc=5",
+      "statusLabel": "Actively considering",
+      "tags": [
+        "heir-apparent",
+        "downplaying",
+        "USA Today"
+      ],
+      "thumb": "assets/candidates/vance/01_march_2026_official_vice_presidential_portrait_of_-thumb-96.webp",
+      "thumb2x": "assets/candidates/vance/01_march_2026_official_vice_presidential_portrait_of_-thumb-192.webp",
+      "tier": 3,
+      "why": "Presumptive GOP frontrunner; succession speculation around the sitting VP is building as a 2028 strategy takes shape."
+    },
+    {
       "bucket": "formal",
       "conf": "Very high",
       "delta": 15,
@@ -1482,6 +1070,128 @@
       "thumb2x": "assets/candidates/greaney/01_dan_greaney_campaign_jpg-thumb-192.webp",
       "tier": 5,
       "why": "Only formally declared major-party filer so far; low-profile."
+    },
+    {
+      "bucket": "considering",
+      "conf": "Medium",
+      "delta": 0,
+      "early_states": {
+        "IA": 4,
+        "SC": 1
+      },
+      "early_states_last": {
+        "IA": "2026-08-14",
+        "SC": "2026-10-02"
+      },
+      "headline": "Arizona Sen. Mark Kelly to headline Iowa Democratic Wing Ding - thegazette.com",
+      "id": "kelly",
+      "img": "assets/candidates/kelly/01_sen_mark_kelly_d_az_official_portrait_119th_congre.jpg",
+      "keys": [
+        "consideringQuote",
+        "staffing",
+        "donors",
+        "earlyState"
+      ],
+      "lastSignal": "2026-11-20",
+      "name": "Mark Kelly",
+      "party": "Democrat",
+      "quote": "",
+      "role": "U.S. Senator (AZ)",
+      "score": 55,
+      "series": [
+        {
+          "d": "2026-06-15",
+          "s": 30,
+          "t": 3
+        },
+        {
+          "d": "2026-06-27",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-07-08",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-07-19",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-07-31",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-08-11",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-08-22",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-09-02",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-09-13",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-09-24",
+          "s": 70,
+          "t": 3
+        },
+        {
+          "d": "2026-10-05",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-10-16",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-10-28",
+          "s": 75,
+          "t": 3
+        },
+        {
+          "d": "2026-11-08",
+          "s": 70,
+          "t": 3
+        },
+        {
+          "d": "2026-11-19",
+          "s": 70,
+          "t": 3
+        },
+        {
+          "d": "2026-11-30",
+          "s": 75,
+          "t": 3
+        }
+      ],
+      "slope30": 0,
+      "slope7": 0,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZVl2amttNldJaHdPb1R4UmJ3SXB5b05FUndRUTgzd1ZYdWdQc1hvaGVhQnJxazNaZEJmUV9mV1k0eVJ0QnNKMk5DazFseTFUZUYxMEI0eEg1TzVNM0xlRU04NEUxbzRRSWE5SjNmZEZDektYTmhzTVFJYjlXMzlwd2h5R05GbjFld1ptZ2x3S1FSUzJCV2NfY0E5VDgzcWRHYnpUelRodm5lcEtwQ2NNZ1ZoNVd5QlBLWWw0MzVCNHYzSXI3ZkFUS1ZYX21IUzExQzNqaE1mVHZaX0J3LWU1U1ZlWFR4SXM?oc=5",
+      "statusLabel": "Actively considering",
+      "tags": [
+        "senate",
+        "swing-state"
+      ],
+      "thumb": "assets/candidates/kelly/01_sen_mark_kelly_d_az_official_portrait_119th_congre-thumb-96.webp",
+      "thumb2x": "assets/candidates/kelly/01_sen_mark_kelly_d_az_official_portrait_119th_congre-thumb-192.webp",
+      "tier": 3,
+      "why": "Swing-state, astronaut/veteran profile draws operative interest."
     },
     {
       "bucket": "considering",
@@ -1607,39 +1317,171 @@
       "why": "2024 national org still partly intact; term-limited in 2026."
     },
     {
-      "bucket": "considering",
-      "conf": "Low",
-      "delta": 20,
-      "headline": "Sky News Australia. . Former CNN host Don Lemon has made another bizarre remark, this time saying that MAGA is America’s version of the Nazi party during his appearance on the Can’t be censored podcast. - facebook.com",
-      "id": "lemon",
-      "img": "assets/candidates/lemon/01_don_lemon_at_the_2018_pulitzer_prizes_jpg.jpg",
+      "bucket": "soft",
+      "conf": "Medium",
+      "delta": 0,
+      "early_states": {
+        "NH": 4,
+        "NV": 1
+      },
+      "early_states_last": {
+        "NH": "2026-07-26",
+        "NV": "2026-10-20"
+      },
+      "headline": "Alexandria Ocasio-Cortez won't rule out running for senator or president in 2028 - NBC New York",
+      "id": "aoc",
+      "img": "assets/candidates/aoc/01_alexandria_ocasio_cortez_official_portrait_jpg.jpg",
       "keys": [
-        "softConsidering",
+        "donors",
         "mediaBlitz",
-        "consideringQuote",
-        "declared"
+        "softConsidering",
+        "earlyState",
+        "consideringQuote"
       ],
-      "lastSignal": "2026-11-20",
-      "name": "Don Lemon",
+      "lastSignal": "2026-11-19",
+      "name": "Alexandria Ocasio-Cortez",
       "party": "Democrat",
-      "quote": "I'm seriously considering it.",
-      "role": "Media figure",
+      "quote": "",
+      "role": "U.S. Rep (NY)",
       "score": 50,
       "series": [
         {
           "d": "2026-06-15",
-          "s": 22,
+          "s": 15,
           "t": 2
         },
         {
           "d": "2026-06-27",
-          "s": 22,
+          "s": 32,
           "t": 2
         },
         {
           "d": "2026-07-08",
-          "s": 22,
+          "s": 27,
           "t": 2
+        },
+        {
+          "d": "2026-07-19",
+          "s": 27,
+          "t": 2
+        },
+        {
+          "d": "2026-07-31",
+          "s": 42,
+          "t": 2
+        },
+        {
+          "d": "2026-08-11",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-08-22",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-09-02",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-09-13",
+          "s": 45,
+          "t": 3
+        },
+        {
+          "d": "2026-09-24",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-10-05",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-10-16",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-10-28",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-11-08",
+          "s": 50,
+          "t": 3
+        },
+        {
+          "d": "2026-11-19",
+          "s": 70,
+          "t": 3
+        },
+        {
+          "d": "2026-11-30",
+          "s": 70,
+          "t": 3
+        }
+      ],
+      "slope30": 20,
+      "slope7": 0,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFNvVDNlemVmbHIyRnRXSk04R2xsWlB0Z2N6aDhCTEl5UUJkR1hRSTJIUThUUlgzdFdQWTVqZUp5TlotRmJKbnktX05QTy1vNXpRdUlpNHB6SEpmNkItbVlDUm9ubTd6VEhVWEJHQ2FYUktTQXZJa3hVU2xtZjROREVXdWNpdk1ZVUtxdGVobWNUSkd2VVdHd0I1VmJINUxwaTFHN20xMGx3NFRDWXJrVU84SUg4YTZHbmNjRGN5WTRRand2b3fSAc4BQVVfeXFMTUx6MHNBal9aR2I3LW9PQUdYdldvMWg3YTZmYXppakZrNEtrVmhwTmJuQ0YtR2JTblUwcVpnd2pyVFo1RFVSMXoxUl9jSU00ZHl5Z1dOSFFHMnFaV0lHVjBsMDRrVExlcU5zX2w0eHpUQmM4Zmp4VTJwNmRmZFZNdHU2Ul9UN0ZxVFRIYnhKckpiZWdGNTM5dVV2VVU0TDNObGd0eG5palpySDBYWUtISmplTDB1aHc3UXFONVNMZGFSc2FST0Y2V25DeGR2NGc?oc=5",
+      "statusLabel": "Actively considering",
+      "tags": [
+        "progressive",
+        "grassroots"
+      ],
+      "thumb": "assets/candidates/aoc/01_alexandria_ocasio_cortez_official_portrait_jpg-thumb-96.webp",
+      "thumb2x": "assets/candidates/aoc/01_alexandria_ocasio_cortez_official_portrait_jpg-thumb-192.webp",
+      "tier": 3,
+      "why": "Massive small-dollar base; leads some progressive polls."
+    },
+    {
+      "bucket": "considering",
+      "conf": "High",
+      "delta": 0,
+      "early_states": {
+        "IA": 2,
+        "NH": 1,
+        "NV": 2
+      },
+      "early_states_last": {
+        "IA": "2026-10-12",
+        "NH": "2026-07-20",
+        "NV": "2026-06-13"
+      },
+      "headline": "Khanna finishes another New Hampshire visit as he considers White House run - WMUR",
+      "id": "khanna",
+      "img": "assets/candidates/khanna/01_ro_khanna_official_portrait_115th_congress_3x4_jpg.jpg",
+      "keys": [
+        "consideringQuote",
+        "earlyState",
+        "donors"
+      ],
+      "lastSignal": "2026-11-18",
+      "name": "Ro Khanna",
+      "party": "Democrat",
+      "quote": "We'll look at that after the midterms.",
+      "role": "U.S. Rep (CA)",
+      "score": 45,
+      "series": [
+        {
+          "d": "2026-06-15",
+          "s": 20,
+          "t": 3
+        },
+        {
+          "d": "2026-06-27",
+          "s": 35,
+          "t": 3
+        },
+        {
+          "d": "2026-07-08",
+          "s": 35,
+          "t": 3
         },
         {
           "d": "2026-07-19",
@@ -1653,72 +1495,72 @@
         },
         {
           "d": "2026-08-11",
-          "s": 30,
+          "s": 35,
           "t": 3
         },
         {
           "d": "2026-08-22",
-          "s": 25,
+          "s": 30,
           "t": 3
         },
         {
           "d": "2026-09-02",
-          "s": 25,
+          "s": 45,
           "t": 3
         },
         {
           "d": "2026-09-13",
-          "s": 25,
+          "s": 45,
           "t": 3
         },
         {
           "d": "2026-09-24",
-          "s": 25,
+          "s": 45,
           "t": 3
         },
         {
           "d": "2026-10-05",
-          "s": 25,
+          "s": 40,
           "t": 3
         },
         {
           "d": "2026-10-16",
-          "s": 30,
+          "s": 45,
           "t": 3
         },
         {
           "d": "2026-10-28",
-          "s": 30,
+          "s": 45,
           "t": 3
         },
         {
           "d": "2026-11-08",
-          "s": 25,
+          "s": 65,
           "t": 3
         },
         {
           "d": "2026-11-19",
-          "s": 30,
+          "s": 65,
           "t": 3
         },
         {
           "d": "2026-11-30",
-          "s": 50,
-          "t": 5
+          "s": 65,
+          "t": 3
         }
       ],
       "slope30": 20,
       "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmd3eWdiNlFOVXpYdEpZYlZaTlc4ZXJOM08xb1M2OUo3cFhNV2tZY2FoUHFYdGVtMUVOaTl6d1E3YWs5SWVSbHBGYkJvRjZpY1htOEtJWndqUC1RazQwTEIzR3lqRmJZSDJ1eFdBWnlxVlB2ZEFjV1NLdXhMM1NuQV92bWdCM20wNE1RcUlpdUVMdnFCWUhTOUw4Q2RjOHNtZGVMTFZTTElJQ3BnX19FdmpubThrS0x5eDRabW5HQXFybFNmeXRzR2lmemhEd2t6ekRuVDRMM0lYRy1vTENCMg?oc=5",
-      "statusLabel": "Declared",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3FxVTcyc3RiR2xzaXBwNUJ3TDdKTHV1MzJYQS1NLWZSWTcxbDZZdkN3YTFDWmhfRE1VR18zWUt6UDlKdEFySk9kX1pTNHk1ckwzMG1MOU5JUXpadTZrRmJ4dE1OVE4zeXltLUhSNHdNNUp4bUVycUVSQ1ZKYU5xZXhlYk5hMU1mYkE?oc=5",
+      "statusLabel": "Actively considering",
       "tags": [
-        "celebrity",
-        "no structure"
+        "post-midterms",
+        "progressive"
       ],
-      "thumb": "assets/candidates/lemon/01_don_lemon_at_the_2018_pulitzer_prizes_jpg-thumb-96.webp",
-      "thumb2x": "assets/candidates/lemon/01_don_lemon_at_the_2018_pulitzer_prizes_jpg-thumb-192.webp",
-      "tier": 5,
-      "why": "No party structure or office base — celebrity lane."
+      "thumb": "assets/candidates/khanna/01_ro_khanna_official_portrait_115th_congress_3x4_jpg-thumb-96.webp",
+      "thumb2x": "assets/candidates/khanna/01_ro_khanna_official_portrait_115th_congress_3x4_jpg-thumb-192.webp",
+      "tier": 3,
+      "why": "First clear public timeline from the progressive-pragmatist lane."
     },
     {
       "bucket": "considering",
@@ -1956,235 +1798,6 @@
       "why": "Most recent signal on the board; swing-state freshman senator."
     },
     {
-      "bucket": "edge",
-      "conf": "Noise",
-      "delta": 28,
-      "headline": "Hunter Biden reveals he's 'definitely not running' for office despite media tour - Fox News",
-      "id": "hunter",
-      "img": "assets/candidates/hunter/01_hunter_biden_september_30_2014_jpg.jpg",
-      "keys": [
-        "softConsidering",
-        "mediaBlitz",
-        "declared",
-        "consideringQuote"
-      ],
-      "lastSignal": "2026-09-06",
-      "name": "Hunter Biden",
-      "party": "Democrat",
-      "quote": "Let's take another crack with a Biden.",
-      "role": "—",
-      "score": 45,
-      "series": [
-        {
-          "d": "2026-06-15",
-          "s": 17,
-          "t": 1
-        },
-        {
-          "d": "2026-06-27",
-          "s": 17,
-          "t": 1
-        },
-        {
-          "d": "2026-07-08",
-          "s": 12,
-          "t": 1
-        },
-        {
-          "d": "2026-07-19",
-          "s": 12,
-          "t": 1
-        },
-        {
-          "d": "2026-07-31",
-          "s": 12,
-          "t": 1
-        },
-        {
-          "d": "2026-08-11",
-          "s": 22,
-          "t": 2
-        },
-        {
-          "d": "2026-08-22",
-          "s": 50,
-          "t": 5
-        },
-        {
-          "d": "2026-09-02",
-          "s": 50,
-          "t": 5
-        },
-        {
-          "d": "2026-09-13",
-          "s": 50,
-          "t": 5
-        },
-        {
-          "d": "2026-09-24",
-          "s": 50,
-          "t": 5
-        },
-        {
-          "d": "2026-10-05",
-          "s": 50,
-          "t": 5
-        },
-        {
-          "d": "2026-10-16",
-          "s": 45,
-          "t": 5
-        },
-        {
-          "d": "2026-10-28",
-          "s": 45,
-          "t": 5
-        },
-        {
-          "d": "2026-11-08",
-          "s": 45,
-          "t": 5
-        },
-        {
-          "d": "2026-11-19",
-          "s": 45,
-          "t": 5
-        },
-        {
-          "d": "2026-11-30",
-          "s": 45,
-          "t": 5
-        }
-      ],
-      "slope30": 0,
-      "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjJwVXJsN2hzcUR0VWJJWlZfaEJ2dHQ4d2RxOTJVVUlEVzlISTdIUUhnLXphU3Z1UFdrLXVoMWlrTkxDbEpqb0xMUnppRmUxSWN6RVhEYWV1aGFILUtYUk10VFFzVnM1MVlyWF9WZWs1NTBtOXFCelRnQlpRQkYxV01ub2FwUXJKdXl1c08tcndrdTZOZnp6REVWa0ZrZDBOVnlrVTln0gGrAUFVX3lxTE1QU0Rka3VuaUpNaTY5MDFUTW4tQngwMExTbUlWemtEYTJ4TnBGZjZGUkJEWXNicG45Y0VNV21hLWN5OXVlLVJfd0dVNlBFU0ljeFh6c3l3U2RCOVZYX2lDVXh5U09YWnZxQmh3MlIzMFlWRVg0cHZjNTlHTjRvd29La3lHMzg4V1RWZnRwNnJzQkpqbHI4MFpmaklfZVlpVFEyRFlHbWxORDBOOA?oc=5",
-      "statusLabel": "Declared",
-      "tags": [
-        "noise",
-        "troll"
-      ],
-      "thumb": "assets/candidates/hunter/01_hunter_biden_september_30_2014_jpg-thumb-96.webp",
-      "thumb2x": "assets/candidates/hunter/01_hunter_biden_september_30_2014_jpg-thumb-192.webp",
-      "tier": 5,
-      "why": "Joke/troll posting, incl. VP talk with Newsom — not a real candidacy."
-    },
-    {
-      "bucket": "out",
-      "conf": "Medium",
-      "delta": 45,
-      "headline": "Not planning a run; signals support for Vance",
-      "id": "rubio",
-      "img": "assets/candidates/rubio/01_official_portrait_of_secretary_marco_rubio_cropped.jpg",
-      "keys": [
-        "endorsedOther",
-        "staffing",
-        "earlyState",
-        "declared",
-        "softConsidering"
-      ],
-      "lastSignal": "2026-11-19",
-      "name": "Marco Rubio",
-      "party": "Republican",
-      "quote": "",
-      "role": "Secretary of State",
-      "score": 45,
-      "series": [
-        {
-          "d": "2026-06-15",
-          "s": 5,
-          "t": 2
-        },
-        {
-          "d": "2026-06-27",
-          "s": 5,
-          "t": 2
-        },
-        {
-          "d": "2026-07-08",
-          "s": 0,
-          "t": 2
-        },
-        {
-          "d": "2026-07-19",
-          "s": 0,
-          "t": 2
-        },
-        {
-          "d": "2026-07-31",
-          "s": 0,
-          "t": 2
-        },
-        {
-          "d": "2026-08-11",
-          "s": 0,
-          "t": 2
-        },
-        {
-          "d": "2026-08-22",
-          "s": 0,
-          "t": 2
-        },
-        {
-          "d": "2026-09-02",
-          "s": 0,
-          "t": 2
-        },
-        {
-          "d": "2026-09-13",
-          "s": 5,
-          "t": 2
-        },
-        {
-          "d": "2026-09-24",
-          "s": 5,
-          "t": 2
-        },
-        {
-          "d": "2026-10-05",
-          "s": 5,
-          "t": 2
-        },
-        {
-          "d": "2026-10-16",
-          "s": 0,
-          "t": 2
-        },
-        {
-          "d": "2026-10-28",
-          "s": 0,
-          "t": 2
-        },
-        {
-          "d": "2026-11-08",
-          "s": 45,
-          "t": 5
-        },
-        {
-          "d": "2026-11-19",
-          "s": 45,
-          "t": 5
-        },
-        {
-          "d": "2026-11-30",
-          "s": 45,
-          "t": 5
-        }
-      ],
-      "slope30": 45,
-      "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVNMMVZMQUJkdm15c2xkeE51aHRNU0RDS0pYMVFQUE8xaHFnYzRGLVRUNlRXSUR1RGhnQjd6aVRuYWVsOWRFbEZ6REVWSDVURE1jSVhDdlJvbExUV29pSXF5dG04Q3ExeUtiQ1ppZzFSZVl5SG5HYUZuQ0ZUQ3RxZA?oc=5",
-      "statusLabel": "Declared",
-      "tags": [
-        "VP talk",
-        "deferring"
-      ],
-      "thumb": "assets/candidates/rubio/01_official_portrait_of_secretary_marco_rubio_cropped-thumb-96.webp",
-      "thumb2x": "assets/candidates/rubio/01_official_portrait_of_secretary_marco_rubio_cropped-thumb-192.webp",
-      "tier": 5,
-      "why": "Trump floats him as Vance's running mate, not a rival."
-    },
-    {
       "bucket": "soft",
       "conf": "Low",
       "delta": 5,
@@ -2299,125 +1912,6 @@
       ],
       "tier": 3,
       "why": "Confirmed from the review queue."
-    },
-    {
-      "bucket": "formal",
-      "conf": "Very high",
-      "delta": 10,
-      "early_states": {
-        "SC": 1
-      },
-      "early_states_last": {
-        "SC": "2026-05-28"
-      },
-      "headline": "Jo Jorgensen: South Carolina Libertarian Eyes 2028 Presidential Bid - FITSNews",
-      "id": "jorgensen",
-      "img": "assets/candidates/jorgensen/01_jo_jorgensen_portrait_3_jpg.jpg",
-      "keys": [
-        "exploratory",
-        "earlyState",
-        "declared"
-      ],
-      "lastSignal": "2026-05-28",
-      "name": "Jo Jorgensen",
-      "party": "Libertarian",
-      "quote": "",
-      "role": "2020 LP nominee",
-      "score": 40,
-      "series": [
-        {
-          "d": "2019-08-13",
-          "s": null,
-          "t": 5
-        },
-        {
-          "d": "2026-06-26",
-          "s": 45,
-          "t": 4
-        },
-        {
-          "d": "2026-07-07",
-          "s": 40,
-          "t": 4
-        },
-        {
-          "d": "2026-07-19",
-          "s": 40,
-          "t": 4
-        },
-        {
-          "d": "2026-07-30",
-          "s": 40,
-          "t": 4
-        },
-        {
-          "d": "2026-08-10",
-          "s": 40,
-          "t": 4
-        },
-        {
-          "d": "2026-08-21",
-          "s": 40,
-          "t": 4
-        },
-        {
-          "d": "2026-09-01",
-          "s": 30,
-          "t": 4
-        },
-        {
-          "d": "2026-09-13",
-          "s": 30,
-          "t": 4
-        },
-        {
-          "d": "2026-09-24",
-          "s": 30,
-          "t": 4
-        },
-        {
-          "d": "2026-10-05",
-          "s": 30,
-          "t": 4
-        },
-        {
-          "d": "2026-10-16",
-          "s": 30,
-          "t": 4
-        },
-        {
-          "d": "2026-10-27",
-          "s": 30,
-          "t": 4
-        },
-        {
-          "d": "2026-11-08",
-          "s": 40,
-          "t": 5
-        },
-        {
-          "d": "2026-11-19",
-          "s": 40,
-          "t": 5
-        },
-        {
-          "d": "2026-11-30",
-          "s": 40,
-          "t": 5
-        }
-      ],
-      "slope30": 0,
-      "slope7": 0,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTBxSzhLd3lsOEhqS3lLREF4SUVlcnhWdHhuRUFWWHh4bXFmSzhlTDBrczFNRDl1VExtOXRmWTB0clV6THktXzd3VjA2X2JtMFdhTTV4ZmVRS3VzYmxkWnBucVdMVnpRdEhuNUpFQXNmLWdaNlhoT3d0eGp4NWNvODdvRFdCdEI1b0hLNXZMdUxpd1F2Njg5SnI5QkpKa1I2ekgyNXRB?oc=5",
-      "statusLabel": "Declared",
-      "tags": [
-        "exploratory",
-        "Libertarian"
-      ],
-      "thumb": "assets/candidates/jorgensen/01_jo_jorgensen_portrait_3_jpg-thumb-96.webp",
-      "thumb2x": "assets/candidates/jorgensen/01_jo_jorgensen_portrait_3_jpg-thumb-192.webp",
-      "tier": 5,
-      "why": "Most concrete step on the Libertarian side."
     },
     {
       "bucket": "considering",
@@ -3011,6 +2505,237 @@
     },
     {
       "bucket": "formal",
+      "conf": "Very high",
+      "delta": 0,
+      "early_states": {
+        "SC": 1
+      },
+      "early_states_last": {
+        "SC": "2026-05-28"
+      },
+      "headline": "Jo Jorgensen: South Carolina Libertarian Eyes 2028 Presidential Bid - FITSNews",
+      "id": "jorgensen",
+      "img": "assets/candidates/jorgensen/01_jo_jorgensen_portrait_3_jpg.jpg",
+      "keys": [
+        "exploratory",
+        "earlyState"
+      ],
+      "lastSignal": "2026-05-28",
+      "name": "Jo Jorgensen",
+      "party": "Libertarian",
+      "quote": "",
+      "role": "2020 LP nominee",
+      "score": 30,
+      "series": [
+        {
+          "d": "2026-06-15",
+          "s": 45,
+          "t": 4
+        },
+        {
+          "d": "2026-06-27",
+          "s": 45,
+          "t": 4
+        },
+        {
+          "d": "2026-07-08",
+          "s": 40,
+          "t": 4
+        },
+        {
+          "d": "2026-07-19",
+          "s": 40,
+          "t": 4
+        },
+        {
+          "d": "2026-07-31",
+          "s": 40,
+          "t": 4
+        },
+        {
+          "d": "2026-08-11",
+          "s": 40,
+          "t": 4
+        },
+        {
+          "d": "2026-08-22",
+          "s": 40,
+          "t": 4
+        },
+        {
+          "d": "2026-09-02",
+          "s": 30,
+          "t": 4
+        },
+        {
+          "d": "2026-09-13",
+          "s": 30,
+          "t": 4
+        },
+        {
+          "d": "2026-09-24",
+          "s": 30,
+          "t": 4
+        },
+        {
+          "d": "2026-10-05",
+          "s": 30,
+          "t": 4
+        },
+        {
+          "d": "2026-10-16",
+          "s": 30,
+          "t": 4
+        },
+        {
+          "d": "2026-10-28",
+          "s": 30,
+          "t": 4
+        },
+        {
+          "d": "2026-11-08",
+          "s": 40,
+          "t": 4
+        },
+        {
+          "d": "2026-11-19",
+          "s": 40,
+          "t": 4
+        },
+        {
+          "d": "2026-11-30",
+          "s": 40,
+          "t": 4
+        }
+      ],
+      "slope30": 0,
+      "slope7": 0,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTBxSzhLd3lsOEhqS3lLREF4SUVlcnhWdHhuRUFWWHh4bXFmSzhlTDBrczFNRDl1VExtOXRmWTB0clV6THktXzd3VjA2X2JtMFdhTTV4ZmVRS3VzYmxkWnBucVdMVnpRdEhuNUpFQXNmLWdaNlhoT3d0eGp4NWNvODdvRFdCdEI1b0hLNXZMdUxpd1F2Njg5SnI5QkpKa1I2ekgyNXRB?oc=5",
+      "statusLabel": "Exploratory",
+      "tags": [
+        "exploratory",
+        "Libertarian"
+      ],
+      "thumb": "assets/candidates/jorgensen/01_jo_jorgensen_portrait_3_jpg-thumb-96.webp",
+      "thumb2x": "assets/candidates/jorgensen/01_jo_jorgensen_portrait_3_jpg-thumb-192.webp",
+      "tier": 4,
+      "why": "Most concrete step on the Libertarian side."
+    },
+    {
+      "bucket": "considering",
+      "conf": "Low",
+      "delta": 0,
+      "headline": "Sky News Australia. . Former CNN host Don Lemon has made another bizarre remark, this time saying that MAGA is America’s version of the Nazi party during his appearance on the Can’t be censored podcast. - facebook.com",
+      "id": "lemon",
+      "img": "assets/candidates/lemon/01_don_lemon_at_the_2018_pulitzer_prizes_jpg.jpg",
+      "keys": [
+        "softConsidering",
+        "mediaBlitz",
+        "consideringQuote"
+      ],
+      "lastSignal": "2026-11-20",
+      "name": "Don Lemon",
+      "party": "Democrat",
+      "quote": "I'm seriously considering it.",
+      "role": "Media figure",
+      "score": 30,
+      "series": [
+        {
+          "d": "2026-06-15",
+          "s": 22,
+          "t": 2
+        },
+        {
+          "d": "2026-06-27",
+          "s": 22,
+          "t": 2
+        },
+        {
+          "d": "2026-07-08",
+          "s": 22,
+          "t": 2
+        },
+        {
+          "d": "2026-07-19",
+          "s": 30,
+          "t": 3
+        },
+        {
+          "d": "2026-07-31",
+          "s": 30,
+          "t": 3
+        },
+        {
+          "d": "2026-08-11",
+          "s": 30,
+          "t": 3
+        },
+        {
+          "d": "2026-08-22",
+          "s": 25,
+          "t": 3
+        },
+        {
+          "d": "2026-09-02",
+          "s": 25,
+          "t": 3
+        },
+        {
+          "d": "2026-09-13",
+          "s": 25,
+          "t": 3
+        },
+        {
+          "d": "2026-09-24",
+          "s": 25,
+          "t": 3
+        },
+        {
+          "d": "2026-10-05",
+          "s": 25,
+          "t": 3
+        },
+        {
+          "d": "2026-10-16",
+          "s": 30,
+          "t": 3
+        },
+        {
+          "d": "2026-10-28",
+          "s": 30,
+          "t": 3
+        },
+        {
+          "d": "2026-11-08",
+          "s": 25,
+          "t": 3
+        },
+        {
+          "d": "2026-11-19",
+          "s": 30,
+          "t": 3
+        },
+        {
+          "d": "2026-11-30",
+          "s": 50,
+          "t": 3
+        }
+      ],
+      "slope30": 20,
+      "slope7": 0,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmd3eWdiNlFOVXpYdEpZYlZaTlc4ZXJOM08xb1M2OUo3cFhNV2tZY2FoUHFYdGVtMUVOaTl6d1E3YWs5SWVSbHBGYkJvRjZpY1htOEtJWndqUC1RazQwTEIzR3lqRmJZSDJ1eFdBWnlxVlB2ZEFjV1NLdXhMM1NuQV92bWdCM20wNE1RcUlpdUVMdnFCWUhTOUw4Q2RjOHNtZGVMTFZTTElJQ3BnX19FdmpubThrS0x5eDRabW5HQXFybFNmeXRzR2lmemhEd2t6ekRuVDRMM0lYRy1vTENCMg?oc=5",
+      "statusLabel": "Actively considering",
+      "tags": [
+        "celebrity",
+        "no structure"
+      ],
+      "thumb": "assets/candidates/lemon/01_don_lemon_at_the_2018_pulitzer_prizes_jpg-thumb-96.webp",
+      "thumb2x": "assets/candidates/lemon/01_don_lemon_at_the_2018_pulitzer_prizes_jpg-thumb-192.webp",
+      "tier": 3,
+      "why": "No party structure or office base — celebrity lane."
+    },
+    {
+      "bucket": "formal",
       "conf": "Medium",
       "delta": 0,
       "headline": "\"All options\" exploratory posture for 2028",
@@ -3344,6 +3069,120 @@
       "thumb2x": "assets/candidates/yang/01_andrew_yang_november_2023_jpg-thumb-192.webp",
       "tier": 2,
       "why": "Third-party/independent lane outside the two primaries."
+    },
+    {
+      "bucket": "out",
+      "conf": "Medium",
+      "delta": 0,
+      "headline": "Not planning a run; signals support for Vance",
+      "id": "rubio",
+      "img": "assets/candidates/rubio/01_official_portrait_of_secretary_marco_rubio_cropped.jpg",
+      "keys": [
+        "endorsedOther",
+        "staffing",
+        "earlyState",
+        "softConsidering"
+      ],
+      "lastSignal": "2026-11-19",
+      "name": "Marco Rubio",
+      "party": "Republican",
+      "quote": "",
+      "role": "Secretary of State",
+      "score": 17,
+      "series": [
+        {
+          "d": "2026-06-15",
+          "s": 5,
+          "t": 2
+        },
+        {
+          "d": "2026-06-27",
+          "s": 5,
+          "t": 2
+        },
+        {
+          "d": "2026-07-08",
+          "s": 0,
+          "t": 2
+        },
+        {
+          "d": "2026-07-19",
+          "s": 0,
+          "t": 2
+        },
+        {
+          "d": "2026-07-31",
+          "s": 0,
+          "t": 2
+        },
+        {
+          "d": "2026-08-11",
+          "s": 0,
+          "t": 2
+        },
+        {
+          "d": "2026-08-22",
+          "s": 0,
+          "t": 2
+        },
+        {
+          "d": "2026-09-02",
+          "s": 0,
+          "t": 2
+        },
+        {
+          "d": "2026-09-13",
+          "s": 5,
+          "t": 2
+        },
+        {
+          "d": "2026-09-24",
+          "s": 5,
+          "t": 2
+        },
+        {
+          "d": "2026-10-05",
+          "s": 5,
+          "t": 2
+        },
+        {
+          "d": "2026-10-16",
+          "s": 0,
+          "t": 2
+        },
+        {
+          "d": "2026-10-28",
+          "s": 0,
+          "t": 2
+        },
+        {
+          "d": "2026-11-08",
+          "s": 45,
+          "t": 2
+        },
+        {
+          "d": "2026-11-19",
+          "s": 45,
+          "t": 2
+        },
+        {
+          "d": "2026-11-30",
+          "s": 45,
+          "t": 2
+        }
+      ],
+      "slope30": 45,
+      "slope7": 0,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVNMMVZMQUJkdm15c2xkeE51aHRNU0RDS0pYMVFQUE8xaHFnYzRGLVRUNlRXSUR1RGhnQjd6aVRuYWVsOWRFbEZ6REVWSDVURE1jSVhDdlJvbExUV29pSXF5dG04Q3ExeUtiQ1ppZzFSZVl5SG5HYUZuQ0ZUQ3RxZA?oc=5",
+      "statusLabel": "Positioning",
+      "tags": [
+        "VP talk",
+        "deferring"
+      ],
+      "thumb": "assets/candidates/rubio/01_official_portrait_of_secretary_marco_rubio_cropped-thumb-96.webp",
+      "thumb2x": "assets/candidates/rubio/01_official_portrait_of_secretary_marco_rubio_cropped-thumb-192.webp",
+      "tier": 2,
+      "why": "Trump floats him as Vance's running mate, not a rival."
     },
     {
       "bucket": "considering",
@@ -4231,6 +4070,120 @@
     },
     {
       "bucket": "out",
+      "conf": "Noise",
+      "delta": 0,
+      "headline": "Hunter Biden reveals he's 'definitely not running' for office despite media tour - Fox News",
+      "id": "hunter",
+      "img": "assets/candidates/hunter/01_hunter_biden_september_30_2014_jpg.jpg",
+      "keys": [
+        "softConsidering",
+        "mediaBlitz",
+        "consideringQuote",
+        "ruledOut"
+      ],
+      "lastSignal": "2026-09-06",
+      "name": "Hunter Biden",
+      "party": "Democrat",
+      "quote": "Let's take another crack with a Biden.",
+      "role": "—",
+      "score": 0,
+      "series": [
+        {
+          "d": "2026-06-15",
+          "s": 17,
+          "t": 1
+        },
+        {
+          "d": "2026-06-27",
+          "s": 17,
+          "t": 1
+        },
+        {
+          "d": "2026-07-08",
+          "s": 12,
+          "t": 1
+        },
+        {
+          "d": "2026-07-19",
+          "s": 12,
+          "t": 1
+        },
+        {
+          "d": "2026-07-31",
+          "s": 12,
+          "t": 1
+        },
+        {
+          "d": "2026-08-11",
+          "s": 22,
+          "t": 2
+        },
+        {
+          "d": "2026-08-22",
+          "s": 50,
+          "t": 2
+        },
+        {
+          "d": "2026-09-02",
+          "s": 50,
+          "t": 2
+        },
+        {
+          "d": "2026-09-13",
+          "s": 50,
+          "t": 2
+        },
+        {
+          "d": "2026-09-24",
+          "s": 50,
+          "t": 2
+        },
+        {
+          "d": "2026-10-05",
+          "s": 50,
+          "t": 2
+        },
+        {
+          "d": "2026-10-16",
+          "s": 45,
+          "t": 2
+        },
+        {
+          "d": "2026-10-28",
+          "s": 45,
+          "t": 2
+        },
+        {
+          "d": "2026-11-08",
+          "s": 45,
+          "t": 2
+        },
+        {
+          "d": "2026-11-19",
+          "s": 45,
+          "t": 2
+        },
+        {
+          "d": "2026-11-30",
+          "s": 45,
+          "t": 2
+        }
+      ],
+      "slope30": 0,
+      "slope7": 0,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjJwVXJsN2hzcUR0VWJJWlZfaEJ2dHQ4d2RxOTJVVUlEVzlISTdIUUhnLXphU3Z1UFdrLXVoMWlrTkxDbEpqb0xMUnppRmUxSWN6RVhEYWV1aGFILUtYUk10VFFzVnM1MVlyWF9WZWs1NTBtOXFCelRnQlpRQkYxV01ub2FwUXJKdXl1c08tcndrdTZOZnp6REVWa0ZrZDBOVnlrVTln0gGrAUFVX3lxTE1QU0Rka3VuaUpNaTY5MDFUTW4tQngwMExTbUlWemtEYTJ4TnBGZjZGUkJEWXNicG45Y0VNV21hLWN5OXVlLVJfd0dVNlBFU0ljeFh6c3l3U2RCOVZYX2lDVXh5U09YWnZxQmh3MlIzMFlWRVg0cHZjNTlHTjRvd29La3lHMzg4V1RWZnRwNnJzQkpqbHI4MFpmaklfZVlpVFEyRFlHbWxORDBOOA?oc=5",
+      "statusLabel": "Ruled out",
+      "tags": [
+        "noise",
+        "troll"
+      ],
+      "thumb": "assets/candidates/hunter/01_hunter_biden_september_30_2014_jpg-thumb-96.webp",
+      "thumb2x": "assets/candidates/hunter/01_hunter_biden_september_30_2014_jpg-thumb-192.webp",
+      "tier": 0,
+      "why": "Joke/troll posting, incl. VP talk with Newsom — not a real candidacy."
+    },
+    {
+      "bucket": "out",
       "conf": "High",
       "delta": 0,
       "early_states": {
@@ -4931,19 +4884,6 @@
   "schema": "hatinring.v1",
   "timeline": [
     {
-      "date": "2019-08-13",
-      "direction": "up",
-      "from": 4,
-      "fromLabel": "Exploratory",
-      "id": "jorgensen",
-      "name": "Jo Jorgensen",
-      "party": "Libertarian",
-      "reason": "Filed FEC Statement of Candidacy (Form 2)",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
       "date": "2025-10-01",
       "direction": "up",
       "from": 2,
@@ -4981,19 +4921,6 @@
       "reconstructed": false,
       "to": 2,
       "toLabel": "Positioning"
-    },
-    {
-      "date": "2026-02-19",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "kelly",
-      "name": "Mark Kelly",
-      "party": "Democrat",
-      "reason": "Trump’s call for Mark Kelly’s execution may have launched his campaign for president - Arizona Mirror",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
     },
     {
       "date": "2026-04-08",
@@ -5061,19 +4988,6 @@
       "toLabel": "Floated"
     },
     {
-      "date": "2026-06-23",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "kelly",
-      "name": "Mark Kelly",
-      "party": "Democrat",
-      "reason": "",
-      "reconstructed": true,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
       "date": "2026-07-17",
       "direction": "up",
       "from": 2,
@@ -5113,32 +5027,6 @@
       "toLabel": "Positioning"
     },
     {
-      "date": "2026-08-04",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "newsom",
-      "name": "Gavin Newsom",
-      "party": "Democrat",
-      "reason": "Opinion | Which version of Gavin Newsom will voters see if he launches a presidential campaign? - calmatters.org",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-08-09",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "newsom",
-      "name": "Gavin Newsom",
-      "party": "Democrat",
-      "reason": "",
-      "reconstructed": true,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
       "date": "2026-08-10",
       "direction": "up",
       "from": 2,
@@ -5163,58 +5051,6 @@
       "reconstructed": true,
       "to": 3,
       "toLabel": "Considering"
-    },
-    {
-      "date": "2026-08-22",
-      "direction": "up",
-      "from": 2,
-      "fromLabel": "Positioning",
-      "id": "hunter",
-      "name": "Hunter Biden",
-      "party": "Democrat",
-      "reason": "‘Real Time’: Hunter Biden Shoots Down Presidential Bid, Jokes “Check If I Relapsed” If He Ever Announces Run - Deadline",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-09-03",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "vance",
-      "name": "J.D. Vance",
-      "party": "Republican",
-      "reason": "Ted Cruz Is Testing the Waters for a 2028 Run—and Taking Swipes at JD Vance - WSJ",
-      "reconstructed": false,
-      "to": 4,
-      "toLabel": "Exploratory"
-    },
-    {
-      "date": "2026-09-08",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "cruz",
-      "name": "Ted Cruz",
-      "party": "Republican",
-      "reason": "Fox’s Larry Kudlow Suggests Ted Cruz Announce Presidential Bid in November: ‘You Might Wanna Think About It’ - Yahoo",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-09-09",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "cruz",
-      "name": "Ted Cruz",
-      "party": "Republican",
-      "reason": "",
-      "reconstructed": true,
-      "to": 5,
-      "toLabel": "Declared"
     },
     {
       "date": "2026-09-12",
@@ -5295,32 +5131,6 @@
       "toLabel": "Considering"
     },
     {
-      "date": "2026-10-02",
-      "direction": "up",
-      "from": 4,
-      "fromLabel": "Exploratory",
-      "id": "vance",
-      "name": "J.D. Vance",
-      "party": "Republican",
-      "reason": "Vance: 'Really obvious' Cruz is running for president",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-10-03",
-      "direction": "up",
-      "from": 4,
-      "fromLabel": "Exploratory",
-      "id": "vance",
-      "name": "J.D. Vance",
-      "party": "Republican",
-      "reason": "",
-      "reconstructed": true,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
       "date": "2026-10-05",
       "direction": "up",
       "from": 2,
@@ -5360,71 +5170,6 @@
       "toLabel": "Considering"
     },
     {
-      "date": "2026-10-31",
-      "direction": "up",
-      "from": 4,
-      "fromLabel": "Exploratory",
-      "id": "jorgensen",
-      "name": "Jo Jorgensen",
-      "party": "Libertarian",
-      "reason": "",
-      "reconstructed": true,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-11-05",
-      "direction": "up",
-      "from": 2,
-      "fromLabel": "Positioning",
-      "id": "rubio",
-      "name": "Marco Rubio",
-      "party": "Republican",
-      "reason": "Marco Rubio expected to step down and launch bid to be next US president - The Independent",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-11-06",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "khanna",
-      "name": "Ro Khanna",
-      "party": "Democrat",
-      "reason": "Ro Khanna's Supporters Launch Campaign To Draft Indian-American Into 2028 Presidential Race - indica News",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-11-06",
-      "direction": "up",
-      "from": 2,
-      "fromLabel": "Positioning",
-      "id": "rubio",
-      "name": "Marco Rubio",
-      "party": "Republican",
-      "reason": "",
-      "reconstructed": true,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-11-10",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "aoc",
-      "name": "Alexandria Ocasio-Cortez",
-      "party": "Democrat",
-      "reason": "Progressive org launches campaign urging AOC to run for president while progressives eye socialist candidate - Fox News",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
       "date": "2026-11-11",
       "direction": "up",
       "from": 2,
@@ -5436,19 +5181,6 @@
       "reconstructed": false,
       "to": 3,
       "toLabel": "Considering"
-    },
-    {
-      "date": "2026-11-12",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "aoc",
-      "name": "Alexandria Ocasio-Cortez",
-      "party": "Democrat",
-      "reason": "",
-      "reconstructed": true,
-      "to": 5,
-      "toLabel": "Declared"
     },
     {
       "date": "2026-11-16",
@@ -5475,32 +5207,6 @@
       "reconstructed": true,
       "to": 3,
       "toLabel": "Considering"
-    },
-    {
-      "date": "2026-11-20",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "lemon",
-      "name": "Don Lemon",
-      "party": "Democrat",
-      "reason": "Don Lemon gives condition for presidential bid",
-      "reconstructed": false,
-      "to": 5,
-      "toLabel": "Declared"
-    },
-    {
-      "date": "2026-11-21",
-      "direction": "up",
-      "from": 3,
-      "fromLabel": "Considering",
-      "id": "lemon",
-      "name": "Don Lemon",
-      "party": "Democrat",
-      "reason": "",
-      "reconstructed": true,
-      "to": 5,
-      "toLabel": "Declared"
     }
   ]
 }
