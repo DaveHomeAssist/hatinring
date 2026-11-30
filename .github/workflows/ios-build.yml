@@ -15,13 +15,16 @@ on:
       - .github/workflows/ios-build.yml
   pull_request:
     paths:
+      # ios-build.yml itself is deliberately not listed, so editing this
+      # workflow in a PR does not start a hosted macOS run.
       - _hat-in-ring-src/ios/**
-      - .github/workflows/ios-build.yml
-  workflow_run:
-    workflows:
-      - hat-in-ring
-    types:
-      - completed
+  # Daily workflow_run trigger (after every hat-in-ring ingest) removed
+  # 2026-11-30. GitHub resolves `runs-on: macos-14` to the
+  # macos-14-arm64-us-default configuration, which it reports as "not
+  # supported", so every daily run has been cancelled within 0 seconds since
+  # Nov 6 2026 (last success Nov 5). The website does not depend on this
+  # workflow. Run it by hand (workflow_dispatch) once a supported macOS runner
+  # is chosen; runs-on is intentionally left unchanged here.
   workflow_dispatch:
 
 permissions:
