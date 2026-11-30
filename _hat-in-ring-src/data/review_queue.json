@@ -3389,5 +3389,17 @@
     ],
     "rid": "ebf349edc33b",
     "kind": "discovery"
+  },
+  {
+    "name": "PODCAST: China boost lifts tech",
+    "headline": "PODCAST: China boost lifts tech - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUxDcmFlaWNUU0dyU1hBUHdKX1BNV1QwUGxaSVlOTmNaNTQ3Rmd4WHpCMHRCbFBteFVTS1pyN2VMWjZsOXE1REg5cGcza213R21MbDJtWGxjTzE5VHBEYUU5eHpyVkZkZThSS203R3lteFVZOUJEc01XdUhocUxBOEN0aFVRdlZtQ0JjYXpZdlM?oc=5",
+    "source": "Reuters",
+    "date": "2026-11-27",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "8db8dc946bd4",
+    "kind": "discovery"
   }
 ]

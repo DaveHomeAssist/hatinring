@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "movers": [
     {
       "id": "rubio",
@@ -95,7 +95,7 @@
     }
   ],
   "transitions": [],
-  "review_count": 278,
+  "review_count": 279,
   "totals": {
     "tracked": 41,
     "formal": 3,
