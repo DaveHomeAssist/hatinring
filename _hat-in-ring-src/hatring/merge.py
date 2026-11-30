@@ -32,6 +32,12 @@ _KEY_STRENGTH = {"declared": 5, "exploratory": 4, "consideringQuote": 3,
                  "ruledOut": 3, "softConsidering": 2, "barred": 6}
 
 _DOWNGRADE_KEYS = {"ruledOut", "barred"}
+# Status escalations toward a run. News may only apply these when the item came
+# from a trusted source (classify.is_trusted); everything else waits for a
+# human `confirm` in data/review_decisions.json. FEC filings are authoritative
+# and use apply_fec, which this gate does not touch.
+_ESCALATION_KEYS = {"declared", "exploratory"}
+ESCALATION_NOTE = "escalation — needs a trusted source or human review"
 
 
 def review_rid(name: str, url: str, keys) -> str:
@@ -43,6 +49,8 @@ def review_rid(name: str, url: str, keys) -> str:
 def _review_kind(item: dict) -> str:
     if item.get("fec_id"):
         return "fec"
+    if (item.get("note") or "").startswith("escalation"):
+        return "escalation"
     if item.get("note") or (_DOWNGRADE_KEYS & set(item.get("keys") or [])):
         return "denial"
     return "discovery"
@@ -155,6 +163,17 @@ def _append_jsonl(path: Path, rows: list[dict]) -> None:
             f.write(json.dumps(r) + "\n")
 
 
+# The dashboard's "Formal" tile counts bucket == "formal" while the badges show
+# the key-derived status label. Keep them in step: whenever an escalation lands
+# (Declared / Exploratory), the record's posture bucket becomes "formal" too.
+_FORMAL_TIERS = {4, 5}
+
+
+def _sync_formal_bucket(rec: dict) -> None:
+    if _status(rec.get("keys", []))[0] in _FORMAL_TIERS:
+        rec["bucket"] = "formal"
+
+
 def _strength(keys) -> int:
     return max((_KEY_STRENGTH.get(k, 1) for k in keys), default=0)
 
@@ -190,8 +209,17 @@ class Dataset:
                                 "url": c.url, "source": c.source, "date": c.date,
                                 "keys": [k for k in c.keys if k in DOWNGRADES],
                                 "note": "denial/downgrade — confirm before applying"})
+        # Escalations (Declared / Exploratory) from an untrusted outlet are never
+        # applied on keyword evidence alone: hold them for a human, apply the rest.
+        held = set()
+        if _ESCALATION_KEYS & set(c.keys) and not getattr(c, "trusted", False):
+            held = _ESCALATION_KEYS & set(c.keys)
+            self.review.append({"name": rec["name"], "headline": c.headline,
+                                "url": c.url, "source": c.source, "date": c.date,
+                                "keys": sorted(held), "note": ESCALATION_NOTE,
+                                "kind": "escalation"})
         for k in c.keys:
-            if k in DOWNGRADES:
+            if k in DOWNGRADES or k in held:
                 continue
             if k not in rec["keys"]:
                 rec["keys"].append(k)
@@ -209,11 +237,13 @@ class Dataset:
         # Dated, sourced evidence trail for the per-candidate page (bounded). One
         # entry per applied news signal; idempotent (update() skips seen sids).
         # Kept OUT of the dashboard SEED via build._DROP.
-        applied_keys = [k for k in c.keys if k not in DOWNGRADES]
+        applied_keys = [k for k in c.keys if k not in DOWNGRADES and k not in held]
         if applied_keys:
-            rec.setdefault("evidence", []).append(
-                {"date": c.date, "headline": c.headline, "url": c.url,
-                 "keys": applied_keys, "conf": c.confidence})
+            ev = {"date": c.date, "headline": c.headline, "url": c.url,
+                  "keys": applied_keys, "conf": c.confidence}
+            if getattr(c, "trusted", False):
+                ev["trusted"] = True
+            rec.setdefault("evidence", []).append(ev)
             rec["evidence"] = rec["evidence"][-24:]
             changed = True
         # Refresh the signal date, but never overwrite human-authored display
@@ -233,6 +263,7 @@ class Dataset:
             rec.setdefault("history", []).append(
                 {"date": c.date, "from": before_tier, "to": after_tier,
                  "reason": c.headline})
+            _sync_formal_bucket(rec)
         return changed
 
     # ---- applying one FEC signal (authoritative) -----------------------
@@ -300,6 +331,7 @@ class Dataset:
                     {"date": fdate, "from": before, "to": after,
                      "reason": sig.headline})
             rec["conf"] = sig.confidence
+            _sync_formal_bucket(rec)
             changed = True
         return changed
 
@@ -436,4 +468,6 @@ class Dataset:
                 {"date": (item.get("date") or self.today.isoformat())[:10],
                  "from": before_tier, "to": after_tier,
                  "reason": "confirmed from review: " + item.get("headline", "")})
+        if changed:
+            _sync_formal_bucket(rec)
         return changed

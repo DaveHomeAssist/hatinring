@@ -84,8 +84,8 @@
     .hir-page-heading{align-items:flex-start!important}
     .hir-page-heading h1{font-size:26px!important}
     .hir-page-heading p{text-wrap:balance}
-    .hir-stats{display:flex!important;gap:8px!important;margin-bottom:16px!important;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
-    .hir-stat-card{flex:0 0 142px!important;padding:10px 11px!important;min-height:76px;scroll-snap-align:start}
+    .hir-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin-bottom:16px!important}
+    .hir-stat-card{min-width:0;padding:10px 11px!important;min-height:76px}
     .hir-toolbar{display:grid!important;grid-template-columns:1fr!important;gap:8px!important}
     .hir-search{min-width:0!important;width:100%!important}
     .hir-toolbar select{width:100%!important}
@@ -107,6 +107,24 @@
     .hir-wire-lead h2,.hir-wire-card p,.hir-wire-lead-byline span{overflow-wrap:anywhere}
     .hir-wire-river{columns:1!important;column-gap:0!important}
     .hir-footer-inner{padding:16px 14px!important}
+  }
+  /* Phones (<=480px): 2-up stat tiles; the leaderboard drops Lane, Last signal
+     and Confidence (all still on the dossier) so it fits without side-scroll. */
+  @media (max-width:480px){
+    .hir-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+    .hir-board{min-width:0!important;table-layout:auto}
+    .hir-board th:nth-child(3),.hir-board td:nth-child(3),
+    .hir-board th:nth-child(6),.hir-board td:nth-child(6),
+    .hir-board th:nth-child(7),.hir-board td:nth-child(7){display:none}
+    .hir-board th,.hir-board td{padding-left:6px!important;padding-right:6px!important}
+    .hir-board td:nth-child(2) span{white-space:normal!important}
+    .hir-board td:nth-child(5)>span>span:last-child{display:none!important}
+    .hir-board th button{padding-left:0!important;padding-right:0!important;letter-spacing:0!important;min-width:0!important}
+    .hir-board td:nth-child(4) span{white-space:normal!important}
+    .hir-board td:nth-child(2) button{padding-left:4px!important;padding-right:4px!important}
+    .hir-board td:nth-child(2) button>span{gap:6px!important}
+    .hir-board td:nth-child(2) button>span>span:first-child{display:none!important}
+    .hir-board th{font-size:9.5px!important}
   }
 </style>
 </helmet>
@@ -268,7 +286,7 @@
             <span style="font-size:11.5px;color:#6A6450;font-family:'Space Mono',monospace">{{ shownText }}</span>
           </div>
           <div style="overflow-x:auto" class="hir-scroll">
-          <table style="width:100%;border-collapse:collapse;min-width:660px">
+          <table class="hir-board" style="width:100%;border-collapse:collapse;min-width:660px">
             <thead><tr>
               <th style="padding:10px 14px;font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:#6A6450;font-weight:700;white-space:nowrap;background:#F3ECDA;border-bottom:1px solid #E0D7C1;text-align:right">#</th>
               <sc-for list="{{ cols }}" as="col" hint-placeholder-count="6">

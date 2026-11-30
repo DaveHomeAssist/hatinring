@@ -169,7 +169,7 @@ def test_review_queue_schema():
         if "rid" in r:
             assert re.fullmatch(r"[0-9a-f]{12}", r["rid"]), f"{tag}: bad rid {r['rid']!r}"
         if "kind" in r:
-            assert r["kind"] in {"discovery", "denial", "fec"}, f"{tag}: bad kind {r['kind']!r}"
+            assert r["kind"] in {"discovery", "denial", "fec", "escalation"}, f"{tag}: bad kind {r['kind']!r}"
 
 
 # ---- signals.jsonl ----------------------------------------------------------

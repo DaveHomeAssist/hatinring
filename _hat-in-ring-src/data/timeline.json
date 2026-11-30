@@ -1,18 +1,5 @@
 [
   {
-    "id": "jorgensen",
-    "name": "Jo Jorgensen",
-    "party": "Libertarian",
-    "date": "2019-08-13",
-    "from": 4,
-    "to": 5,
-    "fromLabel": "Exploratory",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Filed FEC Statement of Candidacy (Form 2)",
-    "reconstructed": false
-  },
-  {
     "id": "yang",
     "name": "Andrew Yang",
     "party": "Independent",
@@ -49,19 +36,6 @@
     "toLabel": "Positioning",
     "direction": "up",
     "reason": "Special Interests Are Fueling Gov. Josh Green’s Anti-RFK Jr. Super PAC - civilbeat.org",
-    "reconstructed": false
-  },
-  {
-    "id": "kelly",
-    "name": "Mark Kelly",
-    "party": "Democrat",
-    "date": "2026-02-19",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Trump’s call for Mark Kelly’s execution may have launched his campaign for president - Arizona Mirror",
     "reconstructed": false
   },
   {
@@ -130,19 +104,6 @@
     "reconstructed": false
   },
   {
-    "id": "kelly",
-    "name": "Mark Kelly",
-    "party": "Democrat",
-    "date": "2026-06-23",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
     "id": "lemon",
     "name": "Don Lemon",
     "party": "Democrat",
@@ -182,32 +143,6 @@
     "reconstructed": true
   },
   {
-    "id": "newsom",
-    "name": "Gavin Newsom",
-    "party": "Democrat",
-    "date": "2026-08-04",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Opinion | Which version of Gavin Newsom will voters see if he launches a presidential campaign? - calmatters.org",
-    "reconstructed": false
-  },
-  {
-    "id": "newsom",
-    "name": "Gavin Newsom",
-    "party": "Democrat",
-    "date": "2026-08-09",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
     "id": "aoc",
     "name": "Alexandria Ocasio-Cortez",
     "party": "Democrat",
@@ -229,58 +164,6 @@
     "to": 3,
     "fromLabel": "Positioning",
     "toLabel": "Considering",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
-    "id": "hunter",
-    "name": "Hunter Biden",
-    "party": "Democrat",
-    "date": "2026-08-22",
-    "from": 2,
-    "to": 5,
-    "fromLabel": "Positioning",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "‘Real Time’: Hunter Biden Shoots Down Presidential Bid, Jokes “Check If I Relapsed” If He Ever Announces Run - Deadline",
-    "reconstructed": false
-  },
-  {
-    "id": "vance",
-    "name": "J.D. Vance",
-    "party": "Republican",
-    "date": "2026-09-03",
-    "from": 3,
-    "to": 4,
-    "fromLabel": "Considering",
-    "toLabel": "Exploratory",
-    "direction": "up",
-    "reason": "Ted Cruz Is Testing the Waters for a 2028 Run—and Taking Swipes at JD Vance - WSJ",
-    "reconstructed": false
-  },
-  {
-    "id": "cruz",
-    "name": "Ted Cruz",
-    "party": "Republican",
-    "date": "2026-09-08",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Fox’s Larry Kudlow Suggests Ted Cruz Announce Presidential Bid in November: ‘You Might Wanna Think About It’ - Yahoo",
-    "reconstructed": false
-  },
-  {
-    "id": "cruz",
-    "name": "Ted Cruz",
-    "party": "Republican",
-    "date": "2026-09-09",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
     "direction": "up",
     "reason": "",
     "reconstructed": true
@@ -364,32 +247,6 @@
     "reconstructed": true
   },
   {
-    "id": "vance",
-    "name": "J.D. Vance",
-    "party": "Republican",
-    "date": "2026-10-02",
-    "from": 4,
-    "to": 5,
-    "fromLabel": "Exploratory",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Vance: 'Really obvious' Cruz is running for president",
-    "reconstructed": false
-  },
-  {
-    "id": "vance",
-    "name": "J.D. Vance",
-    "party": "Republican",
-    "date": "2026-10-03",
-    "from": 4,
-    "to": 5,
-    "fromLabel": "Exploratory",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
     "id": "kennedy",
     "name": "John Kennedy",
     "party": "Republican",
@@ -429,71 +286,6 @@
     "reconstructed": false
   },
   {
-    "id": "jorgensen",
-    "name": "Jo Jorgensen",
-    "party": "Libertarian",
-    "date": "2026-10-31",
-    "from": 4,
-    "to": 5,
-    "fromLabel": "Exploratory",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
-    "id": "rubio",
-    "name": "Marco Rubio",
-    "party": "Republican",
-    "date": "2026-11-05",
-    "from": 2,
-    "to": 5,
-    "fromLabel": "Positioning",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Marco Rubio expected to step down and launch bid to be next US president - The Independent",
-    "reconstructed": false
-  },
-  {
-    "id": "khanna",
-    "name": "Ro Khanna",
-    "party": "Democrat",
-    "date": "2026-11-06",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Ro Khanna's Supporters Launch Campaign To Draft Indian-American Into 2028 Presidential Race - indica News",
-    "reconstructed": false
-  },
-  {
-    "id": "rubio",
-    "name": "Marco Rubio",
-    "party": "Republican",
-    "date": "2026-11-06",
-    "from": 2,
-    "to": 5,
-    "fromLabel": "Positioning",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
-    "id": "aoc",
-    "name": "Alexandria Ocasio-Cortez",
-    "party": "Democrat",
-    "date": "2026-11-10",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Progressive org launches campaign urging AOC to run for president while progressives eye socialist candidate - Fox News",
-    "reconstructed": false
-  },
-  {
     "id": "buttigieg",
     "name": "Pete Buttigieg",
     "party": "Democrat",
@@ -505,19 +297,6 @@
     "direction": "up",
     "reason": "Pete Buttigieg, mulling a presidential bid, announces a new book - The Washington Post",
     "reconstructed": false
-  },
-  {
-    "id": "aoc",
-    "name": "Alexandria Ocasio-Cortez",
-    "party": "Democrat",
-    "date": "2026-11-12",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
   },
   {
     "id": "slotkin",
@@ -541,32 +320,6 @@
     "to": 3,
     "fromLabel": "Positioning",
     "toLabel": "Considering",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
-    "id": "lemon",
-    "name": "Don Lemon",
-    "party": "Democrat",
-    "date": "2026-11-20",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Don Lemon gives condition for presidential bid",
-    "reconstructed": false
-  },
-  {
-    "id": "lemon",
-    "name": "Don Lemon",
-    "party": "Democrat",
-    "date": "2026-11-21",
-    "from": 3,
-    "to": 5,
-    "fromLabel": "Considering",
-    "toLabel": "Declared",
     "direction": "up",
     "reason": "",
     "reconstructed": true

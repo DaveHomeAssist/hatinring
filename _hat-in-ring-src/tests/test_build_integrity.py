@@ -125,8 +125,14 @@ def test_mobile_layout_contract_present(tmp_path):
         "input,select{font-size:16px!important}",
         "class=\"hir-header-inner\"",
         "class=\"hir-stats\"",
-        "display:flex!important",
-        "scroll-snap-type:x proximity",
+        # 2026-11-30: tiles are a wrapping grid (3-up <=768px, 2-up <=480px)
+        # instead of a side-scrolling strip, and the leaderboard sheds low-
+        # priority columns on phones so nothing runs off the right edge.
+        ".hir-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important",
+        "@media (max-width:480px)",
+        ".hir-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}",
+        "class=\"hir-board\"",
+        ".hir-board{min-width:0!important",
         "class=\"hir-field-grid\"",
         "class=\"hir-dossier-layout\"",
         "class=\"hir-wire-river\"",
