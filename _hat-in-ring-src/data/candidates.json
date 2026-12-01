@@ -1016,11 +1016,12 @@
     "keys": [
       "consideringQuote",
       "earlyState",
-      "donors"
+      "donors",
+      "softConsidering"
     ],
     "conf": "High",
     "delta": 0,
-    "lastSignal": "2026-11-18",
+    "lastSignal": "2026-11-30",
     "headline": "Khanna finishes another New Hampshire visit as he considers White House run - WMUR",
     "why": "First clear public timeline from the progressive-pragmatist lane.",
     "quote": "We'll look at that after the midterms.",
@@ -1118,6 +1119,15 @@
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMG9GWjNUcC1OU0pGTkw3REhqRjB2Vmppd0tYalZxZERpbmkya00wa0RiNkNnQ0lWZW95THJGcnB3YmVsaVB2QmszZUNtLVdyeEpDakUxOVhaRWt4WW1QWEhzR0ZEV3FvelNrdGh5OWV1NF9LMVlmZHZHTURaSzZNMERCNElBRWozMXJlVElmbVA5dFV0LTBSV3R0R2tLRWhxX2diZUJYNkN5Z01ZdWNtdW8tQW51bm9zMWJlYjVVRE4?oc=5",
         "keys": [
           "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-30",
+        "headline": "Ro Khanna Leaves Door Open for 2028 Presidential Bid, Calls for Campaign Finance Reform - INDIA New England News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnV6Z2hLWnVoSTZCblRQaEdmc240RVFMRjJJVVRGTV9ySDJZbGtfQ3E0TzdLeXk0NGZDX2N5dGJOcTFoVThiY3hwQUVZYTF5Mk9mckx6ZFh6N3pKS3Z3WENNV1lqN01STmZKajlxbVk4d1p5d1gzX3NTdXA4eVFZUXVsZEFDU2JBcldTSlRNMzJFaG9NWElyZFAycXBRaG4tQUdQRVJlTllKUnFYQzZxb2tFbHF5Zw?oc=5",
+        "keys": [
+          "softConsidering"
         ],
         "conf": "Low"
       }
@@ -1827,8 +1837,8 @@
       "softConsidering"
     ],
     "conf": "Medium",
-    "delta": 10,
-    "lastSignal": "2026-09-05",
+    "delta": 5,
+    "lastSignal": "2026-11-30",
     "headline": "DeSantis Refuses to Rule Out 2028 Run After ‘Begging’ Trump for New Job - The Daily Beast",
     "why": "2024 national org still partly intact; term-limited in 2026.",
     "quote": "We'll see. You never know.",
@@ -1866,6 +1876,15 @@
           "earlyState"
         ],
         "conf": "Low"
+      },
+      {
+        "date": "2026-11-30",
+        "headline": "Ron DeSantis is weighing a 2028 bid. His former advisers have reservations - CNN",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JekwwRUoxOVNMSjBON2ZGN3Vla1dEcXpjVk5VbDBpZ0FDalBwTFJiNU5TR3pjaWwzMEtIUE8yTDI4UmF3cXFscnRYWDFwWHAtS2NuaHpqTFlsbnlHWFl1Mnh6QXpvdW1xVXNlNEJabnlfWnQ1YjZ3M0I1bm9SUWs?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "High"
       }
     ],
     "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdC1YZ0Ywd0JkZ05HdHlxY0xOZjFIekdybmlNeG9HSW5QNjF5YkptYk5zTVlyUDZmTXloNTRseTB5Qmk4MlBTYUR3NFJMY3M2TVhselR3bFg0dm5zdzdTVG40LTdkbGtjNnF2TmtRQldCTFJMZE9WYkE5bHZTWGhra3VRS2tCZlBjN0VmYmVoRTR4YmFPdWF3bnFqR1RhSjljTklCcVlNb2l5LU5WOTZhOWN4SUpTaHBGS0tpbkpkNHJ2MmM?oc=5",
@@ -2431,7 +2450,7 @@
     ],
     "conf": "Medium",
     "delta": 0,
-    "lastSignal": "2026-11-19",
+    "lastSignal": "2026-11-30",
     "headline": "Alexandria Ocasio-Cortez won't rule out running for senator or president in 2028 - NBC New York",
     "why": "Massive small-dollar base; leads some progressive polls.",
     "quote": "",
@@ -2625,6 +2644,15 @@
         "date": "2026-11-19",
         "headline": "AOC leaves door open to 2028 presidential run, signals willingness to work with Trump - Fox News",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1JWMUJMQjR3Nko1czJHaTQzTlZSTmZmNjI5ZWwzaWl0LWRCT2VWVGc5dEU3VzJfTVFhYUZ5QlkxQWEzTG5vS2pwbG54cHpvQ1NLazU1RUV2M0plTDRQU1RnYzBabWhocHpxZDZYNzFsQU1uaDlmejI1enBTSmZlNkliMUpjVGsyNkJTMEpLOEcwOG5FdjBLcm5pLTJzX1FVNkUzS2Jpa2J6d9IBrwFBVV95cUxNMjl1UVBOVnZWYWlkakEwQjVvNVZHdjdWTDdXdGpwMHlwd0s5TkNMWmJEZktmbmV0a183NEt3YU5mbzM4bWpEbWd4dUR2S3A0QzNmMG0ydjRkcHJWYjlqUk1mX0QzX21ldV9lMzlVWmNiV2xEb1Zza2pzbXV0NUowQmV1WHlCV0FPVlhlWkJpbnFRUDN4allZUzdoLWF3cHdoNExzRHBvQkV2SUY1dU9J?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-30",
+        "headline": "Ro Khanna Says Alexandria Ocasio-Cortez's 2028 Presidential Bid Won't Rule Out His Own Chances - indica News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeG1QcXFIZGR4dlVLOU1iRzdYRWI5U24wajE5WVc0X0czUU02STZnbk9FNnJlQ3l1UEVlQlZKT24zQ2NKN1lmVnNPMmhmb01ROWVmUlBQVkxmR0ZpUkJPQkJwWWtYQUtpN2E2Mi02UHdydkRfMVltZ0Vzd1NfSVJqdUtQLXhQMUtwcFVTT3VUVGlkazZfcU9NUlhnYmViaGUxd09JNzhnMWJsZ0dvWTRidjA3TGpOWGM?oc=5",
         "keys": [
           "softConsidering"
         ],
@@ -3279,6 +3307,15 @@
           "consideringQuote"
         ],
         "conf": "Low"
+      },
+      {
+        "date": "2026-09-06",
+        "headline": "Hunter Biden Says He May Consider a 2028 Presidential Run - Mezha.net",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aS2dlNmd6VEdVSEFCYkI0T0s0bGlzM1lQOUxKa2VQVjdZLU51c3liby1lWkhVaHVTSGlUNlBiMjZGNHNvM24xU1RZbnU2TmdhQ3dxc2hVX3pSN0poMGNQUTg4WWVlODhU?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
       }
     ],
     "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjJwVXJsN2hzcUR0VWJJWlZfaEJ2dHQ4d2RxOTJVVUlEVzlISTdIUUhnLXphU3Z1UFdrLXVoMWlrTkxDbEpqb0xMUnppRmUxSWN6RVhEYWV1aGFILUtYUk10VFFzVnM1MVlyWF9WZWs1NTBtOXFCelRnQlpRQkYxV01ub2FwUXJKdXl1c08tcndrdTZOZnp6REVWa0ZrZDBOVnlrVTln0gGrAUFVX3lxTE1QU0Rka3VuaUpNaTY5MDFUTW4tQngwMExTbUlWemtEYTJ4TnBGZjZGUkJEWXNicG45Y0VNV21hLWN5OXVlLVJfd0dVNlBFU0ljeFh6c3l3U2RCOVZYX2lDVXh5U09YWnZxQmh3MlIzMFlWRVg0cHZjNTlHTjRvd29La3lHMzg4V1RWZnRwNnJzQkpqbHI4MFpmaklfZVlpVFEyRFlHbWxORDBOOA?oc=5",
@@ -3661,7 +3698,7 @@
     ],
     "conf": "Medium",
     "delta": 0,
-    "lastSignal": "2026-03-01",
+    "lastSignal": "2026-11-30",
     "headline": "Said yes, then later reporting: no longer considering",
     "why": "Cooled off after initial openness.",
     "quote": "",

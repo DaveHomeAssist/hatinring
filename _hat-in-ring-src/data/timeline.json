@@ -323,5 +323,18 @@
     "direction": "up",
     "reason": "",
     "reconstructed": true
+  },
+  {
+    "id": "hunter",
+    "name": "Hunter Biden",
+    "party": "Democrat",
+    "date": "2026-12-01",
+    "from": 2,
+    "to": 0,
+    "fromLabel": "Positioning",
+    "toLabel": "Inactive",
+    "direction": "down",
+    "reason": "",
+    "reconstructed": true
   }
 ]

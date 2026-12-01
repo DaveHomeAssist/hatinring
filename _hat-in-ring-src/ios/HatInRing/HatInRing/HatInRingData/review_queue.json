@@ -3401,5 +3401,79 @@
     ],
     "rid": "8db8dc946bd4",
     "kind": "discovery"
+  },
+  {
+    "name": "Hunter Biden",
+    "headline": "‘Real Time’: Hunter Biden Shoots Down Presidential Bid, Jokes “Check If I Relapsed” If He Ever Announces Run - Deadline",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGlDM3dneFlsWHo5MGo4eGoxWk1oWVZEV0NtZXVsOXRtQ0FXejRLaGJIMHlPNUFwUTg2aWNpQi1YQ0c0VzhTdml1UlkxRTg4bHFManhRV2xXdlUyclFzM2V6aVJXTUhoc3ZPRk41Sm8yMDVEb21qemNKeXZ6ZjRDSWxDRzBILUxVcjhRb21iNmY2bTJLMjhz?oc=5",
+    "source": "Deadline",
+    "date": "2026-08-21",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "a67fdb437fc1",
+    "kind": "denial"
+  },
+  {
+    "name": "Gina Raimondo",
+    "headline": "Gina Raimondo says she’s not running for president. But prediction market odds are up that she is. - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlV0Ty1kYXJnaE1RTmhLWmYxNmZTOGhQUGkyaXVEZnBPQUoxdDVoZ1V0WjJKVXF3Ulo0UTZZRi1xdGNZR0EtUm81UHZnWUQ0VHFDYVhzRDdUTG1pRW5yVHpydUwyTFEzblQ4TjJZRUtHbE51RFp2NTlDS0UzN1dfZUQyNUFVSS1CNVM5cjJMOElGRXU2THBVaHVvS2FWcFhaOGZobzFB?oc=5",
+    "source": "The Boston Globe",
+    "date": "2026-11-30",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "f9057e4ba82e",
+    "kind": "denial"
+  },
+  {
+    "name": "Haley: 'I'm not running' in 2028",
+    "headline": "Haley: 'I'm not running' in 2028",
+    "url": "https://thehill.com/homenews/campaign/6248006-nikki-haley-2028-presidential-election/",
+    "source": "The Hill",
+    "date": "2026-11-30",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "9777628a9028",
+    "kind": "denial"
+  },
+  {
+    "name": "Iowa Caucuses",
+    "headline": "GOP looks to rebuild through 2028 Iowa Caucuses after midterm rout - The Des Moines Register",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcFpnN0N6R21Fai1hNFAzOFRoVW8xVTRocjZIaEdTWE1RQXJ3WHhkYmp4RW9Sd1l6WnJMN1Vwa0NxbnBhWDd4QWF1RWx3YU5qSmZqR0NDRDQ2Q1NhazNhRkhvTk5LSFRUYVVoTjBjS0F4ZXlxNEZoV1ZQQTd4cEw5aURSUTUyUjFDZnd0dWoxeDZPUHc3LVhLZVJBMGd0VmhRWVduNTVHdlFSdnFIMVo2M01rbVA5MkRtSGRSNjNnYlZSUHYwSEhUS3N1RFg1UmJzSDQ3cW5IWjJwX0NPSFVRZkJuTVZmczlvR0cyVWk4UVl2cXpNSFRybU5B?oc=5",
+    "source": "The Des Moines Register",
+    "date": "2026-11-30",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "078b98d1407c",
+    "kind": "discovery"
+  },
+  {
+    "name": "Des Moines Register",
+    "headline": "See potential 2028 presidential candidates visit Iowa before caucuses - The Des Moines Register",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVnZ1N2NCc0h6Uy1jT2ZmT29aMnVWa0NHejdERmdQR1YzVzJfWEJXYWpFRllSNG14ZWJub0hOLVQxcUU3aW9wdDBZSm94R1hmOFFsNUctVjVudzJRMlZnbi1xbWNLdGVsQnZKZHRUUU01akktZXJHenRONHFvVkxsay1SVjc3TEpiT01PNFVDa3c2bkxsZlN1WHFVRFZiSDl1a3ZaV1FpVmpKX010T19uXzZ5Njhzem1BZzdiTFRDeU9fNkhWUFd3UER5SGV0R0NWUllVNGoyeGtRYXk3Rm9YZ1dIMHpldGMybWN5RjRiLW8xSS1JZVdmYkFMajE?oc=5",
+    "source": "The Des Moines Register",
+    "date": "2026-11-30",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "3689bf4cfb2b",
+    "kind": "discovery"
+  },
+  {
+    "name": "Van Hollen Participates",
+    "headline": "Sen. Van Hollen Participates in Town Hall in New Hampshire - C-SPAN",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzhHUndLZ0RpRkplTGFLOEdpbDFyWE16TXdkd1NPczVBZWt5Wm01eURYbXpLQ28zNGtrZG9EUFcxTjQ5QnhXUF9SUDh3S1pEVy14QUVuYnpkRFpvSlQtS1pVdTF6OElEbV8xM0JsMWpWVHI0MkpYNjdmQjZNZmFyalk4NUl2SHM2czBFYjJURzI3eFlVRFowZzdlUUQ2N25oY0E0OHQydlQ0QmRRcmc?oc=5",
+    "source": "C-SPAN",
+    "date": "2026-09-18",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "53d961092d81",
+    "kind": "discovery"
   }
 ]
