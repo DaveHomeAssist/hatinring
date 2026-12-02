@@ -153,7 +153,7 @@
     ],
     "conf": "High",
     "delta": 0,
-    "lastSignal": "2026-11-24",
+    "lastSignal": "2026-12-02",
     "pollLead": "Dem poll leader",
     "headline": "Opinion | Which version of Gavin Newsom will voters see if he launches a presidential campaign? - calmatters.org",
     "why": "Polling frontrunner actively staking out a 2028 lane; a national billionaires-tax pitch and a Biden embrace are already drawing intra-party fire (Khanna).",
@@ -356,6 +356,34 @@
           "earlyState"
         ],
         "conf": "Low"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Anti-Newsom PAC launches amid 2028 buzz - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0V5YnByT1hPQWVvWFFKcDc3VXRmM0tIV2pRTEhHM3FiamlMbXE5QUpheVJtaVFWRXJOMUUtei16N0ptTEdEdG9TaDBZY2ZLZVlyQ2Y2WkwyQ21Hb2JZRGRncGpkVXJUZ1FPSXVpTFhHQlBrczZETTBqQ1VOaW1CWVhJVzFXaExGQ1ZRWnFaRdIBlAFBVV95cUxNNFRlSXYwSU5ORlNLb2NDZmFXcV9vV2VQdS1qSHI5SDF3bkV6X2hubldpTUd5bmZzN3JFNVRJVGg0RWhKUW05YnI3bHU0c2stbjJiRzhxTER6ZmRocXlfVS1jNHpwSEtsaGZFWWkwOVRfYVRMUWFZYURTTHVLcmtqLVlxRmVfdVI3NFhmdjJMSnk0eU9p?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "Democrats see room for a dark horse in wide-open 2028 race",
+        "url": "https://thehill.com/homenews/campaign/6252053-who-could-win-democratic-nomination/",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Anti-Newsom PAC launches amid 2028 buzz",
+        "url": "https://thehill.com/homenews/campaign/6250858-anti-newsom-pac-launches-amid-2028-buzz/",
+        "keys": [
+          "consideringQuote",
+          "donors"
+        ],
+        "conf": "Medium"
       }
     ],
     "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVnJSYVZFWkJ2OTRXVDJRZWdjaG42UkkzZ0RmSGV2TUxUaUFrd3d4MDhoZGx4SlI0eV96dDRnRWhKcVVLc0d0bU56dGpsNDVyaUZiY3pRY1U1ZWxqaWJHWnFZSmxIdndybnBnQUlYY3Z2NXZHak8ybWFhOFg3T08weDg5X0hZX2M0bEhvMF9B?oc=5",
@@ -394,15 +422,6 @@
       "USA Today"
     ],
     "evidence": [
-      {
-        "date": "2026-06-20",
-        "headline": "Kamala Harris says 'hope should be a verb' as viral podcast clip draws 'word salad' mockery - AOL.com",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XWkM4Ul9KWTU3UUs2d01NbjlFZ1NzWTYyQkdObzI1OEF0ZjdVeGZyWlRrdXdQOHdKajJYcExVSW5iREZlaEdGZVgxQzZkSExjQXdLTklHaUpNdHI1dkgzcHQ1UXVZS29XMEFlRUlEeWgxZXQzek5BSF9zNms?oc=5",
-        "keys": [
-          "mediaBlitz"
-        ],
-        "conf": "Low"
-      },
       {
         "date": "2026-07-24",
         "headline": "South Carolina picked for first 2028 Democratic primary, in possible Kamala Harris boost - New York Post",
@@ -607,6 +626,15 @@
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUZHaE13MEVNd24wOXAyY1BHVVBXOTljLUJDVlhUd2o2LXBQT1hsSDNRNFpRR0RtaVRmbmNjZTVSTGM1OFZjdTBaU0w0anRfMngwdzZuRnVqRWgwUlRNV2YtaDBKTllCYm50S0w1OUFWS1VhMTV1RGF1T1dzZXh5bGRoQQ?oc=5",
         "keys": [
           "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-10",
+        "headline": "Kamala Harris Teases 2028 Presidential Run: ‘I’m thinking About it’ - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmJqYnA3RmRpejZQMHdkUzFiTVJqQWdnQmM5aXJ4R0EtOHlOR1gwVzloQmx5blhiVzZid0xZUHFESUNTVGFTMnh1SFMya214UnhjTFJFU20zUVM0Mm1XQmd6eFYxblpnN2hpbTVKbXZxRjR5YjlIaFhRU0JPY1VtRzVHeHhSQjFGVFNaeW1ZSG5iZUFzOGlQNVlVVQ?oc=5",
+        "keys": [
+          "consideringQuote"
         ],
         "conf": "Low"
       }
@@ -3886,6 +3914,15 @@
         "date": "2026-02-16",
         "headline": "Stephen A. Smith not ruling out presidential bid - CBS News",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNTFNaU5MSEFVNVBmNW1YMEhYLTlhTzBFQzNQeE11NjNZT2dBOHliaGhhSEJaWUVreHlLTE5sZDhoVkRYUkcwLWY3T2JHZ0dCTk1nQ0h2Z0diS2o5V3dHUkM3bW9hOHRYcktNSVp4YThGaWpKSDVKSFYyajIxRS1scGVrQzk?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-02-13",
+        "headline": "Stephen A. Smith downplays 2028 campaign interest, but ‘not ruling it out’ - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMbzFhUmRtdTM4QWo5anlTSTRERXF4LUh3NFdYYlVqZzl0bENWSXpxVm1IdktkVW9vZmJUcTdPdzlQek43VlJJUlhSTzZXZkstOGJUMVBnM291SFFwYl9OX2I5LU5yREdaRmFXbmEwYjVvSzBuRFl0VTR2VGU0Z9IBgwFBVV95cUxPa2xoVE5Ub2dlbDhUNzRGdThmaVczWTVqa05oZTJXaDN1UFVYZ3lOM01idkxRZjcyNTh5MnVlaVR1Ynp5MlhTNjY2aGtoSnJsLXNCUWFSY0VVeFZEbWpPSTJEdTZ2VlNEamFRSlVvcTRmYjdlZlBYMFh3T1ZLUm5rdG9pcw?oc=5",
         "keys": [
           "softConsidering"
         ],
