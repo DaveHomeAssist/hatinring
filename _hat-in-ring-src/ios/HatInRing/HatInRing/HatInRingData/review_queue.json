@@ -3475,5 +3475,17 @@
     ],
     "rid": "53d961092d81",
     "kind": "discovery"
+  },
+  {
+    "name": "Josh Hawley",
+    "headline": "Sen. Josh Hawley says he's considering a 2028 presidential run after midterm results - KSHB 41 Kansas City",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWU5IaDhkTzl1bFFKX1BDenhBZEhzNi1pbTBYYWhIOGVjb0FDMnZJcmU5TGJBSnBkcVNxNFdnMFYzWGVTZTc0WkRjSTcyZ25PbG4wbHdwaUhnXzZjeGxsT3VNU1NERjNSYXdYYUlEYl81Q1NfT3J3RHY2b21YQ29oNGQ2WXgwRlp3WE1RMEdaWGs4ZXJmdmMxTTFhT0dfSi10cnVNUTFhV1FJTGp3RkQ3VEF6bnJDWkJxenljbEEwUFk5aktqbktOeWdDc2JrSHBfZ2tMc25CWQ?oc=5",
+    "source": "KSHB 41 Kansas City",
+    "date": "2026-12-02",
+    "keys": [
+      "consideringQuote"
+    ],
+    "rid": "a172f17aa41a",
+    "kind": "discovery"
   }
 ]

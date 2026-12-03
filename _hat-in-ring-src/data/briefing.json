@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "movers": [
     {
       "id": "shapiro",
@@ -51,14 +51,14 @@
       "name": "Andy Beshear",
       "party": "Democrat",
       "delta": 10,
-      "score": 60,
+      "score": 55,
       "tier": 3,
       "statusLabel": "Actively considering"
     }
   ],
   "new_filers": [],
   "transitions": [],
-  "review_count": 285,
+  "review_count": 286,
   "totals": {
     "tracked": 41,
     "formal": 3,
