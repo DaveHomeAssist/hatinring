@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "movers": [
     {
       "id": "shapiro",
@@ -29,6 +29,15 @@
       "statusLabel": "Actively considering"
     },
     {
+      "id": "paul",
+      "name": "Rand Paul",
+      "party": "Republican",
+      "delta": 15,
+      "score": 25,
+      "tier": 3,
+      "statusLabel": "Actively considering"
+    },
+    {
       "id": "buttigieg",
       "name": "Pete Buttigieg",
       "party": "Democrat",
@@ -45,20 +54,11 @@
       "score": 45,
       "tier": 3,
       "statusLabel": "Actively considering"
-    },
-    {
-      "id": "beshear",
-      "name": "Andy Beshear",
-      "party": "Democrat",
-      "delta": 10,
-      "score": 55,
-      "tier": 3,
-      "statusLabel": "Actively considering"
     }
   ],
   "new_filers": [],
   "transitions": [],
-  "review_count": 286,
+  "review_count": 290,
   "totals": {
     "tracked": 41,
     "formal": 3,

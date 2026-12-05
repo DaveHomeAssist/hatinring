@@ -1935,8 +1935,8 @@
       "consideringQuote"
     ],
     "conf": "Medium",
-    "delta": 0,
-    "lastSignal": "2026-04-02",
+    "delta": 15,
+    "lastSignal": "2026-11-24",
     "headline": "\"Thinking about it\" — puts odds around 50-50",
     "why": "Libertarian-Republican lane; rare explicit probability.",
     "quote": "I'd put it around 50-50.",
@@ -3387,7 +3387,7 @@
     ],
     "conf": "High",
     "delta": 0,
-    "lastSignal": "2026-11-23",
+    "lastSignal": "2026-12-04",
     "headline": "Donald Trump Reportedly Told Donors ‘We Need to Elect JD’ in 2028 - people.com",
     "why": "Legally ineligible; tracked only because of the chatter he generates.",
     "quote": "",
@@ -3396,15 +3396,6 @@
       "22nd Amdt"
     ],
     "evidence": [
-      {
-        "date": "2026-10-15",
-        "headline": "Trump to hold two Iowa campaign events ahead of Election Day",
-        "url": "https://iowacapitaldispatch.com/2026/10/15/trump-to-hold-two-iowa-campaign-events-ahead-of-election-day/",
-        "keys": [
-          "earlyState"
-        ],
-        "conf": "Low"
-      },
       {
         "date": "2026-10-16",
         "headline": "A look at who could be SC’s next agriculture chief",
@@ -3611,6 +3602,15 @@
           "earlyState"
         ],
         "conf": "Low"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "Gaming regulators silent on Trump pardon of former casino exec Sibella",
+        "url": "https://nevadacurrent.com/2026/12/04/gaming-regulators-silent-on-trump-pardon-of-former-gaming-exec-sibella/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
       }
     ],
     "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLVFVVVc4dnU0YU1CeWZkSnV0WGdOZ3NYcHpyQ1JDUjZUdEF1d25xT056YzlBZXFwNTRfdUxDdTF3Z3pzaXFJdjFETm91OXpmMEhUVEU4cUtGOWREWG4tb016Z0Z0UDRGUnlHd2VoaURyV2tKbC1CeW1ZS1EySzEwcQ?oc=5",
@@ -3619,13 +3619,13 @@
     },
     "early_states": {
       "NH": 7,
-      "NV": 10,
+      "NV": 11,
       "SC": 9,
       "IA": 15
     },
     "early_states_last": {
       "NH": "2026-11-04",
-      "NV": "2026-11-16",
+      "NV": "2026-12-04",
       "SC": "2026-10-30",
       "IA": "2026-11-23"
     }

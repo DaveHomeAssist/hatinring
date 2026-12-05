@@ -3487,5 +3487,55 @@
     ],
     "rid": "a172f17aa41a",
     "kind": "discovery"
+  },
+  {
+    "name": "Rand Paul",
+    "headline": "Group Launches Campaign to Draft Rand Paul for President in 2028 - The Daily Signal",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PX3ZhaEk1VU5WUlRpY0F2bUtYTXFfNzFETnlzNUhKRmRVSkRhcl9vRmJxdURYbEN6VnBnaTFYVjhnamROTFFHNGNpc29wUmFaNlNfUkFSdVhhWDh4VkVkSDZWN3Y0UThjVmphalo3SmpSdw?oc=5",
+    "source": "The Daily Signal",
+    "date": "2026-11-24",
+    "keys": [
+      "declared"
+    ],
+    "note": "escalation — needs a trusted source or human review",
+    "kind": "escalation",
+    "rid": "58f425cc6828"
+  },
+  {
+    "name": "Marco Rubio",
+    "headline": "Marco Rubio Eyes Potential White House Exit to Launch 2028 Presidential Bid Amid Wider Cabinet Turnover - South Florida Reporter",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWEZqaUVNMDhLWDVrUG56LW1uTTRFNHdpaTZ0bUExX2JQNS02T2dRc2NvcHhiZTk4OS1zYndWeFZuYkwxSmNoelItSHNKQlpZR2ViT1ZCT1ZzdllLNFVwMTdrc0d4amVnQVdmSjR1bmEzVkRUblRfNWNFeVNGREVmUm81cVA0ckNUeUZKWkdKLURoQktuM2F4QzVFajVFWUpJMVBRZlQtMVNTLVViXzdScWNta3E0Z1R0bXJsMEtpcF9UMlpyV0dqVTIyaWRIRTBRSERr?oc=5",
+    "source": "South Florida Reporter",
+    "date": "2026-11-05",
+    "keys": [
+      "declared"
+    ],
+    "note": "escalation — needs a trusted source or human review",
+    "kind": "escalation",
+    "rid": "e6fa123a042b"
+  },
+  {
+    "name": "Incoming New Hampshire",
+    "headline": "Incoming New Hampshire secretary of state says she won't follow DNC's 2028 primary calendar",
+    "url": "https://thehill.com/homenews/state-watch/6260781-beriont-challenges-dnc-calendar/",
+    "source": "The Hill",
+    "date": "2026-12-05",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "186a1ad34ddc",
+    "kind": "discovery"
+  },
+  {
+    "name": "France's Macron",
+    "headline": "It would be stupidity to use AI as a reason not to hire young people, France's Macron says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDNzV0l4U0lya3J0dzVKbXlUYWprbGd2OFBPVjFnSDBIX0VFNDFEdkZhMExpbVJPVFJtZDJEdDIxWUVSS25XbHBmM3NmVTJ2eXFQREZxbi1OME9jam9tR0Q0dHh5VmV4NzV6YVB0WGdXd2hsUjg1NndHUXhHSHlEZFhpVzZEV1BwY0x5V21haWFLeS11RU9vM21hNkxVSlVTb2NyUVhUd3Z6RW9tMnF3QWJCejRsblAxdnF1a3dmRm1JQQ?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-03",
+    "keys": [
+      "staffing"
+    ],
+    "rid": "672f43b8db78",
+    "kind": "discovery"
   }
 ]
