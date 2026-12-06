@@ -3537,5 +3537,17 @@
     ],
     "rid": "672f43b8db78",
     "kind": "discovery"
+  },
+  {
+    "name": "Iowa Democratic Party",
+    "headline": "Iowa Democratic Party Chair Rita Hart will step down, end term early - The Des Moines Register",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM2hJSVJIZG14bERwck9KTElwS2dySVNINXFjU0NJS1FpSEZVQU13VnBVN1NUQ045RERoYk9VbFBwd1E4LWpSbHdFakFpR3hGN3NtTlotSDk1dmxXbWptS1NsU19ZSktjLUxKT1lxWXVKNW5jV0NfSXJFejhjWEpqckU5OGxaUGpfVFc0RVFPUm5hdUNvOFdFSldkb1VPSjVEbWJMbzFvVGNrb0h5UEtaZm5aYW1TM0Zpcjd1cUdlT3d5RWNibWJ4UjhyVFo0SUlma1E?oc=5",
+    "source": "The Des Moines Register",
+    "date": "2026-12-05",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "59384497eb97",
+    "kind": "discovery"
   }
 ]
