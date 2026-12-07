@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "movers": [
     {
       "id": "shapiro",
@@ -58,7 +58,7 @@
   ],
   "new_filers": [],
   "transitions": [],
-  "review_count": 291,
+  "review_count": 296,
   "totals": {
     "tracked": 41,
     "formal": 3,

@@ -3549,5 +3549,65 @@
     ],
     "rid": "59384497eb97",
     "kind": "discovery"
+  },
+  {
+    "name": "Republican Tom Cotton",
+    "headline": "Republican Sen. Tom Cotton leaves door open for 2028 presidential run — as he talks up ‘fantastic’ potential rival - New York Post",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPalZ4RXlyOGtBRWF1a3pCMXE0YzlDdUZJNzZrUTBWNnZVN09tU1YzTUJzUkNkMmxxUWdzRm1HdXhCdFY1d1BGdXhEM1NNQ085WjVyOC16Q2VuTkRRX2pmaHRjckxfMDJBSW5iRkJkSlN5QTRPeWdtZVJFWUlDUDhZdHlJT0VCRGhsazBKNTk1R0ZEZGZ1Qi1Hc3ozaHBFVnM2bVRENjFfOVZCY2NyLTZQZmlDOHJqcjdNdDFSaTBhaHBIcXU3ZGd1WURjYkZaVEdRQ2o4ajFOa05CeTNVZjBud0Vn?oc=5",
+    "source": "New York Post",
+    "date": "2026-12-03",
+    "keys": [
+      "softConsidering"
+    ],
+    "rid": "e6ea25204a99",
+    "kind": "discovery"
+  },
+  {
+    "name": "New York Democrats",
+    "headline": "5 New York Democrats that could run to succeed Schumer in 2028",
+    "url": "https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors/",
+    "source": "The Hill",
+    "date": "2026-12-06",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "bfdb987644d1",
+    "kind": "denial"
+  },
+  {
+    "name": "Chuck Schumer",
+    "headline": "‘This is where I pass the baton’: Chuck Schumer to retire from US Senate in 2028",
+    "url": "https://iowacapitaldispatch.com/2026/12/06/repub/this-is-where-i-pass-the-baton-chuck-schumer-to-retire-from-us-senate-in-2028/",
+    "source": "Iowa Capital Dispatch",
+    "date": "2026-12-06",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "b9c063df3bb6",
+    "kind": "denial"
+  },
+  {
+    "name": "Senate Democratic",
+    "headline": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party - AP News",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
+    "source": "AP News",
+    "date": "2026-12-06",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "799247e5a4ff",
+    "kind": "denial"
+  },
+  {
+    "name": "Fort Hood",
+    "headline": "PODCAST: Witnessing the Fort Hood execution, Schumer and Oman's smugglers coves - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h4NTNUODhCYkZENDNYQ0RvRElmQWpSVWpVWUVVRzdMREptRVNYNVVYS1ZFcld0amJkN1dVS2ZFX2p5dWJpLVB5UWpRZDJ3VnFuVnRSYlBNdTJreTFxVkNiclByTTM5TThkdFk5eGZDaXJ2elBPLXE2U3pyMGZqTV9qTHE5ZExJQWpzRTJqbnZKaHh6WlJqRy0yejdmb3FvbFg4MXZLRTM?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-06",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "1a573c9ab4a6",
+    "kind": "discovery"
   }
 ]

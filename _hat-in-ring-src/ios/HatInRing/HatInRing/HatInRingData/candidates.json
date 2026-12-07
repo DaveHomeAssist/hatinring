@@ -2500,7 +2500,7 @@
     ],
     "conf": "Medium",
     "delta": 0,
-    "lastSignal": "2026-12-02",
+    "lastSignal": "2026-12-06",
     "headline": "Alexandria Ocasio-Cortez won't rule out running for senator or president in 2028 - NBC New York",
     "why": "Massive small-dollar base; leads some progressive polls.",
     "quote": "",
@@ -2712,6 +2712,15 @@
         "date": "2026-12-02",
         "headline": "Ocasio-Cortez allies launch super PAC supporting White House bid - The Hill",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGpqU3JNYzB6aUJkaEV1YzFLQmVpNUZ0b2ZKMXZ5TXVraWFNeC1NaUJneHRoVTFibDdJRzFhZUt1Q0hGSkczM3VaVnRsR1ZvWW5GcUNrMHh0cXRsb25reFcycmdYdGZ0X2hVZFVtZGVPNGtoS1lhd0dNaWZLMXY3ckU5MkdZa05L0gGOAUFVX3lxTE8yRGJNRW1na2tmenYxWG9GSGFEdkVnY2hUeTdxQkZBYS1ULTgwbnEyamRUZ0pfMlIxdWFkLUMtd091dWNHeHpYTW5zeExUWlQ2UlRvWUtaUGkyN3U2NHE4ZTJGME1KZm9rZ3o4R1NLaVd1Wjd3WG9YRk9QaWw2MnYyVmhwcjZiMDU5RVlCMVE?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Run AOC PAC faces FEC inquiry over name legality",
+        "url": "https://thehill.com/homenews/campaign/6261954-fec-scrutinizes-run-aoc-pac/",
         "keys": [
           "donors"
         ],
