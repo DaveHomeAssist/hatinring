@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "movers": [
     {
       "id": "shapiro",
@@ -15,7 +15,7 @@
       "name": "Dan Greaney",
       "party": "Republican",
       "delta": 15,
-      "score": 55,
+      "score": 50,
       "tier": 5,
       "statusLabel": "Declared"
     },
@@ -58,7 +58,7 @@
   ],
   "new_filers": [],
   "transitions": [],
-  "review_count": 296,
+  "review_count": 298,
   "totals": {
     "tracked": 41,
     "formal": 3,

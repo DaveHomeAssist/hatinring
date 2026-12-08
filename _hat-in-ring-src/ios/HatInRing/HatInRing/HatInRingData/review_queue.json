@@ -3609,5 +3609,29 @@
     ],
     "rid": "1a573c9ab4a6",
     "kind": "discovery"
+  },
+  {
+    "name": "Watch live: Schumer gives remarks a day ",
+    "headline": "Watch live: Schumer gives remarks a day after announcing 2028 retirement",
+    "url": "https://thehill.com/homenews/senate/6264224-watch-live-chuck-schumer-democrats-senate-floor/",
+    "source": "The Hill",
+    "date": "2026-12-07",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "34be2d120d6b",
+    "kind": "denial"
+  },
+  {
+    "name": "Senate Democratic Leader",
+    "headline": "Senate Democratic Leader Schumer Announces He Will Not Seek Reelection in 2028 - C-SPAN",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbHo1aUcwdHZuRWhjMWhkM0VFTjdjRmZCcFNxcmZCV3dUbWtzYTRLSGVLM0pGNUl2OXNlOXR5M1RZWW9ZckZrbHZHU21CczF6WGd4cHJzbHBqeWVRSTVtU3Z0Q1JpWld1UzdQbUFaRmI4elRXU2R4UVdGcW1qRVB0OXpBX1R2TzdIYUZ5OC1zOUVkcUpyVG9zSE9fdkY4RVdOa1oyUk54U1FlNHAtRHg4WjAtTDVmZDNPdHBYUzhqVTROd3hQVmo2c1dCNEc?oc=5",
+    "source": "C-SPAN",
+    "date": "2026-12-06",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "8674057ed404",
+    "kind": "denial"
   }
 ]
