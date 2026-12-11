@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-11",
   "movers": [
     {
       "id": "shapiro",
@@ -38,6 +38,15 @@
       "statusLabel": "Actively considering"
     },
     {
+      "id": "whitmer",
+      "name": "Gretchen Whitmer",
+      "party": "Democrat",
+      "delta": 15,
+      "score": 22,
+      "tier": 2,
+      "statusLabel": "Positioning"
+    },
+    {
       "id": "buttigieg",
       "name": "Pete Buttigieg",
       "party": "Democrat",
@@ -45,20 +54,11 @@
       "score": 60,
       "tier": 3,
       "statusLabel": "Actively considering"
-    },
-    {
-      "id": "slotkin",
-      "name": "Elissa Slotkin",
-      "party": "Democrat",
-      "delta": 13,
-      "score": 45,
-      "tier": 3,
-      "statusLabel": "Actively considering"
     }
   ],
   "new_filers": [],
   "transitions": [],
-  "review_count": 298,
+  "review_count": 312,
   "totals": {
     "tracked": 41,
     "formal": 3,
