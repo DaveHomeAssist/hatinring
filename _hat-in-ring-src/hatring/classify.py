@@ -25,7 +25,9 @@ RULES: list[tuple[str, re.Pattern]] = [
     # kick off/mount/begin) MUST be anchored to a candidacy noun, else "launches a PAC" or
     # "announces a book tour" false-fires Declared (tier 5) onto the live board with no
     # review gate. "files statement of candidacy" / "enters the race" stand alone.
-    ("declared", re.compile(r"\b(files? (a )?statement of candidacy|enters the race|(announces?|launch(es|ed)?|declares?|kicks? off|mounts?|begins?)( (a|his|her|their))?( 2028)?( presidential| white house)? (bid|campaign|run for president|run|candidacy))\b", re.I)),
+    # A bare run/bid/campaign for ANOTHER office ("announces run for the Senate") is not a
+    # presidential declaration: the negative lookahead excludes it (AOC, 2026-12-08).
+    ("declared", re.compile(r"\b(files? (a )?statement of candidacy|enters the race|(announces?|launch(es|ed)?|declares?|kicks? off|mounts?|begins?)( (a|his|her|their))?( 2028)?( presidential| white house)? (bid|campaign|run for president|run|candidacy)(?!( for| to| in)( the)?( u\.?s\.?)?( senate| governor| governorship| mayor| house| congress| re-?election| lieutenant)))\b", re.I)),
     ("exploratory", re.compile(r"\b(exploratory committee|testing[- ]the[- ]waters|forms? an exploratory)\b", re.I)),
     ("consideringQuote", re.compile(r"\b(seriously (considering|weighing|thinking)|(consider(ing)?|weighing|mulling|ey(e|es|eing)|exploring|pursuing) a (2028 )?(presidential |white house )?(run|bid|campaign)|thinking about (it|running|a run|a 2028)|will (consider|look at) (it|that))\b", re.I)),
     # NB: every OPEN "rule out" phrasing (won't / wouldn't / refuses to / can't rule
