@@ -2258,7 +2258,7 @@
     ],
     "conf": "Medium",
     "delta": 13,
-    "lastSignal": "2026-12-09",
+    "lastSignal": "2026-12-12",
     "headline": "New Hampshire presidential poll puts Ocasio-Cortez ahead of Buttigieg among 2028 hopefuls - Scripps News",
     "why": "Back on the trail and openly weighing a run; consistently near the top of Democratic primary polls.",
     "quote": "",
@@ -2283,15 +2283,6 @@
       "NV": "2026-08-18"
     },
     "evidence": [
-      {
-        "date": "2026-07-19",
-        "headline": "At a Florida fundraiser, Pete Buttigieg stresses the need to ‘restore democracy’ - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSzhPeXp3ZU40YkFVWFI2YkJ3VUplYkppVXJLRnVmWlVpYnZNNkVDaFFzM2Iwc2EzY1JkM2F2RWhaRm1xb24xNldudmhjVWRtb2JjNWE4VV83Vk92cF9nOFh4SlhtYmdoQkVFT0JqNXlnb0pPTFlBcW9kNG0wN1RjejNFWS1GT2syODJRZDJaOEZJWEhOX1VsOWxQVGFjMmFiTm9sWHBzR1N2Q213NVE?oc=5",
-        "keys": [
-          "donors"
-        ],
-        "conf": "Low"
-      },
       {
         "date": "2026-07-23",
         "headline": "AOC, Buttigieg lead Democrats in New Hampshire presidential primary poll - CBS News",
@@ -2495,6 +2486,15 @@
         "date": "2026-12-09",
         "headline": "Is Pete Buttigieg's book tour a sign he's running for president in 2028? - USA Today",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGhTNVQwaUY5X2ItZmwwOXo5TlIwQTNVektVdm9oanh1S0EzdzVreEdMQ3VjODN4SXVDNm43QzJsajJ4WlNuOEpRQVFpV3hyUjVQNDVIeDlveUJHdTA0eGpTN2dCYWdlY3NqVktUTGNxdGdZUGFsNEZfNFdNblpfLTcwMkpyOTFaSFVWOW05R0w1MHdHODNxTnpRMldEOGVhZHBOc2ZsSFdXbzNkZTVWTC1jNm1oM2FyU2pKUmV4LXdfSVk?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-12",
+        "headline": "Majority of Pete Buttigieg’s book tour sells out within 24 hours - NewsNation",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93NHozZlhqR21HbXNmV296WVN5YUlYVkpsZkJWaEVWNFRGSzVKeF9ZcTVGVUp1cG9fcUx3bUxKNVdFS0tiNmJKQk9YQjRHZWxmN3dVNU0wcTVidXh5YlY2dk9yUDlsWUphYU0zTVdlcTB2dEF4SWxZdlVqR1DSAYIBQVVfeXFMTmZJRmJ1a0g5WTI5M1pYRHM2OHc4ZkFUcUNCZk51S2RkU095ZENKQ21sUF9hckdiVk5iTW9Tc3VmN3hxVFllTUhXNjlHa1JLSk9XUkRrRXhqWDd2TE43STNwNDMtaWQwRGdqMG8yNVp6bUxFZHhFX05DZVFrZFlJTkoyQQ?oc=5",
         "keys": [
           "mediaBlitz"
         ],

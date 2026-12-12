@@ -3807,5 +3807,30 @@
     "note": "denial/downgrade — confirm before applying",
     "rid": "51c73a4181eb",
     "kind": "denial"
+  },
+  {
+    "name": "Alexandria Ocasio-Cortez",
+    "headline": "AOC Explains Why She’s Not Running for President in 2028 After Announcing Senate Run - People.com",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPakF4eU5LcDlMekYtR3pCalNmdXItbjB3dDZSdlczbV9tdk5KcE1qN1hLWnFVNjJsX3V3MXd3OGtUVXgwU084clgtY1VlRDF1TUZoWUVOSGJwcWJZWDFWbzBwaVRSUzQtUmJ2eGdhak5tUGUyaUt4dWZiUTFMVXJoWTlNbmQ2SHB4dmdldw?oc=5",
+    "source": "People.com",
+    "date": "2026-12-09",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "70459c8d6ed1",
+    "kind": "denial"
+  },
+  {
+    "name": "Iowa Democrats",
+    "headline": "8,000 Iowa Democrats have requested mail-in caucus cards for 2024 presidential primary - The Des Moines Register",
+    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWjBUNWV5cFpQa2pQYmRtVGZ5Q0MwTEU0cnlWaXBJUTlEelpaSVNjckxZVldpaFpibTJ5Z09uUkFzVl8yQ2R2R0hNbEt6bGdCWGNueGtDd1RTanBobE1CVFdvVnlaZDl4Skt2eFVMNzFGY2dpZmJ1bjFyRFBNVW42NE9Za3doQ3Z5NFFQek1yN2Fycm5GckV3ZUhsWGVkTEV5UlZBdHZGdldxaWF2c0tOOTRJT1RrT1laM2RVajAyUlhDU0pWcjFGcVdsNU83TmdZbjJFVExseU9ZRUdlcVN5a3VmR1ZvNE9kNXJtYm5ERzY1YjVJaW9iM3RfSkVTZ1BOZ2VyOTd5YjFTaU9IN2ZyRnFNWmFzb0cyUVlxaWhUNlR6Zw?oc=5",
+    "source": "The Des Moines Register",
+    "date": "2024-01-12",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "75fa6cd962ea",
+    "kind": "discovery"
   }
 ]
