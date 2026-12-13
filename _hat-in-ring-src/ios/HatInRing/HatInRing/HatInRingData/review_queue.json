@@ -3832,5 +3832,41 @@
     ],
     "rid": "75fa6cd962ea",
     "kind": "discovery"
+  },
+  {
+    "name": "Letitia James",
+    "headline": "Letitia James says she will not run for Schumer’s Senate seat in 2028 - Tippah News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHFKSnA4RnE5VXRHNlJmTHFxUmpYNjhyS2FyTjJoVms2NXVYRDlqRkZyX2p4MkxJOXljeWJ2bWZOZVo4MldsRUJrYUI4WGpldW01SFlYZnlONTh1aXR3T2NpckdaN2JYa0dfaXZWTDhENXpMby1fX2lsTmxpY2c5bXhLYkZmajZ2Y1dGZVhCUDBtbGVkc3I5LVBobi1ILXlUYVlRSU14cHZyUQ?oc=5",
+    "source": "Tippah News",
+    "date": "2026-12-12",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "11cfa3a6f2ba",
+    "kind": "denial"
+  },
+  {
+    "name": "Alice Huang",
+    "headline": "PODCAST: Senate votes to avert shutdown, Serbia explosion and Alice Huang - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmM0X3pVLTJfajI0NFRhbWFYdDJmMThNRmpsQ2ZuRnZ6ZFBvbXo0bV9TekF0TWNpUWZKZ0RIdXJuVlB0YUNhVjAzNkxYbXNNT3AwUVRMY25KNHY1S2pQbmZ5X1VncHFmbEZZWVZXRjRldWNXQlZ2Yl9OZ1NfODdxeGFlb3hIaU1WZzJVTlRVNkZ4cml2ZFZ3WGU1SWoyNl9QdDRF?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-12",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "a4337b5d071d",
+    "kind": "discovery"
+  },
+  {
+    "name": "PODCAST: The Fed holds its ground",
+    "headline": "PODCAST: The Fed holds its ground - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2V1WHRyS3pvSnlyYkYyTnFQbzZZVmNraHUzazRiX1B3d3h5RkN1ZU5yUk9iMmVoXzc5ZUlTSHJ6R3ZLcnRkWXl2Ri1wTHI4a0pGeldfakp5QlUxX29vaGpwOW8wYzgybkd1ZVFHX1pVTTU1MnhyMHBCVUE0aFFPcGJsdXNXc2IxTlNyRnVR?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-10",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "5d4d58d90424",
+    "kind": "discovery"
   }
 ]

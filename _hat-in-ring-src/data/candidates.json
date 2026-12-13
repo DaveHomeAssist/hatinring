@@ -2250,27 +2250,18 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Pete_Buttigieg"
     },
     "early_states": {
-      "IA": 8,
+      "IA": 9,
       "NH": 4,
       "SC": 7,
       "NV": 1
     },
     "early_states_last": {
-      "IA": "2025-05-13",
+      "IA": "2026-05-13",
       "NH": "2026-09-22",
       "SC": "2026-08-22",
       "NV": "2026-08-18"
     },
     "evidence": [
-      {
-        "date": "2026-07-23",
-        "headline": "AOC, Buttigieg lead Democrats in New Hampshire presidential primary poll - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTDVVU1RDVS1Qc0w5QVV6czlBLTJMZ2ZkTXdFMnNFcF9MLXhOMUo0NUU1TXpjNTRZWjFhazJnVzdaMTQ2R1V3ZHNVR0ZzODdqQ24yYWJ6TURrWEZlSkM4RGk1LVhKdDFMTVhtcmkwa3JHbmpoTE9MM1BwYmUya1k0MXB3?oc=5",
-        "keys": [
-          "earlyState"
-        ],
-        "conf": "Low"
-      },
       {
         "date": "2026-07-24",
         "headline": "New Hampshire presidential poll puts Ocasio-Cortez ahead of Buttigieg among 2028 hopefuls - Scripps News",
@@ -2476,6 +2467,15 @@
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93NHozZlhqR21HbXNmV296WVN5YUlYVkpsZkJWaEVWNFRGSzVKeF9ZcTVGVUp1cG9fcUx3bUxKNVdFS0tiNmJKQk9YQjRHZWxmN3dVNU0wcTVidXh5YlY2dk9yUDlsWUphYU0zTVdlcTB2dEF4SWxZdlVqR1DSAYIBQVVfeXFMTmZJRmJ1a0g5WTI5M1pYRHM2OHc4ZkFUcUNCZk51S2RkU095ZENKQ21sUF9hckdiVk5iTW9Tc3VmN3hxVFllTUhXNjlHa1JLSk9XUkRrRXhqWDd2TE43STNwNDMtaWQwRGdqMG8yNVp6bUxFZHhFX05DZVFrZFlJTkoyQQ?oc=5",
         "keys": [
           "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-13",
+        "headline": "Pete Buttigieg endorses Josh Turek in Iowa's Democratic US Senate race - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMUVrSG02UUpyTUwyOEJSWFVrZ3RGRzRtMlNJX1laQjRnN2ZEWTI2MDEtcFd0Q29xY2tXNXZIVThWQTJFQ3lpOThDQkVxb3hON1FtTDhNbkVEeWxJdEtPbnEzT29NdHVXclNlcTNUNVR1MWN0V3VXUm1SeFhhVXFPNDNmSGtUUE1wb0UyZk9iUDZNTVpTZmQ2TlRpSDFaZVNTeEdGQkpzQnpQaE95bmdLNzI0X1g4bzhxQ21jb2RxUjZ3LXFJQzdNUVE5TkVSRXhJNDhZTDI1SDRLS1NaclpURXFwTVBsQ1hr?oc=5",
+        "keys": [
+          "earlyState"
         ],
         "conf": "Low"
       }
