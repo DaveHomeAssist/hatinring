@@ -3868,5 +3868,17 @@
     ],
     "rid": "5d4d58d90424",
     "kind": "discovery"
+  },
+  {
+    "name": "Latinos de Nevada rechazaron a Trump en ",
+    "headline": "Latinos de Nevada rechazaron a Trump en las elecciones de 2026. Esto es lo que piensan de cara a 2028.",
+    "url": "https://thenevadaindependent.com/article/latinos-de-nevada-rechazaron-a-trump-en-las-elecciones-de-2026-esto-es-lo-que-piensan-de-cara-a-2028",
+    "source": "The Nevada Independent",
+    "date": "2026-12-14",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "93c5a4c279e8",
+    "kind": "discovery"
   }
 ]
