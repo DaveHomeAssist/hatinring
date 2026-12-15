@@ -3802,5 +3802,55 @@
     ],
     "rid": "93c5a4c279e8",
     "kind": "discovery"
+  },
+  {
+    "name": "South Carolina Daily",
+    "headline": "Post-midterms, presidential hopefuls will step up visits to SC - South Carolina Daily Gazette",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWt3NHJEbDVhay12V3picVpIaS1OSDZoRXlRSjU4WEF5V2ZkVXhGbVhvOHJleDltNEJKMS0wRGhzY0poajVFeWpOanJkNWoyd3Eyd3BOeTVTa19FeXNMT09xa3hNQ29xdEdsWlBLS20zV1VFZmtWSnBtMjhlRFR0OUF6RjFzaHpjbVNqdUQ2eGt6MUNzeVl3LUNqeXpNVVhPTUE?oc=5",
+    "source": "South Carolina Daily Gazette",
+    "date": "2026-11-27",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "fc9703c973cf",
+    "kind": "discovery"
+  },
+  {
+    "name": "Tucker Carlson",
+    "headline": "Tucker Carlson Rules Out 2028 Presidential Bid, Says He Wants To 'Restore US Sovereignty' - NDTV",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXNuQ2VUV0FEcWNtV3BkS1MtLUkzWXdDYnRsVGhGV2tJb1pYRWpGb2d1YWp5Mm5vU05RM1A4RVpyMmMzT1ZTTGRWQlNBX3RKTlE4QTNJcDI5dWNUMXdTVGpVZG1CdUdBT0RlRnp3ZDFhQjZfVndWVGozMURMd1ZJc0s5QklHNFVQYmNMaHJuSHJaMW5yYjFzdDNRSXNyem5hdGpOX0laYk9lbkZEbjUtQ0xLQm9JVnc4QXZMZDVTZw?oc=5",
+    "source": "NDTV",
+    "date": "2026-12-06",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "89ab0054bb20",
+    "kind": "denial"
+  },
+  {
+    "name": "Raskin doesn’t rule out 2028 presidentia",
+    "headline": "Raskin doesn’t rule out 2028 presidential run - The Hill",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1hUWVJRcFBvRWFrcjU2MFQ2ejVmSk1TVHBnc3VUdnZrcndGejBZazl5WHVGNzdHRHZ3Snc1N3hScGpKX1FzbVF5cVJELWFZck1qS3A1NXNveGNGaG42clRMRWJiUDNkT1g5eEVUTEd3LW13ZWUtdUtGazhhNHRTa1F4RF9QdHRTMHBuWG1B0gGTAUFVX3lxTE9DQkhNYkRCdFppZGVZdzEtOXFaR2h6YWZtUjNYMUxiZkVzMFdVM3U2ekEzRjcxb3FkOUF5bE9TVGZMTzd6R2o2NXJpanJuRjFQN2dfV2NJa19BQWFGa0RQc0NoZHI0M0VEYnNMTW1lMzRKdWRRaDJVcEFCU2FqbmNNd29jRGljbjE1ZjBjWWcyRVBqOA?oc=5",
+    "source": "The Hill",
+    "date": "2026-12-14",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "82260891b397",
+    "kind": "denial"
+  },
+  {
+    "name": "Ron DeSantis",
+    "headline": "DeSantis shuts down 2030 Senate speculation",
+    "url": "https://thehill.com/homenews/campaign/6279980-ron-desantis-rejects-senate-run/",
+    "source": "The Hill",
+    "date": "2026-12-14",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "784a7ee3a747",
+    "kind": "denial"
   }
 ]

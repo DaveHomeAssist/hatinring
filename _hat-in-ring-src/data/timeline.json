@@ -336,5 +336,83 @@
     "direction": "down",
     "reason": "",
     "reconstructed": true
+  },
+  {
+    "id": "aoc",
+    "name": "Alexandria Ocasio-Cortez",
+    "party": "Democrat",
+    "date": "2026-12-08",
+    "from": 3,
+    "to": 0,
+    "fromLabel": "Considering",
+    "toLabel": "Inactive",
+    "direction": "down",
+    "reason": "confirmed from review: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News",
+    "reconstructed": false
+  },
+  {
+    "id": "whitmer",
+    "name": "Gretchen Whitmer",
+    "party": "Democrat",
+    "date": "2026-12-10",
+    "from": 2,
+    "to": 0,
+    "fromLabel": "Positioning",
+    "toLabel": "Inactive",
+    "direction": "down",
+    "reason": "confirmed from review: Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump - AP News",
+    "reconstructed": false
+  },
+  {
+    "id": "carlson",
+    "name": "Tucker Carlson",
+    "party": "Republican",
+    "date": "2026-12-14",
+    "from": 3,
+    "to": 0,
+    "fromLabel": "Considering",
+    "toLabel": "Inactive",
+    "direction": "down",
+    "reason": "confirmed from review: Tucker Carlson Rules Out 2028 Run—As He Bashes Rubio - Forbes (via Yahoo News)",
+    "reconstructed": false
+  },
+  {
+    "id": "aoc",
+    "name": "Alexandria Ocasio-Cortez",
+    "party": "Democrat",
+    "date": "2026-12-15",
+    "from": 3,
+    "to": 0,
+    "fromLabel": "Considering",
+    "toLabel": "Inactive",
+    "direction": "down",
+    "reason": "",
+    "reconstructed": true
+  },
+  {
+    "id": "carlson",
+    "name": "Tucker Carlson",
+    "party": "Republican",
+    "date": "2026-12-15",
+    "from": 3,
+    "to": 0,
+    "fromLabel": "Considering",
+    "toLabel": "Inactive",
+    "direction": "down",
+    "reason": "",
+    "reconstructed": true
+  },
+  {
+    "id": "whitmer",
+    "name": "Gretchen Whitmer",
+    "party": "Democrat",
+    "date": "2026-12-15",
+    "from": 2,
+    "to": 0,
+    "fromLabel": "Positioning",
+    "toLabel": "Inactive",
+    "direction": "down",
+    "reason": "",
+    "reconstructed": true
   }
 ]

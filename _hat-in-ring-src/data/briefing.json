@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "movers": [
     {
       "id": "shapiro",
@@ -42,9 +42,9 @@
       "name": "Gretchen Whitmer",
       "party": "Democrat",
       "delta": 15,
-      "score": 22,
-      "tier": 2,
-      "statusLabel": "Positioning"
+      "score": 0,
+      "tier": 0,
+      "statusLabel": "Ruled out"
     },
     {
       "id": "buttigieg",
@@ -57,11 +57,30 @@
     }
   ],
   "new_filers": [],
-  "transitions": [],
-  "review_count": 318,
+  "transitions": [
+    {
+      "name": "Tucker Carlson",
+      "from": 3,
+      "to": 0,
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Gretchen Whitmer",
+      "from": 2,
+      "to": 0,
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Alexandria Ocasio-Cortez",
+      "from": 3,
+      "to": 0,
+      "date": "2026-12-08"
+    }
+  ],
+  "review_count": 316,
   "totals": {
     "tracked": 41,
     "formal": 3,
-    "considering": 22
+    "considering": 20
   }
 }
