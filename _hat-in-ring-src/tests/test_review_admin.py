@@ -108,8 +108,9 @@ def test_page_understands_the_real_committed_queue():
 # ---- 2. it is never published --------------------------------------------
 def test_pages_deploy_excludes_the_pipeline_source_tree():
     wf = yaml.safe_load(DEPLOY_WF.read_text(encoding="utf-8"))
-    stage = next(s for s in wf["jobs"]["deploy"]["steps"]
-                 if "rsync" in str(s.get("run", "")))
+    # Staging lives in the build job since the build/deploy split (Dec 14 2026).
+    steps = [s for job in wf["jobs"].values() for s in job.get("steps", [])]
+    stage = next(s for s in steps if "rsync" in str(s.get("run", "")))
     assert "--exclude '_hat-in-ring-src'" in stage["run"], \
         "the Pages artifact no longer excludes _hat-in-ring-src/ — review.html would be published"
 
