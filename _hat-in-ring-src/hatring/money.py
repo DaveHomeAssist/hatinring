@@ -7,8 +7,12 @@ declared filer with $0 is not conflated with someone who hasn't filed at all.
 
 Writes data/financials.json: { candidate_id: {receipts, disbursements,
 cash_on_hand, debts, committee, coverage_end, cycle, source, fetched} }.
-Uses FEC_API_KEY when present; falls back to the client's DEMO_KEY behavior
+Uses FEC_API_KEY when present; falls back to DEMO_KEY when it is unset or empty
 (heavily rate-limited — failures are caught and the prior artifact is kept).
+
+`cycle` is the ELECTION year (2028). FEC files a 2028 presidential campaign's
+totals under the 2026 reporting cycle until 2027 starts; the client resolves
+that (see fec.reporting_cycles), so this module never passes 2028 to the API.
 """
 from __future__ import annotations
 import json
@@ -46,8 +50,14 @@ def refresh(records: list[dict], out_path: Path, cycle: int = 2028,
                 fetched += 1
                 break
     out_path.write_text(json.dumps(fin, indent=2), encoding="utf-8")
-    log.info("money: %d/%d filer records have financials", fetched,
-             sum(1 for r in records if r.get("fec_ids")))
+    filers = sum(1 for r in records if r.get("fec_ids"))
+    log.info("money: %d/%d filer records have financials", fetched, filers)
+    if filers and not fetched:
+        # Loud, but never fatal: the prior artifact is kept as-is.
+        hint = (" FEC_API_KEY is unset (DEMO_KEY is heavily rate-limited)."
+                if getattr(client, "using_demo_key", False) else "")
+        log.warning("money: 0/%d filers returned totals this run — keeping the "
+                    "prior artifact.%s", filers, hint)
     return fin
 
 

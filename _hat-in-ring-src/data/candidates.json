@@ -2495,19 +2495,20 @@
     "name": "Alexandria Ocasio-Cortez",
     "party": "Democrat",
     "role": "U.S. Rep (NY)",
-    "bucket": "soft",
+    "bucket": "out",
     "keys": [
       "donors",
       "mediaBlitz",
       "softConsidering",
       "earlyState",
-      "consideringQuote"
+      "consideringQuote",
+      "ruledOut"
     ],
     "conf": "Medium",
     "delta": 0,
     "lastSignal": "2026-12-11",
-    "headline": "Alexandria Ocasio-Cortez won't rule out running for senator or president in 2028 - NBC New York",
-    "why": "Massive small-dollar base; leads some progressive polls.",
+    "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News",
+    "why": "Announced a 2028 U.S. Senate run on Dec 8 2026 and passed on a presidential campaign.",
     "quote": "",
     "tags": [
       "progressive",
@@ -2732,7 +2733,7 @@
         "conf": "Low"
       }
     ],
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFNvVDNlemVmbHIyRnRXSk04R2xsWlB0Z2N6aDhCTEl5UUJkR1hRSTJIUThUUlgzdFdQWTVqZUp5TlotRmJKbnktX05QTy1vNXpRdUlpNHB6SEpmNkItbVlDUm9ubTd6VEhVWEJHQ2FYUktTQXZJa3hVU2xtZjROREVXdWNpdk1ZVUtxdGVobWNUSkd2VVdHd0I1VmJINUxwaTFHN20xMGx3NFRDWXJrVU84SUg4YTZHbmNjRGN5WTRRand2b3fSAc4BQVVfeXFMTUx6MHNBal9aR2I3LW9PQUdYdldvMWg3YTZmYXppakZrNEtrVmhwTmJuQ0YtR2JTblUwcVpnd2pyVFo1RFVSMXoxUl9jSU00ZHl5Z1dOSFFHMnFaV0lHVjBsMDRrVExlcU5zX2w0eHpUQmM4Zmp4VTJwNmRmZFZNdHU2Ul9UN0ZxVFRIYnhKckpiZWdGNTM5dVV2VVU0TDNObGd0eG5palpySDBYWUtISmplTDB1aHc3UXFONVNMZGFSc2FST0Y2V25DeGR2NGc?oc=5",
+    "sourceUrl": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c",
     "links": {
       "wikipedia": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
     },
@@ -2750,14 +2751,20 @@
         "from": 2,
         "to": 3,
         "reason": "Alexandria Ocasio-Cortez has given another hint that she is considering a 2028 presidential run - The Journal"
+      },
+      {
+        "date": "2026-12-08",
+        "from": 3,
+        "to": 0,
+        "reason": "confirmed from review: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News"
       }
     ],
     "statusReviewed": {
-      "date": "2026-11-30",
-      "status": "Actively considering",
+      "date": "2026-12-14",
+      "status": "Ruled out",
       "by": "human review",
-      "source": "No launch; an outside group urging her to run is not her campaign",
-      "url": "https://cabinet2029.com/2028-presidential-candidates/"
+      "source": "AP, Dec 8 2026: will forgo a presidential run to seek Schumer's Senate seat",
+      "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c"
     }
   },
   {
@@ -3190,16 +3197,17 @@
     "name": "Gretchen Whitmer",
     "party": "Democrat",
     "role": "Governor of Michigan",
-    "bucket": "soft",
+    "bucket": "out",
     "keys": [
       "softConsidering",
-      "mediaBlitz"
+      "mediaBlitz",
+      "ruledOut"
     ],
     "conf": "Low",
     "delta": 15,
     "lastSignal": "2026-12-11",
-    "headline": "Detroit Evening Report: Whitmer says she is not running for president in 2028, but leaves door open - WDET 101.9 FM",
-    "why": "Contradictory signals — flagged for source conflict.",
+    "headline": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump - AP News",
+    "why": "Said in an AP interview on Dec 10 2026 that she is not running for president in 2028.",
     "quote": "Never say never.",
     "tags": [
       "swing-state",
@@ -3234,9 +3242,24 @@
         "conf": "Low"
       }
     ],
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3BnQWJ1SkFvaDZIMXoxZGlwWkxacGhNd3dCSnZVQXJ5Wml3Mm53SlVTaTVSNkJ2Q3BIZHN2VVQxZFNMaWxFTVFvQmw0U1ZaVGNXUTBXaFlwc2U0akNSbk5xV1RSSjEwZlAyMy1YZ2ZSTU43ODN0OVk5YS14bUJ4SjFXRm0wMFFqbElUTVAxZWZ4TTlscE5jZmJxWWRGR3NzZnIwazBHZ1FnRFV6WXdyZjBFbF9vRWk3ZzRsUS1NXzNnRndH?oc=5",
+    "sourceUrl": "https://apnews.com/article/gretchen-whitmer-2028-trump-democrats-michigan-b9d0fbf16190784897455ade1e518211",
     "links": {
       "wikipedia": "https://en.wikipedia.org/wiki/Gretchen_Whitmer"
+    },
+    "history": [
+      {
+        "date": "2026-12-10",
+        "from": 2,
+        "to": 0,
+        "reason": "confirmed from review: Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump - AP News"
+      }
+    ],
+    "statusReviewed": {
+      "date": "2026-12-14",
+      "status": "Ruled out",
+      "by": "human review",
+      "source": "AP, Dec 10 2026: \"I am not running for president in 2028\"",
+      "url": "https://apnews.com/article/gretchen-whitmer-2028-trump-democrats-michigan-b9d0fbf16190784897455ade1e518211"
     }
   },
   {
@@ -3289,17 +3312,18 @@
     "name": "Tucker Carlson",
     "party": "Republican",
     "role": "Media figure",
-    "bucket": "edge",
+    "bucket": "out",
     "keys": [
       "softConsidering",
       "consideringQuote",
-      "mediaBlitz"
+      "mediaBlitz",
+      "ruledOut"
     ],
     "conf": "Noise",
     "delta": 5,
-    "lastSignal": "2026-09-03",
-    "headline": "Is Tucker Carlson eyeing a 2028 presidential run? | Arwa Mahdawi - The Guardian",
-    "why": "Speculative; included for completeness, low signal value.",
+    "lastSignal": "2026-12-14",
+    "headline": "Tucker Carlson Rules Out 2028 Run—As He Bashes Rubio - Forbes (via Yahoo News)",
+    "why": "Told Politico Playbook (Dec 14 2026) he has no interest or plans to run for president.",
     "quote": "",
     "tags": [
       "media",
@@ -3311,6 +3335,12 @@
         "from": 1,
         "to": 3,
         "reason": "Is Tucker Carlson eyeing a 2028 presidential run? | Arwa Mahdawi - The Guardian"
+      },
+      {
+        "date": "2026-12-14",
+        "from": 3,
+        "to": 0,
+        "reason": "confirmed from review: Tucker Carlson Rules Out 2028 Run—As He Bashes Rubio - Forbes (via Yahoo News)"
       }
     ],
     "links": {
@@ -3326,7 +3356,15 @@
         ],
         "conf": "Low"
       }
-    ]
+    ],
+    "sourceUrl": "https://www.yahoo.com/news/politics/articles/tucker-carlson-rules-2028-run-151707814.html",
+    "statusReviewed": {
+      "date": "2026-12-14",
+      "status": "Ruled out",
+      "by": "human review",
+      "source": "Forbes via Yahoo, Dec 14 2026: dismissed 2028 run rumors",
+      "url": "https://www.yahoo.com/news/politics/articles/tucker-carlson-rules-2028-run-151707814.html"
+    }
   },
   {
     "id": "hunter",

@@ -16,11 +16,30 @@ import os
 import time
 import logging
 from dataclasses import dataclass
+from datetime import date
 from typing import Iterator
 import requests
 
 log = logging.getLogger("hatring.fec")
 BASE = "https://api.open.fec.gov/v1"
+DEMO_KEY = "DEMO_KEY"
+
+
+def reporting_cycles(election_year: int = 2028, today: date | None = None) -> list[int]:
+    """FEC *reporting* cycles to try, newest first, for a campaign for `election_year`.
+
+    OpenFEC keys financial totals by the two-year reporting cycle, and a cycle
+    only exists once it has begun: until 1 Jan 2027 a 2028 presidential
+    committee reports under cycle **2026** and `cycle=2028` returns zero rows
+    (verified against the live API 2026-12-14: P80009384 and P00013524 both have
+    a 2026 row, none for 2028). Once 2028 begins it becomes the primary cycle and
+    2026 stays as the fallback. Never reaches back further than
+    `election_year - 2`: older rows belong to a previous campaign.
+    """
+    today = today or date.today()
+    latest = today.year if today.year % 2 == 0 else today.year + 1
+    top = min(election_year, latest)
+    return [c for c in (top, top - 2) if c >= election_year - 2]
 
 # FEC party codes -> our lane labels
 PARTY = {"DEM": "Democrat", "REP": "Republican", "LIB": "Libertarian",
@@ -47,7 +66,9 @@ class FecSignal:
 
 class FecClient:
     def __init__(self, api_key: str | None = None, session: requests.Session | None = None):
-        self.api_key = api_key or os.environ.get("FEC_API_KEY", "DEMO_KEY")
+        # `or` (not a get-default) so an EMPTY FEC_API_KEY — what an unset GitHub
+        # secret expands to — still falls back to DEMO_KEY instead of sending "".
+        self.api_key = api_key or os.environ.get("FEC_API_KEY") or DEMO_KEY
         self.s = session or requests.Session()
         self.s.headers.update({"User-Agent": "hat-in-ring-radar/1.0"})
 
@@ -64,33 +85,46 @@ class FecClient:
             return r.json()
         raise RuntimeError("FEC API: exhausted retries (rate limited)")
 
-    def candidate_totals(self, fec_id: str, cycle: int = 2028) -> dict | None:
+    @property
+    def using_demo_key(self) -> bool:
+        return self.api_key == DEMO_KEY
+
+    def candidate_totals(self, fec_id: str, cycle: int = 2028,
+                         today: date | None = None) -> dict | None:
         """Compact financial totals for a candidate, or None if unavailable.
+
+        `cycle` is the ELECTION year being campaigned for (2028); the FEC
+        reporting cycle actually queried comes from `reporting_cycles` (2026
+        until 2027 starts). The first reporting cycle that has a row wins; an
+        empty cycle falls through to the next, but an API error stops at once
+        (rate limits are not "no data").
 
         Money is a SEPARATE seriousness axis — this never feeds scoring. Any
         error (rate limit, missing data, network) returns None so the caller
         keeps the prior artifact rather than zeroing a candidate out.
         """
-        try:
-            data = self._get(f"/candidate/{fec_id}/totals/",
-                             cycle=cycle, per_page=1, sort="-cycle")
-        except Exception as e:                       # noqa: BLE001 - never kill the run
-            log.warning("FEC totals %s failed: %s", fec_id, e)
-            return None
-        results = data.get("results") or []
-        if not results:
-            return None
-        t = results[0]
-        return {
-            "receipts": t.get("receipts"),
-            "disbursements": t.get("disbursements"),
-            "cash_on_hand": t.get("last_cash_on_hand_end_period"),
-            "debts": t.get("last_debts_owed_by_committee"),
-            "committee": t.get("committee_name"),
-            "coverage_end": t.get("coverage_end_date"),
-            "cycle": t.get("cycle"),
-            "source": f"https://www.fec.gov/data/candidate/{fec_id}/",
-        }
+        for rc in reporting_cycles(cycle, today):
+            try:
+                data = self._get(f"/candidate/{fec_id}/totals/",
+                                 cycle=rc, per_page=1, sort="-cycle")
+            except Exception as e:                       # noqa: BLE001 - never kill the run
+                log.warning("FEC totals %s (cycle %s) failed: %s", fec_id, rc, e)
+                return None
+            results = data.get("results") or []
+            if not results:
+                continue
+            t = results[0]
+            return {
+                "receipts": t.get("receipts"),
+                "disbursements": t.get("disbursements"),
+                "cash_on_hand": t.get("last_cash_on_hand_end_period"),
+                "debts": t.get("last_debts_owed_by_committee"),
+                "committee": t.get("committee_name"),
+                "coverage_end": t.get("coverage_end_date"),
+                "cycle": t.get("cycle", rc),
+                "source": f"https://www.fec.gov/data/candidate/{fec_id}/",
+            }
+        return None
 
     def presidential_candidates(self, year: int = 2028) -> Iterator[dict]:
         """Paginate every presidential candidate whose cycles include `year`."""
