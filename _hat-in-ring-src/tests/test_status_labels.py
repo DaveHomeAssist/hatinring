@@ -1,4 +1,6 @@
-"""Live-board status labels, human-reviewed 2026-11-30.
+"""Live-board status labels (standing rules, not a dated snapshot).
+
+Originally pinned 2026-11-30; kept undated so it guards the rules themselves.
 
 Only Dan Greaney is Declared (FEC Form 2 P80009384). Jo Jorgensen runs an
 exploratory committee (C00953760). Nine others were keyword-escalated to
@@ -38,11 +40,28 @@ def test_jorgensen_is_exploratory():
     assert BY_ID["jorgensen"]["bucket"] == "formal"
 
 
-@pytest.mark.parametrize("pid", ["newsom", "cruz", "vance", "kelly", "aoc",
+@pytest.mark.parametrize("pid", ["newsom", "cruz", "vance", "kelly",
                                  "khanna", "lemon", "hunter", "rubio"])
 def test_not_declared(pid):
     assert label(pid) not in ("Declared", "Exploratory"), pid
     assert "declared" not in BY_ID[pid]["keys"], pid
+
+
+# Ruled out by Dave's decision (Whitmer, AOC, Carlson on 2026-12-14/15; Hunter
+# Biden earlier). A ruled-out candidate must never carry an escalation key.
+RULED_OUT = ["aoc", "whitmer", "carlson", "hunter"]
+
+
+@pytest.mark.parametrize("pid", RULED_OUT)
+def test_ruled_out_never_declared(pid):
+    assert "ruledOut" in BY_ID[pid]["keys"], pid
+    assert label(pid) == "Ruled out", pid
+    assert not ({"declared", "exploratory"} & set(BY_ID[pid]["keys"])), pid
+    assert BY_ID[pid]["bucket"] == "out", pid
+
+
+def test_bovino_is_exploratory():
+    assert label("bovino") == "Exploratory"
 
 
 def test_hunter_biden_ruled_out():

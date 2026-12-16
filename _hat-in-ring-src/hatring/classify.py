@@ -27,7 +27,7 @@ RULES: list[tuple[str, re.Pattern]] = [
     # review gate. "files statement of candidacy" / "enters the race" stand alone.
     # A bare run/bid/campaign for ANOTHER office ("announces run for the Senate") is not a
     # presidential declaration: the negative lookahead excludes it (AOC, 2026-12-08).
-    ("declared", re.compile(r"\b(files? (a )?statement of candidacy|enters the race|(announces?|launch(es|ed)?|declares?|kicks? off|mounts?|begins?)( (a|his|her|their))?( 2028)?( presidential| white house)? (bid|campaign|run for president|run|candidacy)(?!( for| to| in)( the)?( u\.?s\.?)?( senate| governor| governorship| mayor| house| congress| re-?election| lieutenant)))\b", re.I)),
+    ("declared", re.compile(r"\b(files? (a )?statement of candidacy|enters the race|(announces?|launch(es|ed)?|declares?|kicks? off|mounts?|begins?)( (a|his|her|their))?( 2028)?( presidential| white house)? (bid|campaign|run for president|run|candidacy)(?!( for| to| in)( the)?( u\.?s\.?)?( senate| governor| governorship| mayor| house| congress| re-?election| lieutenant)| to replace\b))\b", re.I)),
     ("exploratory", re.compile(r"\b(exploratory committee|testing[- ]the[- ]waters|forms? an exploratory)\b", re.I)),
     ("consideringQuote", re.compile(r"\b(seriously (considering|weighing|thinking)|(consider(ing)?|weighing|mulling|ey(e|es|eing)|exploring|pursuing) a (2028 )?(presidential |white house )?(run|bid|campaign)|thinking about (it|running|a run|a 2028)|will (consider|look at) (it|that))\b", re.I)),
     # NB: every OPEN "rule out" phrasing (won't / wouldn't / refuses to / can't rule
@@ -35,7 +35,7 @@ RULES: list[tuple[str, re.Pattern]] = [
     # the spurious ruledOut when softConsidering also fired (M1). The (2028 )? slot lets
     # "open to a 2028 run" match (M5).
     ("softConsidering", re.compile(r"\b(not?(t)? ruling (it )?out|won'?t rule (it )?out|would(n'?t)? rule (it )?out|refuses? to rule (it )?out|can'?t rule (it|anything|that) out|never say never|nothing off the table|leaves? (the )?door open|open to (a |the )?(2028 )?(presidential )?(run|bid|idea|campaign)|hasn'?t ruled out|doesn'?t rule out|keeping (his|her|their) name|keeps? (his|her|their) options)\b", re.I)),
-    ("ruledOut", re.compile(r"\b(not running|won'?t run|rules? out|ruled out|no plans to run|will not (run|seek)|takes? (himself|herself) out|bows? out|not seeking|definitely not|shoots? down)\b", re.I)),
+    ("ruledOut", re.compile(r"\b(not running|won'?t run|rules? out|ruled out|no plans to run|will not (run|seek)|takes? (himself|herself) out|bows? out|not seeking|definitely not|shoots? down|(?:passing|passes|passed|forg(?:oing|oes|o)|skipping|skips) on (?:a |the )?(?:2028 )?(?:presidential|white house) (?:run|bid|campaign|race)|forgoing (?:a |the )?(?:2028 )?(?:presidential|white house) (?:run|bid|campaign))\b", re.I)),
 ]
 
 # Hedged / second-hand paraphrase markers: a "considering" signal wrapped in these
