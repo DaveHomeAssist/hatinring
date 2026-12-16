@@ -3852,5 +3852,142 @@
     "note": "denial/downgrade — confirm before applying",
     "rid": "784a7ee3a747",
     "kind": "denial"
+  },
+  {
+    "name": "Alexandria Ocasio-Cortez",
+    "headline": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run - NBC News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm4xekgtTnZLbGQ3aGdUV3hVVllpcTFpX25qWGE3QzBvX2d5dTc2a045VTZyaWx1WTFzeWJjbkIwR2xpN3gzWGNCZlJ6N0N3SFZmREtrbW9sRjc1VXh3NV9weWg0STJFTnMzdWZuc1dtM19HdEYzdFl3NzJKN3lnVkM2RjJUMWlJZTFreTloMWIwbzYzeTdVc1hfOUZ1LUZJcDBqeGJETWhqdXVHQjF1eFZETHRjZzRoYmViUXkxMlA?oc=5",
+    "source": "NBC News",
+    "date": "2026-12-08",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "52b8629e6d53",
+    "kind": "denial"
+  },
+  {
+    "name": "Alexandria Ocasio-Cortez",
+    "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+    "source": "AP News",
+    "date": "2026-12-08",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "d069e64cbf5b",
+    "kind": "denial"
+  },
+  {
+    "name": "Alexandria Ocasio-Cortez",
+    "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run - CBC",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXWnV6X0REX0RGU2FFQzBuYk5GX0p1NHUxMUdOMGx5R1lJU0k4OGFBaFJzb1hLcGlGS2g2NU9CTHZvZGZSeWY4R0twR1FFNGhyejB6OVQxVDhYZ0phM0dWajFTRDMxY2Vrd3JVeWZTN1A?oc=5",
+    "source": "CBC",
+    "date": "2026-12-08",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "bcc315d005ec",
+    "kind": "denial"
+  },
+  {
+    "name": "Jon Ossoff",
+    "headline": "Democrats press Jon Ossoff to enter 2028 race",
+    "url": "https://thehill.com/homenews/campaign/fight-for-2028/6281387-jon-ossoff-2028-presidential-race-democrats-pressures-live-discussion/",
+    "source": "The Hill",
+    "date": "2026-12-15",
+    "keys": [
+      "donors"
+    ],
+    "rid": "4fee5c22f2f8",
+    "kind": "discovery"
+  },
+  {
+    "name": "Gretchen Whitmer",
+    "headline": "AOC, Whitmer exits raise questions about women in 2028 race",
+    "url": "https://thehill.com/homenews/campaign/6276024-women-presidential-candidates-2028/",
+    "source": "The Hill",
+    "date": "2026-12-15",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "dbe2bac19384",
+    "kind": "denial"
+  },
+  {
+    "name": "Iowa Caucuses",
+    "headline": "Anti-abortion advocates draw a line for 2028 Iowa Caucuses hopefuls - The Des Moines Register",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUjd5Mjk0RzBiRXFEQWpGLWVTOWlVaTlVeTlTcGNoT0d2cXR3TGJsd01UaENPT25LeVAxQTk4ZDJPeWlKek9fWG1sVUxqeHpmcUJ4Ykktd3pJV0ozSnExQ1M2OG01UmRzY3BUdlNub2FVRkJsaEplZ2dHamhSWllrT3UxdWM1eURySjhRY3hyZC1VZ0prV19rTnlvTU9YQkVnV0d0TUI3MUhHZ0VvWDBWMXhHMnZTWC1VMkh3RjJjLTBydnJLd2xZdFJlbkhHSW9UMk1sbDBTc19OZ2NjNmppc3VSRVJGcjA5b3l3?oc=5",
+    "source": "The Des Moines Register",
+    "date": "2026-12-16",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "e82b60ed2a32",
+    "kind": "discovery"
+  },
+  {
+    "name": "Joe Mitchell",
+    "headline": "Joe Mitchell to host summit focused on 2028, future of Iowa GOP - The Des Moines Register",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNFBUQ2RaeUVFSGpnLWRUNW1EZ2V5LUYzOF93UG1WZ1FGelZEam4xbU00TGI2dlQtSFQ4amNsV3lPUVB2TVZmU2hSamtvOEFfbGs3aFN2X1RvbUtFR1RTTlhQbnI1VGhYSWtFLXF5a0d3b2pHUG5XRnd3RHYzRHN6WmFNTE16QmlfVkh4bXpkczJMbUczcHZVOE9keTdlcExxSllHQzBGSUNkVXFTMUUxNFdQNDNvQ3Z5cFg2NU1rME1jaTQxc3c1V01uUUw1dUZNY3BSdFA1SjZIbnFKcndMa2IxRUg?oc=5",
+    "source": "The Des Moines Register",
+    "date": "2026-12-15",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "69ad043d65e3",
+    "kind": "discovery"
+  },
+  {
+    "name": "Alexandria Ocasio-Cortez",
+    "headline": "Rep. Ocasio-Cortez announces 2028 campaign to replace Sen. Schumer, passing on presidential run - AP News",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMGY4STF0NVZReDc1SFQ5dklFX1lLeE9naXhRaFdQWXktSXNYLVRUZnltRzVRckJPMXlISHJxSTU0dkNjS0hzcDF2WlRnczJoeDhEQTR1ZllKY1FGNElybzUwNDkyd2dmU1YtOWduZVdVVFBtNGFGQV8wY1pqSUhmaUhPaGVsNzlXTHJCa3ZFVVBDTW1La1BEQWw2Q2dwRHFvU1ZwZUNwamRLaGJLNVBJczg4TTdhdGtkVWRPRXppa25UOHo1dUJzbFVOMndlTkw2WjBkNnltUWRTSllGZWhtVnNIb28?oc=5",
+    "source": "AP News",
+    "date": "2026-12-08",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "c58d13344141",
+    "kind": "denial"
+  },
+  {
+    "name": "PODCAST: G20 in Trump’s lame duck era",
+    "headline": "PODCAST: G20 in Trump’s lame duck era - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPUjVQSU1LRVlpX0tCaTFSaFRRYWpWVDFPQ2dfdlp3Y3RXU3RyUmdKUDFySWgteWY2UnhoXzR3UzBKeXQ4MVNQa2tySlRYY0VPNVp3U0JOX1BIQWZTbjYwVkNtZmROWm4zekNORGJCX2NxcF9tcko1Rg?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-12",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "948afedc6b9a",
+    "kind": "discovery"
+  },
+  {
+    "name": "Trump administration gives re-hire prior",
+    "headline": "Trump administration gives re-hire priority to former federal workers in settlement - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNblZFbE5sMVgtTWtkSmZQMmUxVEItR3ItU1EzaEpMdnI0Rktfd3luQnlSRnVpMkpST2NSWVFsdUY1WnlEQk15RnNPSXdSWFVvQ2hCRE5qM00tYUZmOFJXcUVRYmRlWjVTTTRTaW9mZDRLRmJWTEdGanY5TnhkVWFOdE8zWUk2YVEyLXZsd18tWkxiTG1hWkNWSVBqVEFIR2dLSTBjdEpGNzNqT0tfejhmLVh2djhLRU1oeEdSUjcxZzRMNXRoeVhKSk1IMTMwUzdlZEE?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-14",
+    "keys": [
+      "staffing"
+    ],
+    "rid": "b65d33ca6c67",
+    "kind": "discovery"
+  },
+  {
+    "name": "British Prime Minister",
+    "headline": "British Prime Minister Andy Burnham Says He's Not Seeking \"Strategic Defeat\" of Russia, Urges Peace - C-SPAN",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaGkzN005b0JRbjNfaTZ0SzJac2NqazlhMVhtcWgxZFc4U2tQQWZRYjdkb1E4Znczc0dlb3AtV3RVTGZqRElQa3Qtd0RqSmg0S2tTQ3BvSm9QR2Z5cXJ5a200VHJjdk9JUkJzWDlKZkp6emZzd1hvTWdDTlJ3TmJRQjV5cDBKei1LMDQ5cGJ6V3ZFZDBMLUZnUVBCUmtWNTBha3p4Zy16bTgySVNkYWNWMGRQTDlKQWNZZmxkSG9NOHZqQWVJeVM2clRDVV8yTU05UksxcVM2RXFIbGQ3bk5fQWp3dw?oc=5",
+    "source": "C-SPAN",
+    "date": "2026-12-14",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "4199979c8edb",
+    "kind": "denial"
   }
 ]

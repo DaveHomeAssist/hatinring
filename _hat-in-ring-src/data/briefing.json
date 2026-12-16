@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "movers": [
     {
       "id": "shapiro",
@@ -69,15 +69,9 @@
       "from": 2,
       "to": 0,
       "date": "2026-12-10"
-    },
-    {
-      "name": "Alexandria Ocasio-Cortez",
-      "from": 3,
-      "to": 0,
-      "date": "2026-12-08"
     }
   ],
-  "review_count": 316,
+  "review_count": 327,
   "totals": {
     "tracked": 41,
     "formal": 3,
