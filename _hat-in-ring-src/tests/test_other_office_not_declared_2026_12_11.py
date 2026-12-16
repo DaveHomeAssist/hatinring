@@ -4,7 +4,7 @@ On 2026-12-08 Politico's "AOC announces run for the Senate" (she is running for
 Schumer's NY Senate seat in 2028 and passing on a presidential run: AP, NBC, CBS,
 WaPo, BBC) matched the bare "announces run" branch of the `declared` rule, was
 trusted (politico.com), and put AOC on the live board as Declared. That flipped the
-pinned tests in test_status_labels_2026_11_30.py and blocked the daily ingest.
+pinned tests in test_status_labels.py (then named test_status_labels_2026_11_30.py) and blocked the daily ingest.
 """
 from __future__ import annotations
 

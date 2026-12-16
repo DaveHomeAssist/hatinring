@@ -38,6 +38,7 @@ _DOWNGRADE_KEYS = {"ruledOut", "barred"}
 # and use apply_fec, which this gate does not touch.
 _ESCALATION_KEYS = {"declared", "exploratory"}
 ESCALATION_NOTE = "escalation — needs a trusted source or human review"
+RULED_OUT_HOLD_NOTE = "escalation on a ruled-out candidate — confirm before applying"
 
 
 def review_rid(name: str, url: str, keys) -> str:
@@ -217,6 +218,18 @@ class Dataset:
             self.review.append({"name": rec["name"], "headline": c.headline,
                                 "url": c.url, "source": c.source, "date": c.date,
                                 "keys": sorted(held), "note": ESCALATION_NOTE,
+                                "kind": "escalation"})
+        # A human-confirmed rule-out (ruledOut / barred already on the record) is a
+        # standing decision: news never adds Declared / Exploratory on top of it, even
+        # from a trusted outlet. The label would still read "Ruled out" (it outranks
+        # them), but the stray key fails the status-label tests and blocks the daily
+        # publish (AOC, 2026-12-16). Hold it for a human instead; only a confirmed
+        # review decision can reverse a rule-out.
+        elif (_ESCALATION_KEYS & set(c.keys)) and (_DOWNGRADE_KEYS & set(rec.get("keys", []))):
+            held = _ESCALATION_KEYS & set(c.keys)
+            self.review.append({"name": rec["name"], "headline": c.headline,
+                                "url": c.url, "source": c.source, "date": c.date,
+                                "keys": sorted(held), "note": RULED_OUT_HOLD_NOTE,
                                 "kind": "escalation"})
         for k in c.keys:
             if k in DOWNGRADES or k in held:
