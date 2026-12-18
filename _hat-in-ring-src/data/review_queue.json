@@ -3989,5 +3989,41 @@
     ],
     "rid": "4199979c8edb",
     "kind": "denial"
+  },
+  {
+    "name": "El-Sayed 'waiting to see' how 2028 field",
+    "headline": "El-Sayed 'waiting to see' how 2028 field evolves",
+    "url": "https://thehill.com/homenews/campaign/6288063-el-sayed-waiting-2028-field/",
+    "source": "The Hill",
+    "date": "2026-12-17",
+    "keys": [
+      "declared"
+    ],
+    "rid": "02fa7746064d",
+    "kind": "discovery"
+  },
+  {
+    "name": "Deluzio hires former Fetterman finance d",
+    "headline": "Deluzio hires former Fetterman finance director ahead of Senate challenge",
+    "url": "https://thehill.com/homenews/campaign/6287516-deluzio-fetterman-staffer-2028-senate-challenge/",
+    "source": "The Hill",
+    "date": "2026-12-17",
+    "keys": [
+      "staffing"
+    ],
+    "rid": "974d121fb75a",
+    "kind": "discovery"
+  },
+  {
+    "name": "Trump's Epstein",
+    "headline": "PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated) - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUNQN05ab0RtTV9QaWNjSjU5V2haT1o4RmtyRmVNLU5JT0FJZjh1cEp3VmZLWnJ1M1dGemIxQXdpd2tuMF8zVzJWYzNMMGEyenNGNnBMLVMyOG5YUjdiZmhtcFlpSVRmaDhmZjJtcnQ2UVdjSjI2blFpcThYV0ZaaUE3Yi1TY0J5LXZqMnh5UnB6V214T1BEU3c1OWNLcERCWEtyTlI3ZW5fUmNlUjA0cnFSbm94Zm5hcGVob3Z3SmM3QQ?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-18",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "0141a08b08ff",
+    "kind": "discovery"
   }
 ]

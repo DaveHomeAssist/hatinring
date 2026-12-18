@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "movers": [
     {
       "id": "shapiro",
@@ -63,15 +63,9 @@
       "from": 3,
       "to": 0,
       "date": "2026-12-14"
-    },
-    {
-      "name": "Gretchen Whitmer",
-      "from": 2,
-      "to": 0,
-      "date": "2026-12-10"
     }
   ],
-  "review_count": 327,
+  "review_count": 330,
   "totals": {
     "tracked": 41,
     "formal": 3,
