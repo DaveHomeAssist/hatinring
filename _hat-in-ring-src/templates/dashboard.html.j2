@@ -234,7 +234,7 @@
     <!-- quick filters -->
     <div class="hir-quick-filters" style="display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 16px">
       <sc-for list="{{ quickChips }}" as="c" hint-placeholder-count="3">
-        <button onClick="{{ c.toggle }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}<span style="opacity:.6;margin-left:6px;font-variant-numeric:tabular-nums">{{ c.n }}</span></button>
+        <button onClick="{{ c.toggle }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}<span style="font-weight:400;margin-left:6px;font-variant-numeric:tabular-nums">{{ c.n }}</span></button>
       </sc-for>
       <sc-if value="{{ anyFilter }}" hint-placeholder-val="{{ false }}">
         <button onClick="{{ clearFilters }}" style="appearance:none;border:0;background:none;cursor:pointer;color:#9E3B34;font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:3px;margin-left:2px">Clear filters</button>
@@ -788,6 +788,15 @@ class Component extends DCLogic {
 
   isFresh(x){ return x.days<=7; }
   isMover(x){ return x.delta!==0 || x.days<=14; }
+  // Candidates without a photo (e.g. no public-domain portrait yet) get a neutral silhouette instead of
+  // src="undefined", which requested /undefined and logged a 404 (Lighthouse, 2026-12-15).
+  avatarOf(x){
+    const src=x.thumb||x.img;
+    if(!src) return {avatar:this.AVATAR_FALLBACK, avatarSet:this.AVATAR_FALLBACK+' 96w'};
+    return {avatar:src, avatarSet:src+' 96w, '+(x.thumb2x||src)+' 192w'};
+  }
+  avatarLarge(x){ return x.thumb2x||x.thumb||x.img||this.AVATAR_FALLBACK; }
+  get AVATAR_FALLBACK(){ return 'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 60"><rect width="48" height="60" fill="#E7E0CF"/><circle cx="24" cy="22" r="10" fill="#B9AE92"/><path d="M6 60c2-13 9-20 18-20s16 7 18 20z" fill="#B9AE92"/></svg>'); }
 
   partyColor(p){ const mode=this.props.partyColors||'Muted'; return (this.PARTY_PALETTES[mode]||this.PARTY_PALETTES.Muted)[p]||'#7A7A7A'; }
   partyLetter(p){ return ({Democrat:'D',Republican:'R',Libertarian:'L',Independent:'I'})[p]||'·'; }
@@ -904,7 +913,7 @@ class Component extends DCLogic {
       const col=this.partyColor(x.party); const tier=this.TIERS[x.tier];
       return {
         id:x.id, rank:i+1, name:x.name, role:x.role, party:x.party, letter:this.partyLetter(x.party),
-        avatar:x.thumb||x.img, avatarSet:(x.thumb||x.img)+' 96w, '+(x.thumb2x||x.thumb||x.img)+' 192w', score:x.score, statusLabel:x.statusLabel, conf:x.conf, headline:x.headline,
+        ...this.avatarOf(x), score:x.score, statusLabel:x.statusLabel, conf:x.conf, headline:x.headline,
         recency:this.recencyLabel(x.days),
         bucketLabel:({formal:'Formal',considering:'Considering',soft:'Soft',edge:'Edge',out:'Ruled out'})[x.bucket],
         tierText:{color:tier.c,fontWeight:600,whiteSpace:'nowrap'},
@@ -1064,7 +1073,7 @@ class Component extends DCLogic {
     const dir=this.all().sort((a,b)=>b.score-a.score).filter(r=>{ if(!s.dq) return true; const q=s.dq.toLowerCase(); return (r.name+' '+r.role).toLowerCase().includes(q); }).map(r=>{
       const on=r.id===s.selectedId; const rc=this.partyColor(r.party);
       const openD=()=>{ this.setState({selectedId:r.id}); this.syncHash(); };
-      return { id:r.id, name:r.name, role:r.role, avatar:r.thumb||r.img, avatarSet:(r.thumb||r.img)+' 96w, '+(r.thumb2x||r.thumb||r.img)+' 192w', score:r.score,
+      return { id:r.id, name:r.name, role:r.role, ...this.avatarOf(r), score:r.score,
         open:openD, openKey:this.kb(openD),
         rowStyle:{display:'flex',alignItems:'center',gap:'10px',padding:'9px 12px',cursor:'pointer',borderLeft:'3px solid '+(on?rc:'transparent'),background:on?'#F1E9D5':'transparent',borderBottom:'1px solid #ECE4D2'},
         nameStyle:{fontWeight:on?700:600,color:'#13294B',fontSize:'13px',whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis'},
@@ -1075,7 +1084,7 @@ class Component extends DCLogic {
     const dossier={
       name:x.name, role:x.role, party:x.party, letter:this.partyLetter(x.party),
       permalink:'/c/'+x.id+'/',
-      portraitBg:{width:'104px',height:'128px',borderRadius:'4px',backgroundColor:'#1a3358',backgroundImage:'url("'+x.img+'")',backgroundSize:'cover',backgroundPosition:'center top',flex:'none',border:'1px solid #2C476B',boxShadow:'0 6px 20px -8px rgba(0,0,0,.6)'},
+      portraitBg:{width:'104px',height:'128px',borderRadius:'4px',backgroundColor:'#1a3358',backgroundImage:'url("'+(x.img||this.AVATAR_FALLBACK)+'")',backgroundSize:'cover',backgroundPosition:'center top',flex:'none',border:'1px solid #2C476B',boxShadow:'0 6px 20px -8px rgba(0,0,0,.6)'},
       statusLabel:x.statusLabel, score:x.score, conf:x.conf, why:x.why,
       quote:x.quote, hasQuote:!!x.quote, headlineTitle:ps.title, source:ps.source,
       lastSignalLong:this.fmt(x.lastSignal,{month:'long',day:'numeric',year:'numeric'}), recency:this.recencyLabel(x.days),
@@ -1098,7 +1107,7 @@ class Component extends DCLogic {
       const tagKeys=(x.keys||[]).filter(k=>typeLabels[k]).slice(0,2).map(k=>({label:typeLabels[k]}));
       return { candId:x.id, name:x.name, party:x.party, letter:this.partyLetter(x.party), role:x.role, partyColor:this.partyColor(x.party),
         title:ps.title, source:ps.source, dateRaw:x.lastSignal, date:this.fmt(x.lastSignal,{month:'short',day:'numeric'}),
-        keys:x.keys, tier:x.tier, tierLabel:this.TIERS[x.tier].label, tierColor:this.TIERS[x.tier].c, score:x.score, fresh:this.isFresh(x), mover:this.isMover(x), days:x.days, tagKeys, avatar:x.thumb2x||x.thumb||x.img };
+        keys:x.keys, tier:x.tier, tierLabel:this.TIERS[x.tier].label, tierColor:this.TIERS[x.tier].c, score:x.score, fresh:this.isFresh(x), mover:this.isMover(x), days:x.days, tagKeys, avatar:this.avatarLarge(x) };
     });
     items.sort((a,b)=>new Date(b.dateRaw)-new Date(a.dateRaw));
     let f=items.slice();

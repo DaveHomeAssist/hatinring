@@ -182,3 +182,33 @@ def test_timeline_events_are_injected_with_their_evidence(tmp_path):
 def test_timeline_hash_route_is_recognised(tmp_path):
     html = _render_html(tmp_path)
     assert "field|dossiers|wire|timeline" in html, "#/timeline route not registered"
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="node not available")
+def test_missing_portrait_uses_fallback_not_undefined(tmp_path):
+    """A record with no img/thumb (John Kennedy on Dec 15 2026) rendered src="undefined",
+    which requested /undefined and logged a console 404 (Lighthouse Best Practices)."""
+    seed = json.loads((ROOT / "data" / "seed.json").read_text())
+    records = seed if isinstance(seed, list) else seed.get("candidates", seed)
+    target = records[0] if isinstance(records, list) else None
+    assert target is not None, "seed fixture shape changed"
+    for key in ("img", "thumb", "thumb2x"):
+        target[key] = None
+    data = tmp_path / "seed.json"
+    data.write_text(json.dumps(seed))
+    out = tmp_path / "index.html"
+    render(data, ROOT / "templates", out, built=date(2026, 6, 13))
+    res = subprocess.run(
+        ["node", str(Path(__file__).resolve().parent / "avatar_fallback_check.js"), str(out)],
+        capture_output=True, text=True, timeout=60,
+    )
+    assert res.returncode == 0, f"STDOUT: {res.stdout}\nSTDERR: {res.stderr}"
+    assert "PASS" in res.stdout
+
+
+def test_quick_filter_counts_do_not_fade_below_aa(tmp_path):
+    """The quick-filter count used opacity:.6 on #6A6450 over #FCFAF4 (about 3.6:1, fails WCAG AA)."""
+    template = (ROOT / "templates" / "dashboard.html.j2").read_text()
+    chip = template[template.index('class="hir-quick-filters"'):]
+    chip = chip[: chip.index("</sc-for>")]
+    assert "opacity:.6" not in chip
