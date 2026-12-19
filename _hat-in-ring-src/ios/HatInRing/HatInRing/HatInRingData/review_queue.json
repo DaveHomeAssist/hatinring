@@ -4025,5 +4025,43 @@
     ],
     "rid": "0141a08b08ff",
     "kind": "discovery"
+  },
+  {
+    "name": "Gretchen Whitmer",
+    "headline": "Detroit Free Press. . In an interview Gov. Gretchen Whitmer, editorial page editor Nancy Kaffer ask her – who, despite speculation, has maintained for years that she's not running for president – who she wants to see in the 2028 field.\n\n📹 by Nancy Kaffer, Detroit Free Press - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYXBTbkZmVUs2V3pHZDU0c01UdEY5SERFcnBsR0s2VjBycGVHdFRXRk5qY191UjRxV2JWaEJnanAzaWhOcUVsSXl1UDM0SWFNUEF0LUFOOVMxRmY1N1h6Wmxxb1RIa0o1ZjJsVk5KaUdjX3czSzZFbUMzUFQxRW1TM0ZYWkxRUFgzUExEd2gtRlFlNlFpa3RMNHNoRmxZRjU1U2s5M1VYZE53eExMazNIdV83SzdBbldSdFM0blVFcWtPbVFJLWVnM0RQaUFkTXJuLVVtZHFJYWRIdlB6T2VN?oc=5",
+    "source": "Facebook",
+    "date": "2026-12-17",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "6e87d4abff0c",
+    "kind": "denial"
+  },
+  {
+    "name": "South Carolina Republican",
+    "headline": "South Carolina Republican announces House retirement",
+    "url": "https://thehill.com/homenews/house/6290714-wilson-announces-2028-retirement/",
+    "source": "The Hill",
+    "date": "2026-12-18",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "2097e5777ec7",
+    "kind": "discovery"
+  },
+  {
+    "name": "Joe Wilson",
+    "headline": "Rep. Joe Wilson announces his retirement from Congress in 2029",
+    "url": "https://scdailygazette.com/2026/12/18/rep-joe-wilson-announces-his-retirement-from-congress-2-years-early/",
+    "source": "SC Daily Gazette",
+    "date": "2026-12-18",
+    "keys": [
+      "ruledOut",
+      "earlyState"
+    ],
+    "rid": "a79aba3ccf20",
+    "kind": "denial"
   }
 ]
