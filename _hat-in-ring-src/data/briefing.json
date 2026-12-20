@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "movers": [
     {
       "id": "shapiro",
@@ -24,7 +24,7 @@
       "name": "Don Bacon",
       "party": "Republican",
       "delta": 15,
-      "score": 35,
+      "score": 30,
       "tier": 3,
       "statusLabel": "Actively considering"
     },
