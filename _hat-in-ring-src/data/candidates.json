@@ -3479,7 +3479,7 @@
     ],
     "conf": "High",
     "delta": 0,
-    "lastSignal": "2026-12-09",
+    "lastSignal": "2026-12-21",
     "headline": "Donald Trump Reportedly Told Donors ‘We Need to Elect JD’ in 2028 - people.com",
     "why": "Legally ineligible; tracked only because of the chatter he generates.",
     "quote": "",
@@ -3488,15 +3488,6 @@
       "22nd Amdt"
     ],
     "evidence": [
-      {
-        "date": "2026-10-16",
-        "headline": "President Trump to rally in Clemson next week",
-        "url": "https://scdailygazette.com/2026/10/15/president-trump-to-rally-in-clemson-next-week/",
-        "keys": [
-          "earlyState"
-        ],
-        "conf": "Low"
-      },
       {
         "date": "2026-10-18",
         "headline": "Iowa Down Ballot: Trump back to Iowa, the latest debates and more to come",
@@ -3703,6 +3694,15 @@
           "earlyState"
         ],
         "conf": "Low"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Did California transplants turn Nevada blue? Here's what the data shows",
+        "url": "https://thenevadaindependent.com/article/did-california-transplants-turn-nevada-blue-heres-what-the-data-shows",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
       }
     ],
     "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLVFVVVc4dnU0YU1CeWZkSnV0WGdOZ3NYcHpyQ1JDUjZUdEF1d25xT056YzlBZXFwNTRfdUxDdTF3Z3pzaXFJdjFETm91OXpmMEhUVEU4cUtGOWREWG4tb016Z0Z0UDRGUnlHd2VoaURyV2tKbC1CeW1ZS1EySzEwcQ?oc=5",
@@ -3711,13 +3711,13 @@
     },
     "early_states": {
       "NH": 7,
-      "NV": 12,
+      "NV": 13,
       "SC": 9,
       "IA": 15
     },
     "early_states_last": {
       "NH": "2026-11-04",
-      "NV": "2026-12-09",
+      "NV": "2026-12-21",
       "SC": "2026-10-30",
       "IA": "2026-11-23"
     }

@@ -8,7 +8,7 @@
     "coverage_end": "2026-09-30T00:00:00",
     "cycle": 2026,
     "source": "https://www.fec.gov/data/candidate/P80009384/",
-    "fetched": "2026-12-20"
+    "fetched": "2026-12-21"
   },
   "jorgensen": {
     "receipts": 11766.14,
@@ -19,6 +19,6 @@
     "coverage_end": "2026-09-30T00:00:00",
     "cycle": 2026,
     "source": "https://www.fec.gov/data/candidate/P00013524/",
-    "fetched": "2026-12-20"
+    "fetched": "2026-12-21"
   }
 }
