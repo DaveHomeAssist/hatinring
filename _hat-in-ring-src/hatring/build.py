@@ -14,7 +14,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from PIL import Image, ImageOps
 
-from . import series, money, geo, brief, pages, versus, timeline
+from . import series, money, geo, brief, pages, versus, timeline, news as newsmod
 from .scoring import enrich
 
 log = logging.getLogger("hatring.build")
@@ -87,7 +87,9 @@ def _attach_source_urls(records: list[dict], data_dir: Path) -> None:
             latest[row["person"]] = row["url"]       # later lines win (more recent)
     for r in records:
         if not r.get("sourceUrl") and latest.get(r.get("id")):
-            r["sourceUrl"] = latest[r["id"]]
+            safe = newsmod.safe_link(latest[r["id"]])   # AUD-036: never publish a non-http(s) link
+            if safe:
+                r["sourceUrl"] = safe
 
 
 def _attach_images(records: list[dict], repo_root: Path) -> None:
