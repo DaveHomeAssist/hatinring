@@ -64,6 +64,22 @@ class FecSignal:
         return self.name.title()
 
 
+TERMINATED = {"t", "terminated", "terminated - debt", "administratively terminated"}
+
+
+def _live_committees(c: dict) -> list[dict]:
+    """Principal committees that are not terminated (AUD-006). A terminated
+    committee (Royce White's closed Nov 23 2026) is not evidence of a live
+    candidacy. A committee with no status field counts as live."""
+    out = []
+    for m in c.get("principal_committees") or []:
+        st = str(m.get("committee_status") or m.get("status") or "").strip().lower()
+        if st in TERMINATED or st.startswith("terminated"):
+            continue
+        out.append(m)
+    return out
+
+
 class FecClient:
     def __init__(self, api_key: str | None = None, session: requests.Session | None = None):
         # `or` (not a get-default) so an EMPTY FEC_API_KEY — what an unset GitHub
@@ -151,7 +167,8 @@ class FecClient:
         out: list[FecSignal] = []
         for c in self.presidential_candidates(year):
             status = c.get("candidate_status")        # C=statutory candidate
-            has_cmte = bool(c.get("principal_committees") or c.get("committee_id"))
+            has_cmte = bool(_live_committees(c) or (
+                c.get("committee_id") and not c.get("principal_committees")))
             # A statutory candidate (>$5k raised/spent + F2) is "declared".
             if status == "C" or has_cmte:
                 key, conf = "declared", "Very high"
@@ -165,8 +182,9 @@ class FecClient:
                 party=PARTY.get(c.get("party"), "Independent"),
                 key=key, confidence=conf, headline=head,
                 filing_date=(c.get("first_file_date") or c.get("last_file_date")),
-                committee_id=(c.get("principal_committees") or [{}])[0].get("committee_id")
-                if c.get("principal_committees") else c.get("committee_id"),
+                committee_id=(_live_committees(c) or [{}])[0].get("committee_id")
+                if _live_committees(c) else (None if c.get("principal_committees")
+                                             else c.get("committee_id")),
             ))
         log.info("FEC: %d presidential signals for %d", len(out), year)
         return out

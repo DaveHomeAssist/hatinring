@@ -282,20 +282,30 @@ class Dataset:
             if sig.fec_id and sig.fec_id in (r.get("fec_ids") or []):
                 rec = r
                 break
-        if rec is None:                       # match by name as fallback
+        # AUD-006: bind by FEC candidate ID only. A name-only match can put a
+        # namesake's filing on the wrong person (reproduced with Mark Kelly), so a
+        # filer whose ID is not on any record is never bound by name; it goes to
+        # review below (or is created only when fec_autocreate is on).
+        name_match = None
+        if rec is None:
             dn = sig.display_name().lower()
-            rec = next((r for r in self.records if r["name"].lower() == dn), None)
+            name_match = next((r for r in self.records if r["name"].lower() == dn), None)
         fdate = (sig.filing_date or self.today.isoformat())[:10]
         if rec is None and not autocreate:
             # Unknown FEC filer — the registry is full of perennial/nuisance
             # candidates. Only surface ones that cleared a real bar (a registered
             # principal committee); drop the rest as noise. Matched watchlist
             # people always apply, regardless of committee status.
-            if sig.committee_id:
-                self.review.append({"name": sig.display_name(), "headline": sig.headline,
-                                    "url": f"https://www.fec.gov/data/candidate/{sig.fec_id}/",
-                                    "source": "FEC", "date": fdate,
-                                    "keys": [sig.key], "fec_id": sig.fec_id})
+            if sig.committee_id or name_match is not None:
+                item = {"name": sig.display_name(), "headline": sig.headline,
+                        "url": f"https://www.fec.gov/data/candidate/{sig.fec_id}/",
+                        "source": "FEC", "date": fdate,
+                        "keys": [sig.key], "fec_id": sig.fec_id}
+                if name_match is not None:
+                    item["kind"] = "fec-unmatched"
+                    item["note"] = (f"FEC filer {sig.fec_id} matches {name_match['name']} by name only; "
+                                    "confirm the candidate ID before applying")
+                self.review.append(item)
             return False
         if rec is None:                       # brand-new filer -> create
             rec = {
