@@ -36,14 +36,14 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `done_when:` Fetch returns per-source status; ingest stats (feeds ok/total, items) are written into `freshness.json` and a committed `ingest_health.jsonl`; the job fails when items == 0 or feeds ok < 50%; a test with feedparser patched empty exits non-zero, and one dead feed shows `ok:false`. Changes to the public freshness contract must stay backward compatible with the dashboard.
   - `notes:` Independent of Q-001. Alerting on a trusted source missing three days and the on-page "data not refreshed since X" text are part of AUD-009; keep any new issue-filing consistent with the existing pipeline-failure alert.
 
-- [ ] **Q-003** — AUD-030: Add workflow and socket timeouts
-  - `status:` `claimed`
-  - `claimed_by:` `grokbot:wire-desk`
+- [x] **Q-003** — AUD-030: Add workflow and socket timeouts
+  - `status:` `done`
+  - `claimed_by:` `none`
   - `claimed_at:` `2026-12-21T23:55:34-05:00`
   - `lease_until:` `2026-12-22T01:55:34-05:00`
   - `branch_or_pr:` `feat/q-003-timeouts`
   - `done_when:` `timeout-minutes: 20` on the ingest job and `10` on the deploy jobs; `news.fetch_query` runs inside the existing `_socket_timeout`; a test against a black-hole host ends inside the timeout.
-  - `notes:` Independent.
+  - `notes:` Done Dec 21: merged (#26). timeout-minutes 20 on ingest, 10 on deploy build and deploy jobs; news.fetch_query wrapped in _socket_timeout (20 s) and returns [] on failure. tests/test_timeouts.py: black-hole host ends inside the timeout. Local 404 passed; CI security baseline green.
 
 - [ ] **Q-004** — AUD-036: Enforce `http`/`https` news link scheme
   - `status:` `open`
