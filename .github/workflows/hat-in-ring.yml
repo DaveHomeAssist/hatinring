@@ -16,6 +16,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    # AUD-030: the default is 6 hours, and the concurrency group does not cancel,
+    # so one hung call would block every later day. A normal run takes ~2.5 min.
+    timeout-minutes: 20
     defaults:
       run:
         working-directory: _hat-in-ring-src
