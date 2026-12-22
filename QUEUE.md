@@ -28,11 +28,11 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `notes:` Done Dec 21: merged d5022376 (#25, commit 5111f6a3). 266-row golden corpus (tests/golden/headlines.jsonl) ratcheted to current output; tests/test_golden_corpus.py runs in pytest (401 passed, was 397). Replay: python -m tests.golden.replay [--days 7|--check] over frozen Dec 21 snapshot; full history 622 stored headlines / 141 differ from stored, last 7 days 17 / 6 changed; baseline matches. Test-only, no classifier or pipeline change.
 
 - [ ] **Q-002** — AUD-009: Honest freshness on news outage
-  - `status:` `open`
-  - `claimed_by:` `none`
-  - `claimed_at:` `none`
-  - `lease_until:` `none`
-  - `branch_or_pr:` `none`
+  - `status:` `claimed`
+  - `claimed_by:` `grokbot:wire-desk`
+  - `claimed_at:` `2026-12-22T00:02:09-05:00`
+  - `lease_until:` `2026-12-22T02:02:09-05:00`
+  - `branch_or_pr:` `feat/q-002-honest-freshness`
   - `done_when:` Fetch returns per-source status; ingest stats (feeds ok/total, items) are written into `freshness.json` and a committed `ingest_health.jsonl`; the job fails when items == 0 or feeds ok < 50%; a test with feedparser patched empty exits non-zero, and one dead feed shows `ok:false`. Changes to the public freshness contract must stay backward compatible with the dashboard.
   - `notes:` Independent of Q-001. Alerting on a trusted source missing three days and the on-page "data not refreshed since X" text are part of AUD-009; keep any new issue-filing consistent with the existing pipeline-failure alert.
 
