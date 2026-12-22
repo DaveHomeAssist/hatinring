@@ -77,11 +77,11 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
 ## Phase 3 — Public history cleanup
 
 - [ ] **Q-007** — AUD-016: Correct false Landrieu and Yang Declared events and deduplicate timeline rows
-  - `status:` `open`
-  - `claimed_by:` `none`
-  - `claimed_at:` `none`
-  - `lease_until:` `none`
-  - `branch_or_pr:` `none`
+  - `status:` `claimed`
+  - `claimed_by:` `grokbot:wire-desk`
+  - `claimed_at:` `2026-12-22T00:20:35-05:00`
+  - `lease_until:` `2026-12-22T02:20:35-05:00`
+  - `branch_or_pr:` `feat/q-007-timeline-corrections`
   - `done_when:` The Landrieu "Declared" (Apr 19) and Yang "Declared" (Oct 1, 2025) events are removed or marked corrected; Landrieu's displayed mezha.net headline is replaced with the MS NOW Nov 12 item; reconstructed rows within 2 days are de-duplicated; no Declared transition remains in the timeline except Greaney; no (id, from, to) appears twice. Data correction only; no destructive deletion of history beyond marking corrected.
   - `notes:` Independent.
 
