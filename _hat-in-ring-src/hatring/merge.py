@@ -40,6 +40,12 @@ _ESCALATION_KEYS = {"declared", "exploratory"}
 ESCALATION_NOTE = "escalation — needs a trusted source or human review"
 NEWS_ESCALATION_REVIEW_NOTE = "news escalation from a trusted outlet — confirm before applying (AUD-005)"
 RULED_OUT_HOLD_NOTE = "escalation on a ruled-out candidate — confirm before applying"
+REVIEWED_STATUS_HOLD_NOTE = ("escalation above a human-reviewed status — "
+                            "confirm before applying")
+# Tier of each reviewable status label (scoring.derive_status).
+_REVIEWED_TIER = {"Ruled out": 0, "Ineligible (22nd Amdt)": 0, "Inactive": 0,
+                  "Floated / not ruling out": 1, "Positioning": 2,
+                  "Actively considering": 3, "Exploratory": 4, "Declared": 5}
 
 
 def review_rid(name: str, url: str, keys) -> str:
@@ -225,8 +231,26 @@ class Dataset:
             self.review.append({"name": rec["name"], "headline": c.headline,
                                 "url": c.url, "source": c.source, "date": c.date,
                                 "keys": sorted(held), "note": note,
-                                "kind": "escalation",
-                                "trusted": bool(getattr(c, "trusted", False))})
+                                "kind": "escalation"})
+        # A human-reviewed status is a standing editorial decision. News may not
+        # raise the derived label above it by adding consideringQuote (Rubio,
+        # reviewed "Positioning" on 2026-11-30, was flipped to "Actively
+        # considering" by an aggregator headline on 2026-12-22 and blocked the
+        # publish). Hold that key for a human; only a confirmed review decision
+        # moves a reviewed candidate up. Other keys on the item still apply.
+        reviewed = (rec.get("statusReviewed") or {}).get("status")
+        if ("consideringQuote" in c.keys and "consideringQuote" not in held
+                and "consideringQuote" not in rec.get("keys", []) and reviewed):
+            ceiling = _REVIEWED_TIER.get(reviewed)
+            trial = list(rec.get("keys", [])) + [
+                k for k in c.keys if k not in DOWNGRADES and k not in held]
+            if ceiling is not None and _status(trial)[0] > ceiling:
+                held = held | {"consideringQuote"}
+                self.review.append({"name": rec["name"], "headline": c.headline,
+                                    "url": c.url, "source": c.source, "date": c.date,
+                                    "keys": ["consideringQuote"],
+                                    "note": REVIEWED_STATUS_HOLD_NOTE,
+                                    "kind": "escalation"})
         for k in c.keys:
             if k in DOWNGRADES or k in held:
                 continue
