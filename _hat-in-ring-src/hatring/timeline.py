@@ -82,10 +82,57 @@ def _reconstructed(records: list[dict], snapshots_path: Path,
     return out
 
 
+# AUD-016: false Declared events that stay in each record's history (so the
+# record is not rewritten) but are marked corrected and left out of the public
+# timeline. Landrieu (Apr 19) came from a low-reliability site; Yang (Oct 1
+# 2025) from a business-launch story. Neither declared.
+CORRECTED_EVENTS = {
+    ("landrieu", "2026-04-19", 5): "corrected: mezha.net report, Landrieu did not declare",
+    ("yang", "2025-10-01", 5): "corrected: business-launch story, Yang did not declare",
+}
+
+# Reconstructed rows that repeat a transition already recorded within this many
+# days are duplicates of it.
+DEDUPE_DAYS = 2
+
+
+def _days_apart(a: str, b: str) -> int:
+    from datetime import date
+    try:
+        return abs((date.fromisoformat(a[:10]) - date.fromisoformat(b[:10])).days)
+    except ValueError:
+        return 10 ** 6
+
+
+def _drop_corrected(events: list[dict]) -> list[dict]:
+    return [e for e in events
+            if (e["id"], e["date"], e["to"]) not in CORRECTED_EVENTS]
+
+
+def _dedupe(events: list[dict]) -> list[dict]:
+    """Drop reconstructed rows that repeat an (id, from, to) transition.
+
+    A reconstructed row is dropped when the same transition is already present
+    within DEDUPE_DAYS (recorded or earlier reconstructed), and any later
+    reconstructed repeat of a transition already in the timeline is dropped too,
+    so no (id, from, to) appears twice through reconstruction.
+    """
+    kept: list[dict] = []
+    for e in sorted(events, key=lambda e: (e["date"], e["id"], e["to"])):
+        if e.get("reconstructed"):
+            same = [k for k in kept if (k["id"], k["from"], k["to"]) == (e["id"], e["from"], e["to"])]
+            if same:
+                # Same transition already on the timeline: a reconstructed repeat
+                # adds nothing, whether or not it is within DEDUPE_DAYS.
+                continue
+        kept.append(e)
+    return kept
+
+
 def build_timeline(records: list[dict], snapshots_path: Path | None = None) -> list[dict]:
     """All tier-change events, oldest first. Deterministic ordering."""
     recorded, claimed = _recorded(records)
-    events = recorded + _reconstructed(records, snapshots_path, claimed)
+    events = _dedupe(_drop_corrected(recorded + _reconstructed(records, snapshots_path, claimed)))
     # Total order: date, then id, then target tier — never insertion order, so
     # the artifact is byte-stable across runs and processes.
     events.sort(key=lambda e: (e["date"], e["id"], e["to"]))
