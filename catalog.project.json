@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "1.0",
+  "id": "hatinring",
+  "name": "Hat-in-Ring Radar",
+  "tagline": "Daily, sourced tracker of 2028 U.S. presidential campaign signals.",
+  "shortDescription": "Hat-in-Ring Radar grades potential 2028 presidential candidates on two independent axes: status tier (the furthest verifiable step taken) and momentum (weighted activity and recency, 0-100). A Python pipeline rebuilds the static site every day from FEC filings and news, with every signal sourced. Status is not support.",
+  "targetAudience": "Political reporters, campaign staff and readers following the 2028 presidential field who want sourced, neutral status and activity signals.",
+  "status": "TBD",
+  "version": "1.0.0 (pipeline, hatring/__init__.py)",
+  "techStack": [
+    "Python 3.11",
+    "Jinja2 templates",
+    "React (vendored, browser)",
+    "OpenFEC API",
+    "Google News RSS and news feeds (feedparser)",
+    "GitHub Actions",
+    "GitHub Pages",
+    "SwiftUI (native iOS app in _hat-in-ring-src/ios/HatInRing)"
+  ],
+  "platforms": [
+    "Web (static site on GitHub Pages)",
+    "iOS and iPadOS (native SwiftUI app, simulator builds)"
+  ],
+  "testedEnvironments": [
+    "Daily GitHub Actions run on ubuntu-latest with Python 3.11 (pytest suite gates the build)",
+    "Live site https://hatinring.com checked Dec 22, 2026: home, /about.html, /c/greaney/, /feed.xml and /data/latest.json return 200; latest.json as_of 2026-12-22",
+    "iOS Build workflow targets macos-14, which GitHub reports as not supported; cancelled since Nov 6, 2026 (last success Nov 5)"
+  ],
+  "pricing": {
+    "model": "free",
+    "price": "Free",
+    "details": "Public website with no paywall or paid tier in the repo."
+  },
+  "license": "Copyright (c) 2026 Dave Robertson. All rights reserved. Not licensed for reuse, modification, or redistribution.",
+  "links": {
+    "repo": "https://github.com/DaveHomeAssist/hatinring",
+    "docs": "https://hatinring.com/docs/GUIDE.md",
+    "download": "TBD",
+    "homepage": "https://hatinring.com",
+    "issues": "https://github.com/DaveHomeAssist/hatinring/issues"
+  },
+  "features": [
+    {
+      "benefit": "Two separate axes",
+      "detail": "Status tier (Declared, Exploratory, Considering, Positioning, Floated, Inactive) is the furthest verifiable step; momentum (0-100) is weighted activity that cools over time. The two move independently."
+    },
+    {
+      "benefit": "Daily rebuild from public sources",
+      "detail": "A scheduled GitHub Action (cron 0 11 * * *, 6 AM ET) pulls OpenFEC filings and news feeds, classifies, merges, tests, builds and deploys to GitHub Pages."
+    },
+    {
+      "benefit": "Sourced evidence on every candidate",
+      "detail": "Per-candidate static pages at /c/<id>/ show status, a dated and sourced evidence trail, momentum with its math, status history and FEC money, with Person JSON-LD."
+    },
+    {
+      "benefit": "Human review gate",
+      "detail": "Unknown names, unmatched FEC filers, ambiguous denials and news-sourced Declared or Exploratory escalations go to a review queue instead of the live board; denials and downgrades are never auto-applied."
+    },
+    {
+      "benefit": "Explained momentum",
+      "detail": "Each candidate drawer shows the exact math behind the momentum number, plus sparklines and 7-day and 30-day change."
+    },
+    {
+      "benefit": "FEC money as its own axis",
+      "detail": "Receipts, disbursements, cash on hand and debts from FEC filings are shown separately and never feed momentum or status."
+    },
+    {
+      "benefit": "Compare, timeline and early states",
+      "detail": "Head-to-head pages at /vs/<a>-vs-<b>/, a shareable compare deep link, a status-change timeline, and early-state (Iowa, New Hampshire, South Carolina, Nevada) activity views."
+    },
+    {
+      "benefit": "Feeds and share card",
+      "detail": "RSS daily-brief feed at /feed.xml, a generated daily share image at /assets/share/latest.png, and share.html."
+    },
+    {
+      "benefit": "Native iOS app",
+      "detail": "SwiftUI app with Field, Wire, Dossiers, Search and My Picks screens, reading bundled pipeline data refreshed with --sync-ios. Not verified as released on the App Store."
+    }
+  ],
+  "media": [
+    {
+      "type": "diagram",
+      "src": "https://hatinring.com/assets/share/latest.png",
+      "caption": "Daily share card for Dec 22, 2026: top movers this week and board counts.",
+      "alt": "Hat-in-Ring Radar share card listing Josh Shapiro, Dan Greaney and Don Bacon as top movers, with 41 tracked."
+    }
+  ],
+  "systemRequirements": {
+    "minimum": {
+      "os": "Any modern web browser (site); macOS with Xcode for the iOS app",
+      "cpu": "TBD",
+      "ram": "TBD",
+      "storage": "TBD",
+      "dependencies": "Site: none. Pipeline: Python 3.11; requests, feedparser, PyYAML, Jinja2, Pillow; optional free FEC API key (DEMO_KEY fallback)"
+    },
+    "recommended": {
+      "os": "TBD",
+      "cpu": "TBD",
+      "ram": "TBD",
+      "storage": "TBD",
+      "dependencies": "TBD"
+    }
+  },
+  "quickStart": [
+    {
+      "title": "Open the radar",
+      "detail": "Visit the live dashboard, or read the methodology on /about.html.",
+      "code": "https://hatinring.com",
+      "language": "text"
+    },
+    {
+      "title": "Run the pipeline locally",
+      "detail": "From a clone, install dependencies, optionally add a free FEC key to .env, then ingest and build.",
+      "code": "cd _hat-in-ring-src\npip install -r requirements.txt\npython -m hatring.pipeline --all --out ../index.html\npytest -q",
+      "language": "bash"
+    },
+    {
+      "title": "Offline build",
+      "detail": "Rebuild with no network using test fixtures.",
+      "code": "cd _hat-in-ring-src\npython -m hatring.pipeline --offline --fixtures tests/fixtures --build --out ../index.html",
+      "language": "bash"
+    }
+  ],
+  "roadmap": {
+    "now": [
+      {
+        "title": "Corrections workflow that is visibly responsive",
+        "status": "in-progress",
+        "note": "docs/GOAL.md P0, marked partial: unmissable correction link per page or drawer; last reviewed shown per candidate."
+      },
+      {
+        "title": "Queue items waiting on Dave's decisions",
+        "status": "blocked",
+        "note": "QUEUE.md Q-008 to Q-014: review-queue lane and expiry, test-gate split, Rubio bucket, canonical status model, protect main, close issue #19, money panel date format."
+      }
+    ],
+    "next": [
+      {
+        "title": "Search Console verified and sitemap submitted",
+        "status": "planned",
+        "note": "docs/GOAL.md P1; needs the owner's Google account."
+      },
+      {
+        "title": "Dated \"what moved today\" archive pages",
+        "status": "planned",
+        "note": "docs/GOAL.md P1."
+      }
+    ],
+    "later": [
+      {
+        "title": "Methodology deep-dive",
+        "status": "planned",
+        "note": "docs/GOAL.md P2: weights, recency decay, confidence gating, worked examples."
+      },
+      {
+        "title": "Provenance per momentum component",
+        "status": "planned",
+        "note": "docs/GOAL.md P2."
+      },
+      {
+        "title": "Accessibility audit of the radar visualization",
+        "status": "planned",
+        "note": "docs/GOAL.md P2."
+      },
+      {
+        "title": "Open the dataset (CSV/JSON and data dictionary)",
+        "status": "planned",
+        "note": "docs/GOAL.md P2."
+      }
+    ]
+  },
+  "knownIssues": [
+    {
+      "summary": "Classification reads headline and snippet only, not full article text.",
+      "workaround": "Review queue and protection of curated fields contain mistakes.",
+      "severity": "TBD"
+    },
+    {
+      "summary": "FEC \"exploratory\" status is inferred; the FEC has no exploratory filing.",
+      "workaround": "Testing-the-waters organizations surface through news.",
+      "severity": "TBD"
+    },
+    {
+      "summary": "The review-decision loop is manual: export review_decisions.json and commit it for the next build.",
+      "workaround": "Use the local review page (_hat-in-ring-src/review.html).",
+      "severity": "TBD"
+    },
+    {
+      "summary": "The iOS Build workflow is cancelled because its macos-14 runner label is not supported.",
+      "workaround": "Build locally or by hand once a supported macOS runner is chosen; the website does not depend on it.",
+      "severity": "low"
+    },
+    {
+      "summary": "The money panel shows its coverage date with a raw T00:00:00 suffix.",
+      "workaround": "Cosmetic only; fix is waiting on Dave (QUEUE.md Q-014).",
+      "severity": "low"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "2026-12-22 (main 02e57fd8)",
+      "date": "2026-12-22",
+      "added": [
+        "Golden headline corpus and 7-day replay harness",
+        "News source health in freshness.json and ingest_health.jsonl; run fails on a news outage"
+      ],
+      "changed": [
+        "FEC filers bind by candidate ID only",
+        "News-sourced Declared and Exploratory go to review"
+      ],
+      "fixed": [
+        "Only http/https news links kept at ingest",
+        "Workflow and socket timeouts",
+        "False Landrieu and Yang Declared events marked corrected; timeline deduplicated",
+        "Review queue schema and human-reviewed status guard (Dec 22 ingest fix)"
+      ]
+    },
+    {
+      "version": "2026-11-30",
+      "date": "2026-11-30",
+      "added": [
+        "Escalation guard: automation never sets Declared or Exploratory from keyword matches alone"
+      ],
+      "changed": [
+        "Corrected public status labels after human review; only Dan Greaney Declared"
+      ],
+      "fixed": [
+        "Mobile summary tiles wrap into a grid; leaderboard fits a 390px screen"
+      ]
+    },
+    {
+      "version": "2026-08-13",
+      "date": "2026-08-13",
+      "added": [
+        "TBD"
+      ],
+      "changed": [
+        "Accessibility: WCAG AA Exploratory color, native sort and dossier buttons, 44px targets"
+      ],
+      "fixed": [
+        "Candidate-card headline clamp clipping text"
+      ]
+    },
+    {
+      "version": "2026-08-12",
+      "date": "2026-08-12",
+      "added": [
+        "Responsive WebP portrait thumbnails",
+        "Pinned dependency, secret and configuration scanning; Dependabot"
+      ],
+      "changed": [
+        "TBD"
+      ],
+      "fixed": [
+        "TBD"
+      ]
+    }
+  ],
+  "support": {
+    "contact": "Open an issue at https://github.com/DaveHomeAssist/hatinring/issues with the candidate, what is wrong, and a source (per /about.html).",
+    "docsUrl": "https://hatinring.com/docs/GUIDE.md",
+    "issuesUrl": "https://github.com/DaveHomeAssist/hatinring/issues"
+  },
+  "contributing": {
+    "summary": "TBD",
+    "url": "TBD"
+  },
+  "tags": [
+    "politics",
+    "2028 election",
+    "FEC",
+    "tracker",
+    "static site",
+    "GitHub Pages",
+    "Python",
+    "iOS"
+  ],
+  "updatedAt": "2026-12-22"
+}
