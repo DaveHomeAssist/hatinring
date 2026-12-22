@@ -37,11 +37,11 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `notes:` Independent of Q-001. Alerting on a trusted source missing three days and the on-page "data not refreshed since X" text are part of AUD-009; keep any new issue-filing consistent with the existing pipeline-failure alert.
 
 - [ ] **Q-003** — AUD-030: Add workflow and socket timeouts
-  - `status:` `open`
-  - `claimed_by:` `none`
-  - `claimed_at:` `none`
-  - `lease_until:` `none`
-  - `branch_or_pr:` `none`
+  - `status:` `claimed`
+  - `claimed_by:` `grokbot:wire-desk`
+  - `claimed_at:` `2026-12-21T23:55:34-05:00`
+  - `lease_until:` `2026-12-22T01:55:34-05:00`
+  - `branch_or_pr:` `feat/q-003-timeouts`
   - `done_when:` `timeout-minutes: 20` on the ingest job and `10` on the deploy jobs; `news.fetch_query` runs inside the existing `_socket_timeout`; a test against a black-hole host ends inside the timeout.
   - `notes:` Independent.
 
