@@ -19,13 +19,13 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
 ## Phase 1 — Safety net and hardening (open)
 
 - [ ] **Q-001** — AUD-007: Golden headline corpus and 7-day replay harness (unblocks Q-005 and Q-006)
-  - `status:` `claimed`
-  - `claimed_by:` `grokbot:wire-desk`
+  - `status:` `done`
+  - `claimed_by:` `none`
   - `claimed_at:` `2026-12-21T23:50:10-05:00`
   - `lease_until:` `2026-12-22T01:50:10-05:00`
   - `branch_or_pr:` `feat/q-001-golden-corpus`
   - `done_when:` `tests/golden/` holds a corpus of the historical false positives (Oct 19, Nov 30, Dec 8, Dec 16 incidents plus the audit probe list) and sampled real headlines, each with title, source, expected person and expected keys; a test runs the corpus under pytest (so it runs in the daily ingest's test step) and reports a readable diff on change; a replay script re-classifies stored headlines for the last 7 days and lists status changes against a committed baseline, and the replay over the stored signal history shows only the expected diff. No behaviour change to the classifier or pipeline.
-  - `notes:` First step before AUD-005 and AUD-006. Test-only change.
+  - `notes:` Done Dec 21: merged d5022376 (#25, commit 5111f6a3). 266-row golden corpus (tests/golden/headlines.jsonl) ratcheted to current output; tests/test_golden_corpus.py runs in pytest (401 passed, was 397). Replay: python -m tests.golden.replay [--days 7|--check] over frozen Dec 21 snapshot; full history 622 stored headlines / 141 differ from stored, last 7 days 17 / 6 changed; baseline matches. Test-only, no classifier or pipeline change.
 
 - [ ] **Q-002** — AUD-009: Honest freshness on news outage
   - `status:` `open`
