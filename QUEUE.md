@@ -56,14 +56,14 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
 
 ## Phase 2 — Classifier and FEC correctness (after Q-001)
 
-- [ ] **Q-005** — AUD-005: Classifier guards for news-sourced Declared/Exploratory, considering keys, and subject attribution
-  - `status:` `claimed`
-  - `claimed_by:` `grokbot:wire-desk`
+- [x] **Q-005** — AUD-005: Classifier guards for news-sourced Declared/Exploratory, considering keys, and subject attribution
+  - `status:` `done`
+  - `claimed_by:` `none`
   - `claimed_at:` `2026-12-22T00:09:01-05:00`
   - `lease_until:` `2026-12-22T02:09:01-05:00`
-  - `branch_or_pr:` `feat/q-005-classifier-guards`
+  - `branch_or_pr:` `https://github.com/DaveHomeAssist/hatinring/pull/29`
   - `done_when:` News-sourced Declared and Exploratory route to review (trust gate kept and tightened); office and question-mark guards on the considering keys; attribution follows the headline subject, not the first watchlist match; golden corpus shows no unreviewed diff; "AOC announces run for the Senate" and a "?" headline cannot set Declared or considering. Do not just widen the denylist; no LLM classifier.
-  - `notes:` Depends on Q-001. AUD-005 also lists AUD-004 (Q-008, blocked on Dave) so review can absorb the load; proceed only if the corpus/replay shows the added review volume is bounded, otherwise park as blocked.
+  - `notes:` Done Dec 22: merged (#29, branch feat/q-005-classifier-guards). Every news Declared/Exploratory is held for review (trusted flag kept on the review item); considering keys about another office and question headlines set no Declared/considering; attribution follows the headline subject. Golden corpus reviewed diff: 4/266 rows (g038, g039, g040, g058), replay 7 more intended changes; baselines updated. Review volume bounded: 15/622 stored headlines classify declared/exploratory. Local 446 passed; CI green. Board unchanged: only Greaney Declared.
 
 - [ ] **Q-006** — AUD-006: FEC match by candidate ID only
   - `status:` `open`
