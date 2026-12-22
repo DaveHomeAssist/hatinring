@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "guid": "hatinring-2026-11-20",
-    "link": "https://hatinring.com/c/rubio/",
-    "title": "What moved on the 2028 board — 2026-11-20",
-    "desc": "Top movers: Marco Rubio +45, Josh Shapiro +40, Hunter Biden +28, Alexandria Ocasio-Cortez +20, Ro Khanna +20 · Formal/new: Dan Greaney, Ro Khanna, Ted Cruz, Alexandria Ocasio-Cortez, J.D. Vance · Status changes: Elissa Slotkin"
-  },
-  {
     "date": "2026-11-21",
     "guid": "hatinring-2026-11-21",
     "link": "https://hatinring.com/c/rubio/",
@@ -208,5 +201,12 @@
     "link": "https://hatinring.com/c/shapiro/",
     "title": "What moved on the 2028 board — 2026-12-21",
     "desc": "Top movers: Josh Shapiro +40, Dan Greaney +15, Don Bacon +15, Rand Paul +15, Gretchen Whitmer +15 · Status changes: Tucker Carlson"
+  },
+  {
+    "date": "2026-12-22",
+    "guid": "hatinring-2026-12-22",
+    "link": "https://hatinring.com/c/shapiro/",
+    "title": "What moved on the 2028 board — 2026-12-22",
+    "desc": "Top movers: Josh Shapiro +40, Dan Greaney +15, Don Bacon +15, Rand Paul +15, Gretchen Whitmer +15"
   }
 ]

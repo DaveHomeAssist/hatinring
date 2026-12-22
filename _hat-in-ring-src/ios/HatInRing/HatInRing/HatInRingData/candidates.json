@@ -421,7 +421,7 @@
     ],
     "conf": "High",
     "delta": 5,
-    "lastSignal": "2026-12-18",
+    "lastSignal": "2026-12-22",
     "headline": "South Carolina picked for first 2028 Democratic primary, in possible Kamala Harris boost - New York Post",
     "why": "The 2024 nominee tops early Democratic primary polling; a rematch frontrunner in a crowded, unsettled field.",
     "quote": "I have not made a decision… I may or may not.",
@@ -431,15 +431,6 @@
       "USA Today"
     ],
     "evidence": [
-      {
-        "date": "2026-08-26",
-        "headline": "Iowa’s Democratic gubernatorial candidate: Kamala Harris shouldn’t run in 2028 - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3VVQS12cFVvTlI2VzlOM01VcXFOR2F3cWVjUHZJbTdPaHVabHJQdEl5YkhaNVNBRFkxWmFINHA2M1BWeG5CeDVubmNxQk00UTFSNmp6TjFqdE9BWG04SXp2a3otTjJGTVpmSFFWeHRQcXVOdjNaaHJWUWIwQjJtU3Naang5U0pDODNObjBJLS16Y25sbklURDBvbUpfcF9KcWtjbV9GNGJTNDM3SjRRMTJEcnFEUWVBc3R6N05BMFdNMWfSAcgBQVVfeXFMTzQ3VWhaaUE3OElrV2xZNFducmhxa2gtQlVxWGlqdGM0VFVTY3ZzN0Q2alBXMlhzX1JXWC1jMDlRcmw2X0o0Vm96ZmlzM0NxcjdLQW9va3ZVUDRvTDc3VC1uWFlZTEV4cDhzS215SUU4TTVwTHAyVnFUR2RaTG15RnRNc0p3V1MtZkpLajdRU1BEalFkOHp4RlF4ZmY3bjY3UENKRUJFMUxiU3hOcmZpM1BDS2pqb3ZMcThPUldXNk9DbzJZMkR4S0s?oc=5",
-        "keys": [
-          "earlyState"
-        ],
-        "conf": "Low"
-      },
       {
         "date": "2026-08-27",
         "headline": "Josh Turek says Kamala Harris should not campaign for him",
@@ -642,6 +633,15 @@
         "date": "2026-12-17",
         "headline": "Kamala Harris Says She’s Actively Considering a 2028 Run, but Prediction Markets Aren’t Convinced - Yahoo",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMWVKaGJhbUhYR3hyWnRBajdydzEwcmR2WEk5RXA1Xy1pV2x1TE04SDQ4MTVMSVZNbzhLVjZsdGJoemVGSnE3c0E2eUNqaWc1cEJYXzFHdlg0QmNqQWF2b3M4OVFRdTZMRkhaNnlyVGVoSnRUYmhhR2VlU2djY2ZRQkxrclFiV0FyclhTbjlyMFJHZ29XR0E?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "Kamala Harris Says She’s Actively Considering a 2028 Run, but Prediction Markets Aren’t Convinced - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUE9KM2oyNDRNT29wc0M4Sk1CMTVtWnF5ODZxN010QU9jMjQwb0cycGx3ZUhyNmFkMFRXckR3cGQ5WEtUajZpU25VeW1kNTk3aE5kZVZncHNqV1pHMXRLRUtWWTZ1aUpRY3ZGdGhQdlU3eWw4VTF1QmU5NHBaMnNnakE2cmpGX0VGQmlwYlFGdzFuU29RY1E?oc=5",
         "keys": [
           "consideringQuote"
         ],
@@ -958,7 +958,7 @@
     ],
     "conf": "Medium",
     "delta": 0,
-    "lastSignal": "2026-12-11",
+    "lastSignal": "2026-12-22",
     "headline": "Arizona Sen. Mark Kelly to headline Iowa Democratic Wing Ding - thegazette.com",
     "why": "Swing-state, astronaut/veteran profile draws operative interest.",
     "quote": "",
@@ -1036,6 +1036,15 @@
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmtmRUNSaWN0Ry0xMnRGT3pqY3FDMFVUY2ljeEJDeldEQUNta250eHBQMXdMQ0dMQ0sxeUN2UGl2Nm84em91MDJlUlN1TVJhcTNqTWxXOVBPSlZUNVFoZjFnT052bXlKNzN6NW52RTBCR0JMZjZTVDFFWVdoZll1aDJpU3I2bG9jc1Y5bWd0aXJpLVJFLUJJSzc3Z0pwbjR0NkZyRVhJRzNNOTZac2hhTk5falpJRDlubkE?oc=5",
         "keys": [
           "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "Mark Kelly hires political staff while undecided on 2028 run - AZ Family",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUTJXY0cyREpzNnpnaFROZkRKbjU2d0xYT19PYmI3Q01WeWtyby1ZVThIelNHeWExeDNiSGZLSVZEYkNSd3ZBM1RVN3JxUFRNSURyYUN1dlJaSVhPOVZhYThseXVUV0x5SFRSMnI3UHFVTzFyOWRFQnNWX3p2Wm80bkZaYlFsNG9kdmpFa2o2ajFkbkNPc0VuQVBn?oc=5",
+        "keys": [
+          "staffing"
         ],
         "conf": "Low"
       }
@@ -1911,7 +1920,7 @@
     ],
     "conf": "Medium",
     "delta": 5,
-    "lastSignal": "2026-12-14",
+    "lastSignal": "2026-12-21",
     "headline": "DeSantis Refuses to Rule Out 2028 Run After ‘Begging’ Trump for New Job - The Daily Beast",
     "why": "2024 national org still partly intact; term-limited in 2026.",
     "quote": "We'll see. You never know.",
@@ -3775,7 +3784,7 @@
     ],
     "conf": "Medium",
     "delta": 10,
-    "lastSignal": "2026-12-18",
+    "lastSignal": "2026-12-21",
     "headline": "Not planning a run; signals support for Vance",
     "why": "Trump floats him as Vance's running mate, not a rival.",
     "quote": "",
