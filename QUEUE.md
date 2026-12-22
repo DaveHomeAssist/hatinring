@@ -66,11 +66,11 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `notes:` Done Dec 22: merged (#29, branch feat/q-005-classifier-guards). Every news Declared/Exploratory is held for review (trusted flag kept on the review item); considering keys about another office and question headlines set no Declared/considering; attribution follows the headline subject. Golden corpus reviewed diff: 4/266 rows (g038, g039, g040, g058), replay 7 more intended changes; baselines updated. Review volume bounded: 15/622 stored headlines classify declared/exploratory. Local 446 passed; CI green. Board unchanged: only Greaney Declared.
 
 - [ ] **Q-006** — AUD-006: FEC match by candidate ID only
-  - `status:` `open`
-  - `claimed_by:` `none`
-  - `claimed_at:` `none`
-  - `lease_until:` `none`
-  - `branch_or_pr:` `none`
+  - `status:` `claimed`
+  - `claimed_by:` `grokbot:wire-desk`
+  - `claimed_at:` `2026-12-22T00:15:01-05:00`
+  - `lease_until:` `2026-12-22T02:15:01-05:00`
+  - `branch_or_pr:` `feat/q-006-fec-candidate-id`
   - `done_when:` FEC filers bind by candidate ID only (`fec_ids` in `candidates.json`); unmatched filers go to review; mocks cover namesake, terminated committee (Royce White), and pagination/backoff; namesake test passes; `fec.py` coverage above 80%.
   - `notes:` Depends on Q-001.
 
