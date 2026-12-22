@@ -1,18 +1,5 @@
 [
   {
-    "id": "yang",
-    "name": "Andrew Yang",
-    "party": "Independent",
-    "date": "2025-10-01",
-    "from": 2,
-    "to": 5,
-    "fromLabel": "Positioning",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Andrew Yang launches mobile network to combat phone addiction, talks shutdown and 2028 Democratic primary - ABC7 Bay Area",
-    "reconstructed": false
-  },
-  {
     "id": "vance",
     "name": "J.D. Vance",
     "party": "Republican",
@@ -49,19 +36,6 @@
     "toLabel": "Positioning",
     "direction": "up",
     "reason": "Elissa Slotkin for president? Michigan’s U.S. senator doesn’t rule it out in visit to Iowa - Michigan Advance",
-    "reconstructed": false
-  },
-  {
-    "id": "landrieu",
-    "name": "Mitch Landrieu",
-    "party": "Democrat",
-    "date": "2026-04-19",
-    "from": 2,
-    "to": 5,
-    "fromLabel": "Positioning",
-    "toLabel": "Declared",
-    "direction": "up",
-    "reason": "Mitch Landrieu launches surprise 2028 presidential bid in New Orleans - mezha.net",
     "reconstructed": false
   },
   {
@@ -130,19 +104,6 @@
     "reconstructed": false
   },
   {
-    "id": "hunter",
-    "name": "Hunter Biden",
-    "party": "Democrat",
-    "date": "2026-08-02",
-    "from": 1,
-    "to": 2,
-    "fromLabel": "Floated",
-    "toLabel": "Positioning",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
     "id": "aoc",
     "name": "Alexandria Ocasio-Cortez",
     "party": "Democrat",
@@ -154,19 +115,6 @@
     "direction": "up",
     "reason": "Alexandria Ocasio-Cortez has given another hint that she is considering a 2028 presidential run - The Journal",
     "reconstructed": false
-  },
-  {
-    "id": "aoc",
-    "name": "Alexandria Ocasio-Cortez",
-    "party": "Democrat",
-    "date": "2026-08-11",
-    "from": 2,
-    "to": 3,
-    "fromLabel": "Positioning",
-    "toLabel": "Considering",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
   },
   {
     "id": "bacon",
@@ -195,32 +143,6 @@
     "reconstructed": false
   },
   {
-    "id": "kennedy",
-    "name": "John Kennedy",
-    "party": "Republican",
-    "date": "2026-09-19",
-    "from": 1,
-    "to": 2,
-    "fromLabel": "Floated",
-    "toLabel": "Positioning",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
-    "id": "green",
-    "name": "Josh Green",
-    "party": "Democrat",
-    "date": "2026-09-20",
-    "from": 1,
-    "to": 2,
-    "fromLabel": "Floated",
-    "toLabel": "Positioning",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
     "id": "landrieu",
     "name": "Mitch Landrieu",
     "party": "Democrat",
@@ -234,19 +156,6 @@
     "reconstructed": false
   },
   {
-    "id": "landrieu",
-    "name": "Mitch Landrieu",
-    "party": "Democrat",
-    "date": "2026-09-24",
-    "from": 2,
-    "to": 3,
-    "fromLabel": "Positioning",
-    "toLabel": "Considering",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
     "id": "kennedy",
     "name": "John Kennedy",
     "party": "Republican",
@@ -258,19 +167,6 @@
     "direction": "up",
     "reason": "Republican senator John Kennedy is thinking about running for president: ‘Why not me on a rainy day?’ - The Independent",
     "reconstructed": false
-  },
-  {
-    "id": "kennedy",
-    "name": "John Kennedy",
-    "party": "Republican",
-    "date": "2026-10-06",
-    "from": 2,
-    "to": 3,
-    "fromLabel": "Positioning",
-    "toLabel": "Considering",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
   },
   {
     "id": "shapiro",
@@ -310,19 +206,6 @@
     "direction": "up",
     "reason": "Michigan Sen. Elissa Slotkin for President? She's Considering a Run in 2028. - Deadline Detroit",
     "reconstructed": false
-  },
-  {
-    "id": "slotkin",
-    "name": "Elissa Slotkin",
-    "party": "Democrat",
-    "date": "2026-11-17",
-    "from": 2,
-    "to": 3,
-    "fromLabel": "Positioning",
-    "toLabel": "Considering",
-    "direction": "up",
-    "reason": "",
-    "reconstructed": true
   },
   {
     "id": "hunter",
@@ -375,44 +258,5 @@
     "direction": "down",
     "reason": "confirmed from review: Tucker Carlson Rules Out 2028 Run—As He Bashes Rubio - Forbes (via Yahoo News)",
     "reconstructed": false
-  },
-  {
-    "id": "aoc",
-    "name": "Alexandria Ocasio-Cortez",
-    "party": "Democrat",
-    "date": "2026-12-15",
-    "from": 3,
-    "to": 0,
-    "fromLabel": "Considering",
-    "toLabel": "Inactive",
-    "direction": "down",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
-    "id": "carlson",
-    "name": "Tucker Carlson",
-    "party": "Republican",
-    "date": "2026-12-15",
-    "from": 3,
-    "to": 0,
-    "fromLabel": "Considering",
-    "toLabel": "Inactive",
-    "direction": "down",
-    "reason": "",
-    "reconstructed": true
-  },
-  {
-    "id": "whitmer",
-    "name": "Gretchen Whitmer",
-    "party": "Democrat",
-    "date": "2026-12-15",
-    "from": 2,
-    "to": 0,
-    "fromLabel": "Positioning",
-    "toLabel": "Inactive",
-    "direction": "down",
-    "reason": "",
-    "reconstructed": true
   }
 ]
