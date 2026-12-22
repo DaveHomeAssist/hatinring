@@ -18,7 +18,7 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
 
 ## Phase 1 — Safety net and hardening (open)
 
-- [ ] **Q-001** — AUD-007: Golden headline corpus and 7-day replay harness (unblocks Q-005 and Q-006)
+- [x] **Q-001** — AUD-007: Golden headline corpus and 7-day replay harness (unblocks Q-005 and Q-006)
   - `status:` `done`
   - `claimed_by:` `none`
   - `claimed_at:` `2026-12-21T23:50:10-05:00`
