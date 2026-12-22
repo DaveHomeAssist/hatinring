@@ -1,0 +1,169 @@
+# Hat-in-Ring queue (hatinring.com) — 2 weeks from Dec 21, 2026
+
+## How to Claim
+1. Sync: `git fetch origin && git pull --rebase origin main`.
+2. Pick the highest-priority `open` task whose dependencies are `done` (a `claimed` task may be reclaimed only if its `lease_until` expired more than 15 minutes ago and its branch/PR has no commits in the last 30 minutes).
+3. Claim: set `status: claimed`, `claimed_by` (e.g. `grokbot:wire-desk`, `codex:mickey`, `claude:duncan`), `claimed_at`, and `lease_until` (+2h). Commit `queue: claim Q-XXX (<agent>)` and push to `main`.
+4. If the push is rejected, `git pull --rebase origin main` and re-read this file. If someone else claimed your task, drop your claim and pick the next `open` task. Never force-push or overwrite an active claim.
+5. Do the work on a feature branch, open a PR, run the full `pytest -q` in `_hat-in-ring-src` locally, and merge when CI is green (merges and deploys do not wait for Dave's yes, per Dave's Dec 15 rule). No force-push, no `--no-verify`.
+6. Close: mark `[x]`, `status: done`, fill `branch_or_pr` and verification proof in `notes:`, commit `queue: complete Q-XXX (<agent>)`, push. Blocked: `status: blocked`, `claimed_by: none`, exact blocker in `notes:`. Handoff: push the WIP branch, `status: open`, `claimed_by: none`, resume notes plus branch name in `notes:`.
+7. Park as `blocked` (never run autonomously): spending, destructive deletions, external sends, and Notion writes (paused per Dave's Dec 20 rule). One active claim per agent unless tasks are independent. Never remove or disable analytics.
+
+Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definitions: `audit-11-reconciliation.md` (AUD-### IDs below).
+
+## Current state (Dec 21, 2026)
+- Live site is fresh: `data/latest.json` `as_of` 2026-12-21. Daily ingest and Pages deploy have been green Dec 15 and Dec 17–21.
+- Recently completed: AUD-001 (Pages deploy split, #21), AUD-002 (Whitmer, AOC, Carlson ruled out), AUD-011 (FEC key and money panel live Dec 15), AUD-020 and AUD-022 (see Dec 14–16 fixes).
+- Phillies Wire is out of scope here (paused until Feb 2027).
+
+## Phase 1 — Safety net and hardening (open)
+
+- [ ] **Q-001** — AUD-007: Golden headline corpus and 7-day replay harness (unblocks Q-005 and Q-006)
+  - `status:` `open`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` `tests/golden/` holds a corpus of the historical false positives (Oct 19, Nov 30, Dec 8, Dec 16 incidents plus the audit probe list) and sampled real headlines, each with title, source, expected person and expected keys; a test runs the corpus under pytest (so it runs in the daily ingest's test step) and reports a readable diff on change; a replay script re-classifies stored headlines for the last 7 days and lists status changes against a committed baseline, and the replay over the stored signal history shows only the expected diff. No behaviour change to the classifier or pipeline.
+  - `notes:` First step before AUD-005 and AUD-006. Test-only change.
+
+- [ ] **Q-002** — AUD-009: Honest freshness on news outage
+  - `status:` `open`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Fetch returns per-source status; ingest stats (feeds ok/total, items) are written into `freshness.json` and a committed `ingest_health.jsonl`; the job fails when items == 0 or feeds ok < 50%; a test with feedparser patched empty exits non-zero, and one dead feed shows `ok:false`. Changes to the public freshness contract must stay backward compatible with the dashboard.
+  - `notes:` Independent of Q-001. Alerting on a trusted source missing three days and the on-page "data not refreshed since X" text are part of AUD-009; keep any new issue-filing consistent with the existing pipeline-failure alert.
+
+- [ ] **Q-003** — AUD-030: Add workflow and socket timeouts
+  - `status:` `open`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` `timeout-minutes: 20` on the ingest job and `10` on the deploy jobs; `news.fetch_query` runs inside the existing `_socket_timeout`; a test against a black-hole host ends inside the timeout.
+  - `notes:` Independent.
+
+- [ ] **Q-004** — AUD-036: Enforce `http`/`https` news link scheme
+  - `status:` `open`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Only `http` and `https` links are kept at ingest; a unit test with a `javascript:` item passes; the dashboard renders such an item with an inert link.
+  - `notes:` Independent. Do not touch analytics.
+
+## Phase 2 — Classifier and FEC correctness (after Q-001)
+
+- [ ] **Q-005** — AUD-005: Classifier guards for news-sourced Declared/Exploratory, considering keys, and subject attribution
+  - `status:` `open`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` News-sourced Declared and Exploratory route to review (trust gate kept and tightened); office and question-mark guards on the considering keys; attribution follows the headline subject, not the first watchlist match; golden corpus shows no unreviewed diff; "AOC announces run for the Senate" and a "?" headline cannot set Declared or considering. Do not just widen the denylist; no LLM classifier.
+  - `notes:` Depends on Q-001. AUD-005 also lists AUD-004 (Q-008, blocked on Dave) so review can absorb the load; proceed only if the corpus/replay shows the added review volume is bounded, otherwise park as blocked.
+
+- [ ] **Q-006** — AUD-006: FEC match by candidate ID only
+  - `status:` `open`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` FEC filers bind by candidate ID only (`fec_ids` in `candidates.json`); unmatched filers go to review; mocks cover namesake, terminated committee (Royce White), and pagination/backoff; namesake test passes; `fec.py` coverage above 80%.
+  - `notes:` Depends on Q-001.
+
+## Phase 3 — Public history cleanup
+
+- [ ] **Q-007** — AUD-016: Correct false Landrieu and Yang Declared events and deduplicate timeline rows
+  - `status:` `open`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` The Landrieu "Declared" (Apr 19) and Yang "Declared" (Oct 1, 2025) events are removed or marked corrected; Landrieu's displayed mezha.net headline is replaced with the MS NOW Nov 12 item; reconstructed rows within 2 days are de-duplicated; no Declared transition remains in the timeline except Greaney; no (id, from, to) appears twice. Data correction only; no destructive deletion of history beyond marking corrected.
+  - `notes:` Independent.
+
+## Parked (blocked)
+
+- [ ] **Q-008** — AUD-004: Review-queue lane and 30-day expiry
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Review queue has a working lane and items expire after 30 days.
+  - `notes:` Needs Dave's policy call: auto-apply 2 trusted denials within 48h, or manual weekly review.
+
+- [ ] **Q-009** — AUD-008: Test-gate split
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Contract tests block the ingest; editorial checks quarantine the record and still publish.
+  - `notes:` Needs Dave's yes on the contract-block vs editorial-quarantine split.
+
+- [ ] **Q-010** — AUD-013: Fix Rubio bucket to `soft` and refresh headline
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Rubio stays at Positioning with bucket `soft` and a current headline.
+  - `notes:` Needs Dave's yes.
+
+- [ ] **Q-011** — AUD-010: Single canonical status model
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Board counts agree from one canonical status model.
+  - `notes:` Depends on Q-010.
+
+- [ ] **Q-012** — AUD-024: Protect `main` against force-push and deletion
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Branch protection blocks force-push and deletion on `main` without requiring reviews (so the 6 AM ingest keeps working).
+  - `notes:` Needs Dave's yes.
+
+- [ ] **Q-013** — AUD-037: Close issue #19 and auto-close on recovery
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Issue #19 closed; pipeline-failure issues close automatically on recovery.
+  - `notes:` Needs Dave's yes.
+
+- [ ] **Q-014** — Optional cosmetic fix: strip `T00:00:00` from money panel coverage date
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Money panel shows the coverage date as a date only.
+  - `notes:` Waiting on Dave.
+
+- [ ] **Q-015** — Refresh stale `SFT | Hat In Ring` Notion `Next Step` and Open Items table
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Notion page reflects current state.
+  - `notes:` Notion writes paused per Dec 20 hold.
+
+- [ ] **Q-016** — AUD-001 14-day deploy-fix watch summary
+  - `status:` `blocked`
+  - `claimed_by:` `none`
+  - `claimed_at:` `none`
+  - `lease_until:` `none`
+  - `branch_or_pr:` `none`
+  - `done_when:` Summary of deploy runs Dec 15–28 written after the window ends.
+  - `notes:` Watch window ends Dec 28; green Dec 15 and Dec 17–21 so far.

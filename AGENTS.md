@@ -12,3 +12,7 @@ Status Check Runs "Human Name"):
 - Phase: Research, Design, Build, Audit or Scheduled. MM-DD: date of the latest light change.
 - Every light change gets a new name: a `RENAME:` line in chat and the Notion row updated.
 - Canonical source: https://github.com/DaveHomeAssist/skills/blob/master/status-naming.md
+
+## Work queue
+
+Planned work lives in [QUEUE.md](QUEUE.md). Claim a task there with a git commit before starting (see its "How to Claim" header).
