@@ -297,6 +297,11 @@ def reconcile_review(ds, today) -> bool:
     for it in prior + ds.review:
         if not isinstance(it, dict):
             continue
+        # The review page and the queue schema accept only the documented
+        # fields. "trusted" is an in-memory classifier attribute; Q-005 briefly
+        # stamped it on held escalations and the 2026-12-22 run failed the
+        # schema tests. Never persist it (trust is carried in the note).
+        it.pop("trusted", None)
         rid = it.get("rid")
         if rid and rid not in resolved:
             union.setdefault(rid, it)      # prior copy wins on duplicate

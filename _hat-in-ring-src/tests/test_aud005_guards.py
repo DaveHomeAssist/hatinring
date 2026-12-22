@@ -16,7 +16,7 @@ import pytest
 import yaml
 
 from hatring.classify import classify_item
-from hatring.merge import Dataset
+from hatring.merge import Dataset, NEWS_ESCALATION_REVIEW_NOTE
 from hatring.news import NewsItem
 from hatring.scoring import derive_status
 
@@ -104,7 +104,10 @@ def test_trusted_news_escalation_goes_to_review(tmp_path, key):
     assert key not in rec["keys"]
     assert derive_status(rec["keys"])[1] not in ("Declared", "Exploratory")
     held = [r for r in ds.review if r.get("kind") == "escalation"]
-    assert held and key in held[0]["keys"] and held[0]["trusted"] is True
+    assert held and key in held[0]["keys"]
+    # Trust is recorded in the note; the queue schema has no "trusted" field.
+    assert held[0]["note"] == NEWS_ESCALATION_REVIEW_NOTE
+    assert "trusted" not in held[0]
 
 
 def test_human_confirmed_review_still_declares(tmp_path):
