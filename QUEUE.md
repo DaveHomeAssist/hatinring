@@ -46,11 +46,11 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `notes:` Done Dec 21: merged (#26). timeout-minutes 20 on ingest, 10 on deploy build and deploy jobs; news.fetch_query wrapped in _socket_timeout (20 s) and returns [] on failure. tests/test_timeouts.py: black-hole host ends inside the timeout. Local 404 passed; CI security baseline green.
 
 - [ ] **Q-004** — AUD-036: Enforce `http`/`https` news link scheme
-  - `status:` `open`
-  - `claimed_by:` `none`
-  - `claimed_at:` `none`
-  - `lease_until:` `none`
-  - `branch_or_pr:` `none`
+  - `status:` `claimed`
+  - `claimed_by:` `grokbot:wire-desk`
+  - `claimed_at:` `2026-12-21T23:57:24-05:00`
+  - `lease_until:` `2026-12-22T01:57:24-05:00`
+  - `branch_or_pr:` `feat/q-004-link-scheme`
   - `done_when:` Only `http` and `https` links are kept at ingest; a unit test with a `javascript:` item passes; the dashboard renders such an item with an inert link.
   - `notes:` Independent. Do not touch analytics.
 
