@@ -142,9 +142,18 @@ def _socket_timeout(seconds: float | None):
         socket.setdefaulttimeout(prev)
 
 
-def fetch_query(query: str, limit: int = 25, source_id: str = "gnews") -> list[NewsItem]:
+def fetch_query(query: str, limit: int = 25, source_id: str = "gnews",
+                timeout: float = 20.0) -> list[NewsItem]:
+    """One Google News query. Bounded by the socket timeout like fetch_feed; a
+    stalled or failed query logs and returns [] so it degrades the run instead
+    of hanging it (AUD-030)."""
     url = RSS.format(q=urllib.parse.quote(query))
-    feed = feedparser.parse(url)
+    try:
+        with _socket_timeout(timeout):
+            feed = feedparser.parse(url, agent=UA)
+    except Exception as e:                                   # noqa: BLE001
+        log.error("news: query %s failed (%s: %s)", query[:48], type(e).__name__, e)
+        return []
     items = _to_items(feed.entries, limit=limit, query=query, source_id=source_id,
                       scoped=True, fallback_source="")
     log.info("news: %-48s -> %d items", query[:48], len(items))
