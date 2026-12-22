@@ -103,6 +103,20 @@ def _entry_source(entry, title: str, fallback: str) -> tuple[str, str]:
     return title, fallback
 
 
+def safe_link(url) -> str:
+    """Keep only absolute http/https links (AUD-036). Feed-supplied links end up
+    in stored evidence and review rows, so a javascript:, data: or other scheme
+    is dropped at ingest and stored as an empty (inert) link."""
+    if not isinstance(url, str):
+        return ""
+    u = url.strip()
+    try:
+        parsed = urllib.parse.urlsplit(u)
+    except ValueError:
+        return ""
+    return u if parsed.scheme.lower() in {"http", "https"} and parsed.netloc else ""
+
+
 def _to_items(entries, *, limit: int, query: str, source_id: str,
               scoped: bool, fallback_source: str) -> list[NewsItem]:
     items: list[NewsItem] = []
@@ -116,7 +130,7 @@ def _to_items(entries, *, limit: int, query: str, source_id: str,
         items.append(NewsItem(
             title=title.strip(),
             summary=summary,
-            url=e.get("link", ""),
+            url=safe_link(e.get("link", "")),
             source=source.strip(),
             published=_published_iso(e),
             query=query,
