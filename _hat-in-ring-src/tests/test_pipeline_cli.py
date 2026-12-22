@@ -78,7 +78,12 @@ def test_action_flags_pass_validation(argv, data_sandbox, monkeypatch):
     monkeypatch.setattr(newsmod, "fetch_all", _boom_fetch_all)
     out = data_sandbox / "dash.html"
     rc = P.main(argv + ["--out", str(out), "--today", PINNED_TODAY])
-    assert rc == 0
+    if "--news" in argv or "--all" in argv:
+        # AUD-009: a news ingest whose fetch failed returns 0 items, which is
+        # an unhealthy run and exits 3 (was 0 before the honest-freshness fix).
+        assert rc == 3
+    else:
+        assert rc == 0
 
 
 # --------------------------------------------------------------------------- #
@@ -102,7 +107,8 @@ def test_both_sources_dead_still_builds(data_sandbox, monkeypatch, caplog):
        * NOT propagate the exception,
        * LOG each failure,
        * STILL render the dashboard,
-       * exit 0.
+       * exit 3 since AUD-009 (a news outage is no longer reported as healthy;
+         before that it exited 0).
     """
     monkeypatch.setattr(fecmod, "FecClient", _BoomFecClient)
     monkeypatch.setattr(newsmod, "fetch_all", _boom_fetch_all)
@@ -111,7 +117,7 @@ def test_both_sources_dead_still_builds(data_sandbox, monkeypatch, caplog):
     with caplog.at_level("ERROR", logger="hatring"):
         rc = P.main(["--all", "--out", str(out), "--today", PINNED_TODAY])
 
-    assert rc == 0
+    assert rc == 3
     assert out.exists() and out.stat().st_size > 0
     msgs = "\n".join(r.getMessage() for r in caplog.records)
     assert "FEC fetch failed" in msgs
