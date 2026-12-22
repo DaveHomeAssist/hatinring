@@ -1,0 +1,4182 @@
+[
+  {
+    "id": "greaney",
+    "name": "Dan Greaney",
+    "party": "Republican",
+    "role": "Perennial candidate",
+    "bucket": "formal",
+    "keys": [
+      "declared",
+      "earlyState"
+    ],
+    "conf": "Very high",
+    "delta": 15,
+    "lastSignal": "2026-11-07",
+    "headline": "‘Simpsons’ writer Dan Greaney announces 2028 presidential campaign - News.com.au",
+    "why": "Only formally declared major-party filer so far; low-profile.",
+    "quote": "",
+    "tags": [
+      "FEC",
+      "declared"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Dan_Greaney"
+    },
+    "evidence": [
+      {
+        "date": "2026-08-20",
+        "headline": "'Simpsons' writer Dan Greaney launches presidential bid - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjVTRVZITEtxbk5yejBGMkVGTFJJSFd1bjEyNEczVU1GYkhNUkJzVVBGcmVfZldUMTAzSlBib2xWd0xJd1dSMzZybFNNVmNsaDNWTFJfb3FTdEhBaW9DZnJTRmFLdEUtVzVub205bElheFlNZzN6QVl1VTM0U2JINnUzZGxTQ0JzMVVZS2R1eHZLSlVFdGE5ZFpHa25IaFpSeWlYaEYzRQ?oc=5",
+        "keys": [
+          "declared"
+        ],
+        "conf": "High"
+      },
+      {
+        "date": "2026-05-26",
+        "headline": "Who Is Dan Greaney? The Simpsons ‘Prophet’ Announces Presidential Run - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3ZDanlMMWNRakNhTi1EVC1ONEFWZnhIMXZHVTNvVnNyS3UxSHRibzBOZkVqazJSUGx3VVBwcTN4R0F4d0k4OGlWb3cxeDlfbkVPeFdoQ3RYVkdyemI0Ulg2eDJhM19LUEo5Ulo3aERGZkVZdWNBVW84Tkg1ZVJ3VTJiU2hkaEpWZmFaRjlDNFdBeTZuRHRrSld2ZjM4Rjg?oc=5",
+        "keys": [
+          "declared"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-26",
+        "headline": "‘Simpsons’ writer Dan Greaney announces 2028 presidential campaign - The Cairns Post",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0kwcE5MZmNDbU1IMi1MSlQ4a3pKZjdWQlhHNmlaSVV6dDcwWnQzekppRFhMRmNDQnVNR3JvcjdTTlZxX2xnbGdVSWNNVnlJNUZBQlFvbmxwNnIxUmhLSnA0N05LTllwdWVxMnY4MVd1NnhqMXZha05wNHhPa3pjRWl0UTAyeGdfdEQ3c3RfVkNKTFN5Vlk2ZERSZGdqeWhXeUhQUEpuRUk3T1h0NDJ0NTNLUW5KejlSY2MwSGszRTN2R18xZHlQbGQ3dzdkQkZBbmpPdFF1YVVGX2dX?oc=5",
+        "keys": [
+          "declared"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-07",
+        "headline": "‘The Simpsons’ writer kicks off 2028 presidential bid in, where else, Springfield",
+        "url": "https://www.nhpr.org/politics/2026-11-07/thesimpsons-dan-greaney-2028-presidential-springfield-newhampshire",
+        "keys": [
+          "declared",
+          "earlyState"
+        ],
+        "conf": "Medium"
+      }
+    ],
+    "early_states": {
+      "NH": 1
+    },
+    "early_states_last": {
+      "NH": "2026-11-07"
+    },
+    "fec_ids": [
+      "P80009384"
+    ],
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Declared",
+      "by": "human review",
+      "source": "FEC statement of candidacy (Form 2) P80009384, Apr 19 2026",
+      "url": "https://www.fec.gov/data/candidate/P80009384/"
+    }
+  },
+  {
+    "id": "bovino",
+    "name": "Gregory \"Greg\" Bovino",
+    "party": "Republican",
+    "role": "Border-enforcement figure",
+    "bucket": "formal",
+    "keys": [
+      "exploratory",
+      "mediaBlitz"
+    ],
+    "conf": "Medium",
+    "delta": 0,
+    "lastSignal": "2026-04-10",
+    "headline": "\"All options\" exploratory posture for 2028",
+    "why": "Early exploratory lane on the MAGA-enforcement flank.",
+    "quote": "",
+    "tags": [
+      "exploratory"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Gregory_Bovino"
+    }
+  },
+  {
+    "id": "jorgensen",
+    "name": "Jo Jorgensen",
+    "party": "Libertarian",
+    "role": "2020 LP nominee",
+    "bucket": "formal",
+    "keys": [
+      "exploratory",
+      "earlyState"
+    ],
+    "conf": "Very high",
+    "delta": 0,
+    "lastSignal": "2026-05-28",
+    "headline": "Jo Jorgensen: South Carolina Libertarian Eyes 2028 Presidential Bid - FITSNews",
+    "why": "Most concrete step on the Libertarian side.",
+    "quote": "",
+    "tags": [
+      "exploratory",
+      "Libertarian"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Jo_Jorgensen"
+    },
+    "fec_ids": [
+      "P00013524"
+    ],
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Exploratory",
+      "by": "human review",
+      "source": "Exploratory committee C00953760; said Nov 13 2026 she will decide after the holidays",
+      "url": "https://www.fec.gov/data/committee/C00953760/"
+    }
+  },
+  {
+    "id": "newsom",
+    "name": "Gavin Newsom",
+    "party": "Democrat",
+    "role": "Governor of California",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "earlyState",
+      "donors",
+      "staffing",
+      "mediaBlitz"
+    ],
+    "conf": "High",
+    "delta": 0,
+    "lastSignal": "2026-12-08",
+    "pollLead": "Dem poll leader",
+    "headline": "Opinion | Which version of Gavin Newsom will voters see if he launches a presidential campaign? - calmatters.org",
+    "why": "Polling frontrunner actively staking out a 2028 lane; a national billionaires-tax pitch and a Biden embrace are already drawing intra-party fire (Khanna).",
+    "quote": "I'd be lying if I said I wasn't seriously thinking about it.",
+    "tags": [
+      "governor lane",
+      "frontrunner",
+      "CNBC"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Gavin_Newsom"
+    },
+    "early_states": {
+      "NH": 5,
+      "NV": 5,
+      "SC": 8
+    },
+    "early_states_last": {
+      "NH": "2026-10-16",
+      "NV": "2026-09-07",
+      "SC": "2026-11-24"
+    },
+    "evidence": [
+      {
+        "date": "2025-09-05",
+        "headline": "Buttigieg, Newsom and Vance top way-too-early 2028 New Hampshire poll - Politico",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hQnFSUktFcUJueEdUVElmVVMxelVrVlhYZ0hrUlV4Vm9CZHFKTWlKcHcya1ZvTk4tUkZuNXZTZXBwdHAwM1A3VDRod0NxNmwtLVhQX0FrVEU1ZzFQajZhdGYyOG9hRTc1UU1vYk9GS2cxa1ZNb1JnUUZfYnh2UQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-08",
+        "headline": "Newsom heads to Nevada, kicks off midterm campaign swing with eye on 2028 - Politico",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQemlQRHEybE9jbzJYbElwRE0xZk52bkpPWmJMVmE1aWtSRTNveUJhUDQzcVY5bkdlNk9JTDZJVC1sQzNkTnpsc0tlU05oQUp2WTFyR2U1aVpwS2plZHJLSEVwakxZRW9WQnhvT1B6VjNwektiVjRteHNBRDFLVGZoU2E3RmR3ckVpQTlxcnYwaG04WVhjUTV5Zk9jNTQ3bW9ZUUlKNWItS0xpWUVDeVZ0RDJIc3RZaE1LOVpUTlM5OA?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-14",
+        "headline": "Can Gavin Newsom appeal to Nevada voters? Early test for 2028 presidential run - Sacramento Bee",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDNwbTR3OGZ4Z0lTdTgzQlVYSUxNdmY3cXFacDdOQ2RLQVplVl8yNE54ZXpIcGx3cWxsNGtneUlZRmlCOGR1aFRKMFZIQUtQZEpBaEZHeC1iYnZFQTBKc2R5YzJrblBxSVZEVm83T25TdHcwcmlMMGZ3bHpWVjhMZjdGU0x3M2MyS3ZB0gGLAUFVX3lxTE14UG9DWTJIcGZPSmlac0tHOGk2NzZWTXE4NW13VXIwMXBBdVJDOUtiaTA2M0dmdTlBRmJOUmtBYmlRTDFCRV9XSTJKV2daZjVWeF9DN3EwdEJlcFRMTGZHNlZsMXo4STlESURWc0pIbVNyNU9RamdwZ3I2eGtCdm1vcEVjOVJTX3RWMlE?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-17",
+        "headline": "Can Gavin Newsom appeal to Nevada voters? Early test for 2028 presidential run - Las Vegas Sun",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYU83MnFEUFYwLUFMY2V0OTM1MFA5TmRaQmNicWdrNFZLcnVNd05LbWs4YnppeVZHMjNLSFhrLXQ5MDBNbWhCX2ZOdkM3SGczMzVNbVptcW1GT1NKQzlzWlRrd0FFN1hfZndwT1NtNTYxLVVCYnRWeGlTc04wd0lWZmlBVGZkYmhyR3pNbFZ5QzNKaGw2eXVV?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-16",
+        "headline": "Can Gavin Newsom appeal to Nevada voters? Early test for 2028 presidential run - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUEFUbHJESjlmYTFFLWFxUHlNcXlIZWNSY0pUckpYd0FSMkNBSmdkRzZUNnZhQldBQ1kxRk9lT1RVWkJ5SVdGWXFCbFBHaU5EZFFQN3RveEhZc09ZMVpEbXBHYWlfRlRIX09rMzg4bV9OYjRXTGVzc2lQdWxyQnlpbG52QQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-25",
+        "headline": "Newsom's attack dog taunts Buttigieg over South Carolina visit as 2028 fight heats up - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObzhsNnQtXzdUNEZrVFo4N19JdXpZQkRCend2UzJnSG1WTWdqd01uX2J0TEhsMG9vUkstbndXTlNiSWVQV0VoMi1jOGNvZ1ZReVppekcwRGwzYnBmZEYzNzk0YlBVSk5pc2ZyS25YTFRUZ003bFhsLUVXUHdwYlZyb0EzcEJpSW1jV21RZHhNY2ppQ3M0d2pYVG1KaDBhUVo1Qmhjc0gza3ItaDTSAbABQVVfeXFMTVBsSnpJR3k1dG1XSTdWdi1GR1VLNHptd0JNSW94VUljNzhjOFkzdmV2T2NfSFg2bFUwVmY1ZkNJUGRUeWN1MHlmWnVXdmp5SnB1dzQyVzE4N3V2YU1zXzgwNS1uYnBYVEMwd1MzSHo1bnAyMGI5ZVBULW5XVzhSUWlJeEZRVkxwajZhXzZSRWluVEtVZXFRd1o0NjRkQ25sRlNLVW96RURNamVoTmhOaWs?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-28",
+        "headline": "Newsom plans 4-day tour of Southern states",
+        "url": "https://thehill.com/homenews/campaign/6057522-newsom-visits-sc-alabama-nc/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-04",
+        "headline": "In South Carolina, Gavin Newsom makes an early play for 2028 voters - San Francisco Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU1FrSzdLSmtuNHRjcFdxam80eXhlWGpMVHBpaWhjVFczSHZPcVFNU2FWTFFvVmxsXzNrUVhBd1hmeDIwRHpKTVh6blpjRktqRjZuWDhuSUxUTmtBaE1vYUNrTjM3Y1N6WDN5Y3pnY194TFI2MDNtZmNTcUhlSEtVQ3YtUTdyazZjYkQ1UEsxMDBaZ3pfMkRickVWbmJmQQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-04",
+        "headline": "Gavin Newsom rallies South Carolina Democrats as 2028 speculation grows - WJCL",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGZOa2xuRFYtdVdGMVdQeTc4RVBRUzRoWnRldjJzTDlMTFM2RWlBSzNpSzRsYWh3MlQyT3ZuR1d4ZllybEwzXzA5MWZjRUVlMUFrODEzQjhpal9QLUFBSERkeTIwaWItajJSZmdveTVQems2bGZZTkJSTkV4U3NFUlRocmhGRWV3Z1paQnBjSTQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-04",
+        "headline": "Newsom raises cash for SC Dems as the possible 2028 hopeful tries to mobilize midterm turnout - South Carolina Public Radio",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUWdkZzM2RUhJSnZLYkxwMndMX3loTGg0SDJTdGtuVTctLVR4dTJ6dzA2bHZKZm0yM1lpNnM2Nk85RFFRUnQ4Ym8zenRkY0JfdzZfY1pFaXZFRTQ3cmtLdHBHZUhIcXBKMTl5eGVBWi1maHVQbmNkSUFBcVJQQTNhb0xNQWtmSld2NXRuQk80QThqa2N1UG9nOUtiQjFWazRXMS0zTi05d252UWp1UThsdkF1S0VlZHU2bV8waXRQc3VtbXZ4d1RVY1hyRjZWMk1vbm90c3VPRVRldjJkVDczaTNSSWctUWI4SUE1NE9ZZFJmTE9GNWc?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-07",
+        "headline": "Gavin Newsom stumps for South Carolina Democrats — and a possible 2028 bid - CNN",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1naGt4YWJ6ODByWG5MWXp5LUhnbzlKaktPYlZwMFdXU0NWUHBZOVlBLXp1dEFpdkdqbUM4ckNFUWw1cHZFM2N1VmZ0NnVCOGpXbkYyN3pERUNiemRxMHFCWG1VVTh1cFZUdVFOYUJySEpUX0VGZHBqemRYMkN5dw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-07",
+        "headline": "Nevada Republicans are testing the 2028 case against Gavin Newsom - Politico",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX2Y2UUx2b3N0QmhSN0NwZHRpbHBSV2I2UmtwZHAtSGJNcXNZWE9RaGgyZ0FORVN0VTlOOS0xdlN2WE5lWEtTSEhVUkRNWnI0Y3RpaGxaaWwyRHB1MDdDV1NCbE5NNWwyNTNEREY5VVpXX05TMVhmMkpNcFJ3NzFmWWhST04zcnJuUHdVSHdvZ3FWcmhPdUNpdHhPeEUzU2F3?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-07",
+        "headline": "Gavin Newsom Courts South Carolina Democrats as He Eyes a Possible 2028 Presidential Run - Межа. Новини України.",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSYm5ucnAwbkhud2g0V3NLWWk0NXhRT3p2ZFp5X2tZa21NdS1wYW94SElvMTBwekJ5aW1JS3YwUjVlbnZqTk9WTjRPM3pWZDl0VHQxZ0ItRXlINXMzVXo2ZXhiUmZ5SjA?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-01",
+        "headline": "California Gov. Newsom says that Joe Rogan is afraid to have him on his podcast - The National Desk",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYWpRTVB4ZnZmMTNOWHYtS3FPeHBEYk1xeTI5VEJGd2RtNDhXUEhKYkszUnMxR1NqNjk4bktiZ0JsZnJ1MXZocGwxQlU2eXB0MkhMSWhLS0pYdDZsakZXa0pJYXNEV2x4YjJpclZzQUt6eFlZTlhWMW44R1NBVm91ajRjRXVMMzViQXV6bUFIQXpEeWNwcGZTRXZ1YTVkNlQxR3NINGdIVEtVdjRDUjl6V3p6cFFqQmhlQTBCOVhfcmtseWRmTkZIT1hkbmFDckE1S3d3MjJ5WnM0cXhuTlItcnVDQy1CdUhwd3c?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-14",
+        "headline": "Gavin Newsom to parachute back into New Hampshire ahead of midterm elections - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUG9VZW1samNzNFROSXZ1Q3N4SnJnYVRQY3dfcGRtcmVFNTJ5engwbXd0ZjBjR2ZvVHoxZUU2bEszb2tZdmRTTkpXR3F3OHBsTERlaU9lTzFZeEtuTjcyZFFoSlRzaFBuM2ZaNGFCQzFkOUJVelZuZVhMMC1EMjMxUWtEWVMyRWR0aUkwVER0RWNzSEgxb3M3aGU5Zi1qdnpFd0piT3hTaC1WejNEdDdGVHR6VjUwQQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-17",
+        "headline": "Newsom reflects on New Hampshire's presidential primary history amid 2028 speculation - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoekR3YUhRb1lCTVp2WmhSeW45NXUzVnhRYjdBSGZPaHlBUDVyZFNXdldjWGpabTZwU0VMdTNyMkY2RXhpNnZubm1nZmFPOUNVT3ZrcnBB?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-18",
+        "headline": "Newsom campaigns with New Hampshire Democrats ahead of midterms",
+        "url": "https://thehill.com/homenews/campaign/6156885-newsom-nh-campaign-stops/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-16",
+        "headline": "New Hampshire Democratic Candidates Rally with California Governor Newsom in Exeter - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS3BaTkVCckRFTjBRT1U3ZW0yY2tzcnUtRW1nQmVuWWltSEwwSXhLUk9paEtJZGs0UjNfZHlZaWRKcmdVa1lMX1hOSE5sWmc4V1puTXU0SjFtWENyeFRWOERxOF9wT0ZIU3haRUZEVmk2TWR1LUlxcFNkVWhhdldZTXJIdnZEOEtoMlpyZHo3MEtFakdSaURUdm1vQUw5UmExZmFZZ0JMSmJDbkFsMGJ3V2gyek1aQm8wWDFGb3U0QWVwanNFa1BDQ0I2cGtQcmhy?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-25",
+        "headline": "Newsom amasses fundraising machine that could power 2028 bid - KFOR",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHd4dmc5ZlpkY1RoM3pqZXhHRHNuWW54aEtNdEdGU0xNWmRrSGE3UEJyWXItV2M2OG5Hdy1mUDFBeHBXSTU1Vm5OUlJ2N2pfTktFVkZhbk5YNF9KZm1CQVZKelY4RnBNcHNiNGVJY0NPcnY0N1Y3UDNycUdPUTlZYlk1RGpyVXhnMjF4WkI3UUdhdGQ0MF8w?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-24",
+        "headline": "Trump, GOP state attorneys general blast Newsom over California death sentence commutations",
+        "url": "https://scdailygazette.com/2026/11/24/repub/trump-gop-state-attorneys-general-blast-newsom-over-california-death-sentence-commutations/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Anti-Newsom PAC launches amid 2028 buzz - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0V5YnByT1hPQWVvWFFKcDc3VXRmM0tIV2pRTEhHM3FiamlMbXE5QUpheVJtaVFWRXJOMUUtei16N0ptTEdEdG9TaDBZY2ZLZVlyQ2Y2WkwyQ21Hb2JZRGRncGpkVXJUZ1FPSXVpTFhHQlBrczZETTBqQ1VOaW1CWVhJVzFXaExGQ1ZRWnFaRdIBlAFBVV95cUxNNFRlSXYwSU5ORlNLb2NDZmFXcV9vV2VQdS1qSHI5SDF3bkV6X2hubldpTUd5bmZzN3JFNVRJVGg0RWhKUW05YnI3bHU0c2stbjJiRzhxTER6ZmRocXlfVS1jNHpwSEtsaGZFWWkwOVRfYVRMUWFZYURTTHVLcmtqLVlxRmVfdVI3NFhmdjJMSnk0eU9p?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "Democrats see room for a dark horse in wide-open 2028 race",
+        "url": "https://thehill.com/homenews/campaign/6252053-who-could-win-democratic-nomination/",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Anti-Newsom PAC launches amid 2028 buzz",
+        "url": "https://thehill.com/homenews/campaign/6250858-anti-newsom-pac-launches-amid-2028-buzz/",
+        "keys": [
+          "consideringQuote",
+          "donors"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Gavin Newsom’s odds of running for president jump after AOC Senate bid — and his PAC is already cashing in - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXc0Z0M1SXplREVYa0JFTC1NWGNTMnRxNlhyTUVnNzdrNk5pcURVc3ZmNDhialBGdG9Cbm13djEybjdXNjc3cEltazNQSkJBb2xFRjlaei1XSkI5bEtjd2pGX2MzREt4cng5WkdiX2hxWHM3LVYybmRmS0FyNkxZU21mY005cUE3c2Jfb1h5NHRld3FKOXNJYWhOVWVPZTdrVmthVXFDOE43cWNnV210M0NTams?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVnJSYVZFWkJ2OTRXVDJRZWdjaG42UkkzZ0RmSGV2TUxUaUFrd3d4MDhoZGx4SlI0eV96dDRnRWhKcVVLc0d0bU56dGpsNDVyaUZiY3pRY1U1ZWxqaWJHWnFZSmxIdndybnBnQUlYY3Z2NXZHak8ybWFhOFg3T08weDg5X0hZX2M0bEhvMF9B?oc=5",
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Actively considering",
+      "by": "human review",
+      "source": "No launch; decision expected early 2027 (NBC, Nov 29 2026)",
+      "url": "https://cabinet2029.com/2028-presidential-candidates/"
+    }
+  },
+  {
+    "id": "harris",
+    "name": "Kamala Harris",
+    "party": "Democrat",
+    "role": "Former VP / 2024 nominee",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "donors",
+      "staffing",
+      "mediaBlitz",
+      "earlyState",
+      "softConsidering"
+    ],
+    "conf": "High",
+    "delta": 5,
+    "lastSignal": "2026-12-18",
+    "headline": "South Carolina picked for first 2028 Democratic primary, in possible Kamala Harris boost - New York Post",
+    "why": "The 2024 nominee tops early Democratic primary polling; a rematch frontrunner in a crowded, unsettled field.",
+    "quote": "I have not made a decision… I may or may not.",
+    "tags": [
+      "rematch",
+      "establishment",
+      "USA Today"
+    ],
+    "evidence": [
+      {
+        "date": "2026-08-26",
+        "headline": "Iowa’s Democratic gubernatorial candidate: Kamala Harris shouldn’t run in 2028 - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3VVQS12cFVvTlI2VzlOM01VcXFOR2F3cWVjUHZJbTdPaHVabHJQdEl5YkhaNVNBRFkxWmFINHA2M1BWeG5CeDVubmNxQk00UTFSNmp6TjFqdE9BWG04SXp2a3otTjJGTVpmSFFWeHRQcXVOdjNaaHJWUWIwQjJtU3Naang5U0pDODNObjBJLS16Y25sbklURDBvbUpfcF9KcWtjbV9GNGJTNDM3SjRRMTJEcnFEUWVBc3R6N05BMFdNMWfSAcgBQVVfeXFMTzQ3VWhaaUE3OElrV2xZNFducmhxa2gtQlVxWGlqdGM0VFVTY3ZzN0Q2alBXMlhzX1JXWC1jMDlRcmw2X0o0Vm96ZmlzM0NxcjdLQW9va3ZVUDRvTDc3VC1uWFlZTEV4cDhzS215SUU4TTVwTHAyVnFUR2RaTG15RnRNc0p3V1MtZkpLajdRU1BEalFkOHp4RlF4ZmY3bjY3UENKRUJFMUxiU3hOcmZpM1BDS2pqb3ZMcThPUldXNk9DbzJZMkR4S0s?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-27",
+        "headline": "Josh Turek says Kamala Harris should not campaign for him",
+        "url": "https://thehill.com/homenews/campaign/6053965-josh-turek-denies-kamala-harris-campaign/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-29",
+        "headline": "Democrats on campaign trail divided by Kamala Harris",
+        "url": "https://thehill.com/homenews/campaign/6058417-harris-political-viability-concerns/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-31",
+        "headline": "Harris endorses Pappas for New Hampshire Senate",
+        "url": "https://thehill.com/homenews/campaign/6060905-harris-pappas-new-hampshire-senate/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-10",
+        "headline": "Former Vice President Kamala Harris on a 2028 White House run: 'I’m thinking about it’ - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VcDkwNExzZTM4U1N3b2xfaHJydnQyM0NKMGZHOTV0cV80VXc5UzZjckptVktlQThBNU9rTkhiYnk0cWRhdVFoaVRYVEIxV0J0cE96WjZR?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-24",
+        "headline": "Judge tosses Trump’s suit against Iowa pollster",
+        "url": "https://thehill.com/regulation/court-battles/6107914-trump-selzer-polling-lawsuit-dismissed/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-11",
+        "headline": "‘I am thinking about it,’ Kamala Harris says of 2028 presidential bid - Hot Springs Sentinel Record",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3VHVVY0MmJtUWFjeVNSaTVTZTM0V29rMUR0dlpRNDRFNE1GLThsc0ZXVmlsZlRfV0RWT2F6Yk5MVkFhU1hhSlN1NXFubnY3djZNZFJYRHNtWnV3ZlYxMlp3Q2hvUEMyX0lvR21LWlpuU0NTN2JBNHVQVXBjVDNTcHA1a29la25PeTFJX2dLZ21KbHc?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-10",
+        "headline": "Kamala Harris says she might run for president in 2028: \"I'm thinking about it\" - cbsnews.com",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkJsVjZ3VmFQa0hKMTRTQjNsZzEwTVFDeW9CLTZyenhLWUV2WTlJSWgzV0hKbVpULXNBSDJ3aW1pZG51cm1MbXJCcy1mclUzb3R3ajNJQk1ELV9oMkFweVpNWWZpQzRDc3BpU1BRNEVYckpwZFdXSDVNZmthZW1wQVpUamtjTEVXbFE?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-30",
+        "headline": "Compared to NV’s other U.S. House races, CD4 flies under the radar",
+        "url": "https://nevadacurrent.com/2026/09/30/compared-to-nvs-other-u-s-house-races-cd4-flies-under-the-radar/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-10",
+        "headline": "Kamala Harris’s Husband Doesn’t Want Her to Run for President Again as Donors Call 2028 Bid a Long Shot: Report - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDd3WF9tUkZFR1RxS3NPZjYyWkxPU2d3cDZubHU5UFNhclRlaHhKbHpaQzJ3Zmcza0pQNVpwX1dzb0pVNEZhT2tzcFBHd3RtQ25uNGxTdHBpampDU1o1Q05qLWJzOGlzdlkwdmdQWDVkTmRpMVU0SVZkWExIRVY5cHJzaDcwSmlmMW0xUTUwM2tPUm5HRDZJeFBYeFlOdw?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-10",
+        "headline": "Kamala Harris faces pushback over 2028 presidential bid as husband, Democratic donors express doubts: Rep - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdTBkd3h6bmJReExDUzlsMG9OY19hWVRvUzhsd2tjb3VKZkJ4WjE2WDlzQWVqSHNlTE56YjNjQlZHNTREUEpNQl81OVhvLS10NElzLWp6dEQzVVFHeXJ2ZXZmTGstNUIyM3dLQnNrSlZ3T3FBVTVyYnVhTzgzN21ZSWItcnc2ckl4RlpBaXVUOXJuN29kQ2tTSFAwWVlBdmZ5NTUzMzY5NTNDOTVPX3FuejktUWxYME42LWFwMDFtdmVmRGd1ZV9tZi1KbmJqXzZvU0hqSW5YOTRuRlZmQTBVWUlPeDNRNEtpOEU4a1VkcVNQcDVyMVJ1aG5BVlhoaHRTSGUwWGZCMEPSAY4CQVVfeXFMUG9BQkhkN2x1bEF6THBTZk13cl82ZlpwU2pZcDFRbS1uTE5rVWw0bDRtcjlWN2ZzczV4em5tME9nbElTemdXNXRCWUoySFBlX0hKX2gxT3NMZkUxaFVrN1Q5N0lvam1iRzd5QVdieUFQbnBkMXo2bHpEUVBzbm5DWFlIR0xTVlRPdzYtV3RId0pDckNvRGwwOXpvVmpJRGtlQ3N3TVctSUtya3pxaDBTNEltcEJpVDYtdTMtUE51VkdFV3ZETzJxbW4zZ2YxQWJkbFNha2R5OE5pUzc1RHV0aDNUaERxV2p2MVZjeklkU0twVmZTeTVJNlNZWEduazFfSmNBNWJXRHJSTVhwTUpR?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-10",
+        "headline": "Kamala Harris considering 2028 presidential run: ‘I am thinking about it’ - Denver Gazette",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlh2QXFLN19wY3RtVXNhWENGTkktc1A0cXRUNEhxYzRidHJJclV3N0otWmg4NzRsN2o2amdSVENTYndPWEZIWGI2VzVPOVJUMXdpWVpNREhGcnlkdmdpUWR3aE5MOU83T0NrUjdEc0JmYUtUemVOT2dES0RmRU1FTDlJRFp4UWhLWkd0YWR6VW9KX3FhRFNBb3gybncxYW1ReTFCc0hrNXRmY3dpWDB2M0pn?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-14",
+        "headline": "Harris opens huge lead in 2028 poll even as hubby, donors don’t want her to run - SILive.com",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0dBTDdvd1V3NmhvN1cxanlMZHJNWEtXdlBhQUQ3cnV5bVI0UXdFVU9oWS1TcEVEVE1nekxJekNEbDZybFRySVEzVGY4R3R3OUN0dDg2NnM4N3AxaUc0MWQ4LUE4ZklSNTdZc204bDV4bS1jUkVzUUZZajFPdEJXTkZhSmtrcnRxWlE4ODJGMjdzeUlsRUx3c0hoN25QcERhT01LY0xnRVlZNTZsWGFDU0R3QXNqSzZwbERnYzFvNA?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-14",
+        "headline": "Harris tells Keke Palmer she's undecided on 2028 run",
+        "url": "https://thehill.com/homenews/campaign/6149362-harris-undecided-2028-campaign-keke-palmer/",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-14",
+        "headline": "Harris to hit campaign trail for Democrats in Mississippi, New Hampshire, more",
+        "url": "https://thehill.com/homenews/campaign/6148466-harris-to-hit-campaign-trail-for-democrats-in-mississippi-new-hampshire-more/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-10",
+        "headline": "‘Thinking About It’: Kamala Harris Teases 2028 Presidential Run - National Review",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5MVVJUemtvdEpUa2g5YWJxV01sYXVxZC1jLUVmX3RhU1BPQlFlTTdXR1pZOWp2Y2x4bk1JU3hSRVN3N1pBcDVXY0g3ME5LQ2xLMjVJa1M4Mzh6b0dQYXRKbWxpbWJOSWs0MHRCbHVwZEJoc0dURUFnTDZFWW5TMzBKbDk1UjdMRFYtV2FpRUVzMzB5U2o5SmJ3dFlyTkM4?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-19",
+        "headline": "New ‘Run Kamala Run PAC’ launches grassroots push for Harris’ 2028 presidential bid - TheGrio",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM3l4Rlp0MkNxa2VHWi1qLVB0YUJNaWNUOVQwaHlJbER2QXpmTVB0M0dYTEwyYUt1ZTlDQTZRYUtmNVE4MTBXUVh5TVVFUU5IYlNETEpUU3A1SlQ5bmkwb1NYazBlTUVGWUlxR19rcmNFNFFVNHVLOVI2eHNTTnktTUtQalNFdw?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-10",
+        "headline": "Kamala Harris on prospect of 2028 presidential bid: 'I am thinking about it' - Pittsburgh Post-Gazette",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQnNwRkxBRVc2NGlPSkQ3dEU4ZERsemlNaXZSb1F6a1drZ1dmWDkxc3JVNVJLRDZidDAwckJjT0VNQ2RRWFg2NnRBTHdqZkhSRVV0RmwxbjlWWUJnUGVqM1dtd3h0RE4tR2djUTdITl9FdlAtOEJTLW5Sa2ZpZld5am80a2t0aW16eXZKeWxCazF1bHJaeHBvU3lON0ZBckJhdTlxSl9Yek1JRU9BR0U4Ylh2aWhpQmVzdmpUMFlZc3BYLVNocFB4RHgxemFJdFRaSER5OXhn?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-27",
+        "headline": "New PAC Launches Push for Harris’ 2028 Presidential Bid - The Tennessee Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUZHaE13MEVNd24wOXAyY1BHVVBXOTljLUJDVlhUd2o2LXBQT1hsSDNRNFpRR0RtaVRmbmNjZTVSTGM1OFZjdTBaU0w0anRfMngwdzZuRnVqRWgwUlRNV2YtaDBKTllCYm50S0w1OUFWS1VhMTV1RGF1T1dzZXh5bGRoQQ?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-10",
+        "headline": "Kamala Harris Teases 2028 Presidential Run: ‘I’m thinking About it’ - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmJqYnA3RmRpejZQMHdkUzFiTVJqQWdnQmM5aXJ4R0EtOHlOR1gwVzloQmx5blhiVzZid0xZUHFESUNTVGFTMnh1SFMya214UnhjTFJFU20zUVM0Mm1XQmd6eFYxblpnN2hpbTVKbXZxRjR5YjlIaFhRU0JPY1VtRzVHeHhSQjFGVFNaeW1ZSG5iZUFzOGlQNVlVVQ?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Kamala Harris ‘actively thinking’ about 2028 run",
+        "url": "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Kamala Harris says she's 'actively' mulling a 2028 White House bid - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLU1rTGxhYkVzeENxcjlIUDZMRVZuZjRoMGhDc0lBQU1DMUVYblJCNjNqS1YybTRoV0VsM2lWNFBpai00UDB0cGtIYXdCZVd5RWFDUUhwWHFKZXRKQ3M3cnpyeGZuZTk4c2JtVGRSUkRtOWhMLTVrOGFBV0poVXVvanZYal9CcW9WQTJGSdIBkgFBVV95cUxOckFjcVZVWGVyckh3dTNENlVJZFRtcFd1SWpMMGxTQmVlVWhxTXJLNG5IakEwelJyUENmX0JYVnFmQ1Q5Zk5xbDlxdGJTaDJxVWVYZ1ZFZllJbFBmT2NuTWVzdG5SbVo2V2VaMkI5dnVjRkppNFltVkh2cFpNeTBGNUpRSGNsb3h3NHRHOVVzVFEyUQ?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Is Kamala Harris running in 2028? She is 'actively thinking about it' and now backs a $25 minimum wage - Nacionale",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX19JV0VEbUFDTUJVY28xTnlWb1lEcUhDZEEtVkpIaGFXMkV6amtXZ3BNLXpKamZTTXZVS2E3TlFjOUZVOUlOUXhzbDlZYWl1bVVUdDAzY0xtQ2xmd0hUZUVkamVrcTREdlpDUDk5LW5yUXhWWjRpcFFPbkpNUTJ3dG9oRlNjN0VPdjFUUWRPazBlM1VfaEp4QTZqY1B2RFpQQUJrWkp2OA?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Kamala Harris Says She’s Actively Considering a 2028 Run, but Prediction Markets Aren’t Convinced - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMWVKaGJhbUhYR3hyWnRBajdydzEwcmR2WEk5RXA1Xy1pV2x1TE04SDQ4MTVMSVZNbzhLVjZsdGJoemVGSnE3c0E2eUNqaWc1cEJYXzFHdlg0QmNqQWF2b3M4OVFRdTZMRkhaNnlyVGVoSnRUYmhhR2VlU2djY2ZRQkxrclFiV0FyclhTbjlyMFJHZ29XR0E?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1BzWkNZc19aWWh3R2luZFZxWUVJT2oyZFo1LXFzQ0c2aHk1MExoNENNZk5nMkFtaS1lRWZlRXpZanVpUEhRV20tVWtIOF95MGJ4amJ0Mlpqc3lseEtxZ3A0VlVockFVdFN2Wm10eGNJWDVJUUtSd3hIb0FnRDN2VENUUkNMRnh6WGIyc0pTdnZrSmNmclJ4QWY3TDlTdEdKWjVmZkoyeDRBdzhrSWVyUnh5OHh1MDhwUEtLN1VjdDBTOEZn?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Kamala_Harris"
+    },
+    "early_states": {
+      "SC": 2,
+      "IA": 5,
+      "NH": 2,
+      "NV": 2
+    },
+    "early_states_last": {
+      "SC": "2026-08-18",
+      "IA": "2026-09-24",
+      "NH": "2026-10-14",
+      "NV": "2026-10-14"
+    }
+  },
+  {
+    "id": "booker",
+    "name": "Cory Booker",
+    "party": "Democrat",
+    "role": "U.S. Senator (NJ)",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "mediaBlitz",
+      "softConsidering",
+      "earlyState"
+    ],
+    "conf": "High",
+    "delta": 5,
+    "lastSignal": "2026-11-14",
+    "headline": "South Carolina could give Booker a head start in 2028 - newjerseyglobe.com",
+    "why": "Most explicit yes among Senate Democrats; record-floor-speech visibility.",
+    "quote": "Of course I'm thinking about it.",
+    "tags": [
+      "senate"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Cory_Booker"
+    },
+    "early_states": {
+      "SC": 4,
+      "IA": 2
+    },
+    "early_states_last": {
+      "SC": "2026-11-06",
+      "IA": "2026-09-15"
+    },
+    "evidence": [
+      {
+        "date": "2026-08-04",
+        "headline": "South Carolina could give Booker a head start in 2028 - New Jersey Globe",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNGltZFRUcWFKS2dvLUxaVTl4TW5sVFhxbTBCRndWQ3FoUURlMFNaeUJCd05BNkVJWTc1a1R2RXN0YWZFTlZSaG5EcERuOFl5SW55TWJ4ZnhicHNKYTBxbms3cVdxNFVXN0VPclN2YUlDZXBDRndtaDRyREhNbHNQbnVrY2x4UkwwcFlwUExhcXY4aVBIZXAzMm9vbThSZHA5ZVJQcG53?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-04",
+        "headline": "South Carolina could give Booker a head start in 2028 - newjerseyglobe.com",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFoTGQzaUFENDIzTk5MNk1kNFZaOXNtY09EcmdWN2liWHpaMC02aXFIM2g5V1JvRDB2QmtyU3BCUVZZRHZsa2NNRWt4TDY0THlJb3FMZmV0NzRUT3g3MlpvTE9LU1RWTm9SUk5zRU5qREhfZFk5UzlsZVdETW90SkxZelJtMDBELWJJSw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-03-29",
+        "headline": "Booker ‘not ruling out’ 2028 presidential bid - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLWlyMXNoellHSGJkeFU0ZjA4cnhyYi1vb3h1ZnNJVUEzUE55NTBQLWFCM0dsSDVjQ1JUSEtwazhDem5ia3dQNnRIWTFvSUIzbno0Y1JTV2ZUWEljZGlwYXB0QW40eGJXdVkwcExBZHNGV0FYbFpMNVJ5Y3kyTk9rUFNqRHRGTjg?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-09-15",
+        "headline": "FBI’s Patel dodges questions on election interference at rambunctious US Senate hearing",
+        "url": "https://iowacapitaldispatch.com/2026/09/15/repub/fbis-patel-dodges-questions-on-election-interference-at-rambunctious-us-senate-hearing/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-15",
+        "headline": "FBI’s Patel discusses bestiality policy, dodges election interference questions at Senate hearing",
+        "url": "https://nevadacurrent.com/2026/09/15/repub/fbis-patel-discusses-bestiality-policy-dodges-election-interference-questions-at-senate-hearing/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-05",
+        "headline": "Booker set to hit the trail in South Carolina amid 2028 chatter - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSU9relh6YVl3eUgwdjNJdTJkSnRabTVxd19CSmIxMUZmUXR0T3Q5bzZyOGVIM3NqNzFxT2FkVDJkLXdFLThaS1g1eU5BZEg2WWVsTUFzU2JKUUlqRWxTb1pCeWxwSU5qVkx6VzdFREJXQ0FMSXFRX1VJUHJWZ3Q0MXNzcUNHRzJIZ0FMeXRkVFluQUdiUE1kT9IBngFBVV95cUxQTjR1cjVrU1I3V3l6aTRtWDNKOWJKZWtuLTRQNTBTdU12V2ludVZEN2VlbXRvUEFwTWR1dEwteWhXRGdNbkhrSkdFeXo0SWFNNGxHLVBvVlZHa2N4UzZkQWxLWDVvMTgtOHI2akdPMENINkttcTRNZWg1ZDh1SmdBMXJQUEg5eWxUUzhTRFlKNzJKQUduS1V3ZVVhZV9Mdw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-14",
+        "headline": "Sen. Cory Booker leaves door open to 2028 presidential run, warns country is 'tearing itself apart' - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFeTU3TTZxdHdLcDVCbUFvR25uRjBlNzBfTmJDMUstdHlPWWxuQjVud2ItYVpmSFVaQ0JaRThHOXRxOHl3Q1A2YTA3RTBDV0llNjhCeTl3?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-06",
+        "headline": "Sen. Cory Booker to visit South Carolina twice this month, kicking off official start to 2028 - South Carolina Public Radio",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX2R6YmpOSFhQV1hSZVlqdDAzYzAweFRJRkhjX3BjZ1otS1NKR2pCcEJpUU1LLTc2dFg3WEhWZVBsdjF2S3RyUlRrQlRtVjFaTEd3NXpzOTlFREVjQTdpTWt6WV90MU51eFJPeTBQZXM0SnV2S3lHY0ZaZHdSME5jVGNZQ3NNb2FLRmloTnZkOHZVS29lbWIzb0RrSVB1RVFYbDJFOGkwbnpOUGpuVDdtNFBoMlhvRGFsQkZtQWVvUS1rXzdCaXFkNEs3ZWxfMFB0X0s3Q3pJSEt2SEQyeWxhYjhfUFJvdw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFoTGQzaUFENDIzTk5MNk1kNFZaOXNtY09EcmdWN2liWHpaMC02aXFIM2g5V1JvRDB2QmtyU3BCUVZZRHZsa2NNRWt4TDY0THlJb3FMZmV0NzRUT3g3MlpvTE9LU1RWTm9SUk5zRU5qREhfZFk5UzlsZVdETW90SkxZelJtMDBELWJJSw?oc=5"
+  },
+  {
+    "id": "beshear",
+    "name": "Andy Beshear",
+    "party": "Democrat",
+    "role": "Governor of Kentucky",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "mediaBlitz",
+      "earlyState",
+      "donors",
+      "softConsidering",
+      "staffing"
+    ],
+    "conf": "High",
+    "delta": 10,
+    "lastSignal": "2026-11-02",
+    "headline": "Riding into 2028: on the midterms trail, Beshear eyes a bigger prize",
+    "why": "Red-state Democratic governor; cross-country and early-state travel (Iowa, Nevada, Ohio) is fueling open 2028 speculation.",
+    "quote": "I'd consider it under the right circumstances.",
+    "tags": [
+      "governor lane",
+      "post-DGA",
+      "The New York Times"
+    ],
+    "early_states": {
+      "NV": 2,
+      "SC": 1,
+      "IA": 5
+    },
+    "early_states_last": {
+      "NV": "2026-06-24",
+      "SC": "2026-06-01",
+      "IA": "2026-11-02"
+    },
+    "evidence": [
+      {
+        "date": "2026-06-13",
+        "headline": "Kentucky Gov. Andy Beshear and Nevada Gubernatorial Candidate Aaron Ford Speak at Nevada Democratic Convention - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUGtmUmdkOEh2aElvVW9HTjBrQy1xbk5taDRLOFBPeS1sVVZTZDR2UXFLOE1QTmw0RmFJOGN2cXJhWXZFTGdmMXcxaW9UQ2w5dlFER1ktMFVZUDM5c0d3RXhkN3RlRjJRYzRHaUFzeFUtTmdIUXhCMTBfSEVuX1lJdG1ZRlVHd2JrRUxaQWlNaEpyVTNmeWFNNktfaWFDWm05ZVlOQUFHNkY4MTctR3lraW45cl9QUUlpVlRTdWRibXBoMWo1NDhzQVFyczlsRGhKQjg2dUNPY3hKNWVGSE51YzJBazhhZHlUdlo5cVBWTVN1NnM?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-01",
+        "headline": "Beshear favors South Carolina as part of 'early group' of primary states for Dem presidential hopefuls in 2028 - WUKY",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeHBWUGFYOXJHNW50R2xGMjk0V0x2N08xWGVnS3Rtb2g0NVVNUXFhRDd6aVVFNDZmbkRPUDU0aThnempmVXBqcnNRak1vWFJCTFF2eTFZNlBzWklaVi1XbjlyaVRMSmdZS0FRYTVuVGZfdmhYRzNmTUZnMlZCUzduOWlGcV9Hc0FNNlRHcGFPMlJlbnpROTFkOVliUS1wS050ZnBkNDllYTFCME44cXRSV21pc2xzUWR1bHRvMFdVdFB6YzNLQ3lfeGdrNDZXQVRjWURZcWstN19YU2JFeERiV1oyS2Q?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-24",
+        "headline": "Road to 2028: Beshear campaigns for Democrats in Iowa, Nevada, Ohio - Lexington Herald Leader",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5NWJYXzduV2tzMmtfN0pubWNaeW8zSTlZS3lUaXgtRVlCWHA4YWhRaEpHaXRlR0xrRVNfT092TmQ5WFc3dDNwV2ZFeElMYlR3MHNidk9EeWNZQlF6OEFSbm5HNElMMWptQ2lONlR3dkJOdDQ3OC1mX19WVdIBe0FVX3lxTE9JYks2ZlkycUdTelltcHc0ZDdCejRFMzlEbHFsVF9jdzYyWEM1SFN2ZWlzWGtyM1NkcGRYRUlfaGV4c1pDNFhzZHVma1Q3SWJCNmJRSkl6VDMwVTlRMVdFSjBJQkFjQkV3Y1BaYVJzZFZDRWxqWU12MzRGWQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-08",
+        "headline": "Gov. Andy Beshear heads to Iowa for campaign appearance as 2028 chatter grows - WLKY",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlZJRE5INGJlV01ldmNQOEdNV1ljYzZNaVR2U01CTWd1eGZWSjVmaENHRzVJeGZ4enZiVml1NGFHMHk0dTNibERyVjc4NmItdlVqcXdKSGktVGU1dmRUdE9USU9JajE1czRsOHNmdEsyV2F3a055bTV6VFQyMTBoZUFsRGZEdUNOOTJpNHdzcWNMTGdFNTJNdA?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-11",
+        "headline": "The top donor to Kentucky Gov. Andy Beshear’s PAC remains a man of mystery - Louisville Public Media",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbkx2QUxfd2EyLXJ5MndnRDdNci1zb0xDeC11UHRMOUd3YW9ZeWNJMC04ekdzcnVaZEEtZjhlVmJIZjVNWlVOTTRyN0E0QnM4dmdHYjZwT1J3MFRyTnpid3d1a0FCYUtubWp0cFNvTjJQWGJtMTRqRHV2MGZTeTBrSThQbFhzUkdNakRTYThHdmREeGxkOWFIN0dKRXFGbUpVRUJzNnZsOEFGTms5?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-26",
+        "headline": "Andy Beshear to rally with Rob Sand days after Iowa primary election - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdG9telp3OWJkLWRqZm40bnNDekM3SDNtdjByNlRiYk93S3NNbHFobDVHMktMUV96SUUweG1YYV9JOGQtOVh2dW1mb2k5MWtiMmVPdXA0WC1YcDlnTnRuaTZ5Z0M3Z1ltLW1FT3ZUT2tEOWFYVDdvUUVXMlRzV1NFTzRqaldBZTJPWEppNVB5aVllMVhkMUYzaEhZRE5MX2E5ajFOcmhQVS1HRDZZQjEyY1hxWjlteGczazJYY0xmMXhRR1JfcXVVc1lXb093bHZ4VjdBaHFNLWpjTEpPNXBhcHBIZ01VdEE?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-18",
+        "headline": "Govs. Andy Beshear and Gretchen Whitmer Speak at Michigan Democratic Party Fundraiser - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM3ZRaGV5QkNGeEg5MGwwS2hvUy1KbGJkdEpReXcxTHVZT25zNm5IeVdiU1UzOFhzNEJWUGFqYUZ6RlFKS0FISFNKSFFBSHMxVmtSRE5QenRlWXpkZEVzZEhWemFaaHB0MWY1R0ZWa0NKVlNXMGVIYWVna1BMQm13dzZmVmZ6N3NoNVRfWXRCQ0I5LTVvOGNhMXE4SU5QY1hYSUNxTDk5ak1xNWd1MGprMlh0NkJZMC1uODNuWUEwdC1ocjItY0RFSm9idllpYTNGR3c?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-22",
+        "headline": "Beshear says he didn't write book because he's planning 2028 White House bid",
+        "url": "https://thehill.com/homenews/campaign/6104890-beshear-releases-new-book/",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-10-01",
+        "headline": "Kentucky Gov. Andy Beshear takes book tour to Arkansas; will he run for president? - KATV",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3c3NmVQQ3FTYVcyWVdodTR1cTl3cG5MTE9jdlJYRVR4dEprek56cmU2UEtTc003LWhxMjdIemx3WnBnMGdRWU9yRnFlcDB6V0tBUEk1RTEtX2Z3dTlZWHBtajF0U0ZyZUthMm80NFgwMDVOQVIzMTIxZ2lGQTcwMmFHVXFoSGdZU0JQNlFCUFVkTGRpNEY4QmhIX3I1eU0yVnVJclhRaHJpRjg?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2025-05-02",
+        "headline": "Beshear open to presidential run in 2028 - Politico",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc0hDRUVIQWdnWmUyREpzMXlVbldSX0RITWpDMVRCdm1RQW1VRjhuaFg1Qmd1eVBlbDhhMS14RHk4R2J2VUhwQjl6RFAzeThodkxZSkdZS1hGaUNlTWVCTFI4NXc4b0xCVUVVeHpVUEZmVVFWcENDOFpJY3JOYlE1WHBDZw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-10-28",
+        "headline": "Beshear PAC spending big to swing governor races, early presidential primary states - Louisville Public Media",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSm0tN0xrWnZyRW1TMk54NDBnMFJDX3Q2TnVsbE1ZNlRobEtmUWltQ3NoSlI2U2R0WjlVMlBzQ1Rwal91YWsxUE5MOU9VUndWWUVjX25BQnd6T082Q0hoS3l3YnVHMmJRQndob1F0MDN6bU1SeExGbFFFT0l1aDF2ODBFUDI2TlNxc2lvVVJMVlZIZ2FLclV3VlRlYUxYXzNsZ1IwMnVEdXhYWjhYaEU2U3hHY1MwUnNUTVE?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-02",
+        "headline": "Democratic governors rally support for Sand in a final push before Election Day",
+        "url": "https://iowacapitaldispatch.com/2026/11/02/democratic-governors-rally-support-for-sand-in-a-final-push-before-election-day/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-02",
+        "headline": "Beshear, Vilsack join Rob Sand at Des Moines rally as Iowa election nears - KGAN",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV0lLWTBheXBTSjFoSDFVcEd6UlZvbHljYUZkb2hrc1JCSTYyaWI1X2NZa0otanRoUnJJSFl3a2YxVVVsS3hkMmJwbFBNX05kLVg2cTU2N3A2WGZGZ0czVjAxaWF2ckFhR19nZ2d4SE1rNVprdW1HLTlqZDAtQUtnaXU4SkUzd3I2SHFPYXZPSnVkU2VLVnNEVVBzNl9FMDNLLUxIN3ZBWQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-26",
+        "headline": "Ex-campaign manager denies CNN report on possible Beshear 2028 announcement - The Courier-Journal",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWt5MWIwQk9pQm41SjlVSUpYTkphaHJFOXgybTA5eFBsWEJveDZnVjVDOFR6cXZRQjdCWDFSeUdUa0g1SmZoYklrWnpEajd5RkQ5bzNreWtWVENtODZMUHdndk93RnJIUTA5YzRIQ0lNS2U4YzlLMi1PNzhScGlqSGRKR3ZtUmpBc1JKUW1aQlduNTU1VXV2d2FLZ3NUVmRpZkJFTjU2YnB2QzZmNmZSd0VYZ21zWE51aTZET3lFREJVcXNaa1lJa1BNa2lzNXc?oc=5",
+        "keys": [
+          "staffing"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5NWJYXzduV2tzMmtfN0pubWNaeW8zSTlZS3lUaXgtRVlCWHA4YWhRaEpHaXRlR0xrRVNfT092TmQ5WFc3dDNwV2ZFeElMYlR3MHNidk9EeWNZQlF6OEFSbm5HNElMMWptQ2lONlR3dkJOdDQ3OC1mX19WVdIBe0FVX3lxTE9JYks2ZlkycUdTelltcHc0ZDdCejRFMzlEbHFsVF9jdzYyWEM1SFN2ZWlzWGtyM1NkcGRYRUlfaGV4c1pDNFhzZHVma1Q3SWJCNmJRSkl6VDMwVTlRMVdFSjBJQkFjQkV3Y1BaYVJzZFZDRWxqWU12MzRGWQ?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Andy_Beshear"
+    }
+  },
+  {
+    "id": "kelly",
+    "name": "Mark Kelly",
+    "party": "Democrat",
+    "role": "U.S. Senator (AZ)",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "staffing",
+      "donors",
+      "earlyState"
+    ],
+    "conf": "Medium",
+    "delta": 0,
+    "lastSignal": "2026-12-11",
+    "headline": "Arizona Sen. Mark Kelly to headline Iowa Democratic Wing Ding - thegazette.com",
+    "why": "Swing-state, astronaut/veteran profile draws operative interest.",
+    "quote": "",
+    "tags": [
+      "senate",
+      "swing-state"
+    ],
+    "evidence": [
+      {
+        "date": "2026-07-20",
+        "headline": "Sen. Mark Kelly, potential 2028 candidate, to headline Iowa Wing Ding - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZWdSZXRiVEMzZ1FwbGstMU9tQmJuSE5XVEpqOTRhX0pLTkFPTVBkWDREYkV4YXZjeWFkMmt0ZThkZ0hZckNHUjlwTENyZGQ1UFcyOG9DSnI4ekhvLTlKUDVRVWFaNnpuaFBtRDZ3aDRHQnB3bzk5LThWbk5rWEExck1RSW9keG9ONTg1aTVmZGxqalRudDE2SGxUbFpxQjNjei1zakxrRlFWN0I0M0F4RjE5M3Ffd0RnRlJiXzVISlVTcEJkaklDZnFOVUFHSmlXX3dLUUd5R3dLRVozRzQ3Tmg4ZDA?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-27",
+        "headline": "Arizona Sen. Mark Kelly to headline Iowa Democratic Wing Ding - thegazette.com",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZVl2amttNldJaHdPb1R4UmJ3SXB5b05FUndRUTgzd1ZYdWdQc1hvaGVhQnJxazNaZEJmUV9mV1k0eVJ0QnNKMk5DazFseTFUZUYxMEI0eEg1TzVNM0xlRU04NEUxbzRRSWE5SjNmZEZDektYTmhzTVFJYjlXMzlwd2h5R05GbjFld1ptZ2x3S1FSUzJCV2NfY0E5VDgzcWRHYnpUelRodm5lcEtwQ2NNZ1ZoNVd5QlBLWWw0MzVCNHYzSXI3ZkFUS1ZYX21IUzExQzNqaE1mVHZaX0J3LWU1U1ZlWFR4SXM?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-14",
+        "headline": "Sen. Mark Kelly, at the Iowa State Fair, wants to talk 2026 — not 2028 - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkFhek90Q2x6SlA2WHFJSnhqOGdHbjZ5dGI1elBnX19Na1FsRDZLYVY1UFVvdEdCNmJRcWhPY3NNVEFXblZTZFF0QnBmR2luUXpVdGtTMHNxVEpHSC1qTE1Uc0NKVzBwUGI1NDJ5WnRHMEJJWDM2R2J1VDU2U2F2SWI2MTEtblBZQmxZZ0VSZ2ExcExqSnE1aVFoZkdVMDFSMzViaFdUcnhXMm40emwyVnBXNDJBeXBIeGVNQ2xONzM1U1UyWlhwbU9FR1loWTFzYlRTZ2FvZWpFbW8?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-20",
+        "headline": "Sen. Mark Kelly says he is thinking about running for president in 2028 - KTAR.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUF9kblhOZTdReGpvRkJ0Nm1EdnN0Y1RqUWxMSDI3R19vQTJWbWpSempYb2pPOTlCek5NSWF1NGVlUXBTSGFnVkpjM19UWWJSbmppTmhWS3N0WDI2aFlGR2UtNC0yXzRzb09obzJSVk13a0Q3SjFra2FZVUltZU1xNjRlVUtUaUNWUm1LZ2Y3NEp1NW1mSnNGLUFzLWdNcXZrOTFUTWtOaEZBUWNIRHNhbnAySUw0bHA0N042bUFJRnhvN2d5OTFWT3NB?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-14",
+        "headline": "Mark Kelly tells Iowa Democrats Trump 'failing' to improve their lives - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORzVqcXFTRkVUY0pmeVU3M1cwbVhnWnN1R3R6T2R3SE9Vd1UzVW5DQkhIdTdEOS1QRFNwUTBWak83SndwOXdmMGx0OE1MT1NaYVNuVXJNUU00NTVLajhBWlRjX2RWeWNkbmNibmhoemlmdEIyTFRjNHAyTUZjeVRYVGNUX2tLR0xNWGFiTjFMV0VPVERFRC1FYmhucUtwalNfMHJ1UklFMWIxbmN1MG91YklmZ3dnX3JhSWxES05zanhNQUliNVQwdGJraEIzMG1pQWU2OWpITkl5QkxSdGRTWEtObjhibklIMmc?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-02",
+        "headline": "WATCH: Mark Kelly discusses possible 2028 run during stop in South Carolina - Greenville Online",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkdJMkgyaXFJeVFtc2tnQXhQem9JSUlkUE04aUNjWWtMNmM1eEd0Q0FkOWdoaGc4LTFuZlVGOTg4U29QWTAyWWZ3Y0MtVlAwSkJLdEFBTTZ6b0owMmxqTkNtcGdtOUMyMzVQOHRxQlVlOVpLRTdfSmdteXk5RVF6djFNOFF6SWZYdWlyU3Vlc1NNSG1zejUxaTRaM3RGcF9PMzVMOTJOckJGOGVIbEJiN3ZzaXFqUW8yZHhQbEdBTS10Yy14UWNxdW02TlQyR3BkOXRIYjBtS1VGbnc?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-20",
+        "headline": "Does Arizona Sen. Mark Kelly’s new hire signal he will run for president? - KTAR News 92.3 FM",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lbnRzNXZOVmhQeHBMNHo1OW12bzhaNEMxa2F2Um1iamNOVGtOWlViZ3VjTW9MbFphZC10Y3lwQy1zS1l3bHVBQ1ZuZVdzMEdiYThjeXZsaVZxWDRHNlItNFktYmh0M2pidkE2X1UyN2hPcDlOQ182clpB?oc=5",
+        "keys": [
+          "staffing"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Arizona Sen. Mark Kelly tops 2028 presidential contenders in fundraising - Phoenix New Times",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmtmRUNSaWN0Ry0xMnRGT3pqY3FDMFVUY2ljeEJDeldEQUNta250eHBQMXdMQ0dMQ0sxeUN2UGl2Nm84em91MDJlUlN1TVJhcTNqTWxXOVBPSlZUNVFoZjFnT052bXlKNzN6NW52RTBCR0JMZjZTVDFFWVdoZll1aDJpU3I2bG9jc1Y5bWd0aXJpLVJFLUJJSzc3Z0pwbjR0NkZyRVhJRzNNOTZac2hhTk5falpJRDlubkE?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZVl2amttNldJaHdPb1R4UmJ3SXB5b05FUndRUTgzd1ZYdWdQc1hvaGVhQnJxazNaZEJmUV9mV1k0eVJ0QnNKMk5DazFseTFUZUYxMEI0eEg1TzVNM0xlRU04NEUxbzRRSWE5SjNmZEZDektYTmhzTVFJYjlXMzlwd2h5R05GbjFld1ptZ2x3S1FSUzJCV2NfY0E5VDgzcWRHYnpUelRodm5lcEtwQ2NNZ1ZoNVd5QlBLWWw0MzVCNHYzSXI3ZkFUS1ZYX21IUzExQzNqaE1mVHZaX0J3LWU1U1ZlWFR4SXM?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Mark_Kelly"
+    },
+    "early_states": {
+      "IA": 4,
+      "SC": 1
+    },
+    "early_states_last": {
+      "IA": "2026-08-14",
+      "SC": "2026-10-02"
+    },
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Actively considering",
+      "by": "human review",
+      "source": "No launch; \"may have launched\" headline was speculative",
+      "url": "https://cabinet2029.com/2028-presidential-candidates/"
+    }
+  },
+  {
+    "id": "khanna",
+    "name": "Ro Khanna",
+    "party": "Democrat",
+    "role": "U.S. Rep (CA)",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "earlyState",
+      "donors",
+      "softConsidering"
+    ],
+    "conf": "High",
+    "delta": 0,
+    "lastSignal": "2026-12-10",
+    "headline": "Khanna finishes another New Hampshire visit as he considers White House run - WMUR",
+    "why": "First clear public timeline from the progressive-pragmatist lane.",
+    "quote": "We'll look at that after the midterms.",
+    "tags": [
+      "post-midterms",
+      "progressive"
+    ],
+    "early_states": {
+      "NV": 2,
+      "NH": 1,
+      "IA": 2
+    },
+    "early_states_last": {
+      "NV": "2026-06-13",
+      "NH": "2026-07-20",
+      "IA": "2026-10-12"
+    },
+    "evidence": [
+      {
+        "date": "2026-06-13",
+        "headline": "Rep. Ro Khanna (D-CA) Speaks at Nevada Democratic State Convention - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUJYNG9lVzB1YU91NUtycVVXX2dSWWItS1V1SUpUa2JYVVFlYjhyRk9fa0RrNXlZQV8zUUV6RExKOUZ2TVpJVWZuNGtJMi1GNzRkRzJJTHdWdWJRVE1abVg2dXdMbmY4T0NvVXBXYTVKMm5EdTFqWk55akwzM2NwbHBUU0dIUl80cGVKSnJaaFkyeV9tM0Nrak8xTlhWVVB4UDRCQmVuTTJjN3U3d3dodldBMl9lQQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-13",
+        "headline": "Rep. Ro Khanna Speaks at Nevada Democratic State Convention - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0VEa0ZfNXAxVkhXRGVWT3N5Njl5cXAxLTVUQVp4QUVoMi1yaTdDeVdHUGdBNWJzalJtMDBvRmMzVWZYc0hTSnRqZk9QUGdzRl9RbEllU0YyNnRYa05GeXVtbFlrSU1fLVNFdDdVdkJkaG0yZnY2LXRicnpzZ1EtMXUtazdDamZTOGJRZjIzWGhTNXFiX0dVVEtIRWxUTjRsbnh5VmJTeFJVcGdWY3BF?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-20",
+        "headline": "Khanna finishes another New Hampshire visit as he considers White House run - WMUR",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3FxVTcyc3RiR2xzaXBwNUJ3TDdKTHV1MzJYQS1NLWZSWTcxbDZZdkN3YTFDWmhfRE1VR18zWUt6UDlKdEFySk9kX1pTNHk1ckwzMG1MOU5JUXpadTZrRmJ4dE1OVE4zeXltLUhSNHdNNUp4bUVycUVSQ1ZKYU5xZXhlYk5hMU1mYkE?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-14",
+        "headline": "Watch Rep. Ro Khanna reveals he is considering a 2028 presidential run - Mornings With Maria - FOX One",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmtOcWNrM2NZSFpFeGdiVGtEdl9lSHgzcnhRdjc5X0NqN0gza2xxSk1vRFJ1a3Z1R2JseTZYaEhMU0JTZnlrLWJ4LXRlOThqMGZNSzBNZ2p1eG1fZzZUbHUtQnBraldJOXpNTnJGalN0OXZ3eUItX0lHZ1NxVWpLckhtRVRGNzA2eDE5d0NBMVdOMlNqcWstMVZrd3Q4Z0NDRTQ1X0Z6Y2tuNjlWaVhvSGhsNkFzQQ?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-01",
+        "headline": "Progressive Rep. Ro Khanna to headline Des Moines political fundraiser - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWmRwelFTcVdYTWRuQlZ2X3J1aExLSVJVYUNtOG50WmduNGlqc2ZkZFR3NXNNak1xVjNlS2xzQWsyamZ0bFcwNmdRQVhNRkhlYTItTXlweXNqU3lOenZFUFV2QWozZHU4bEFyZjVLUWU4UWZYbEtyeUlzS3BwRS1SV1doMDkxR094aFpoV3RDNlBnQXhxZ2hFSjFIejB5OWRzSGoybjRMdzFHbFp0SGtJeHNZTFRsZnh2enZmdXhNRTlNcnBVY0pGYjJiMmN2eXlBQlhWc0h5NENjOW9mbmllM1Vjc0NzTjQ?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-12",
+        "headline": "California U.S. Rep. Ro Khanna rallies with Iowa Democrats ahead of midterms",
+        "url": "https://iowacapitaldispatch.com/2026/10/11/california-u-s-rep-ro-khanna-rallies-with-iowa-democrats-ahead-of-midterms/",
+        "keys": [
+          "donors",
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-12",
+        "headline": "Khanna tells Iowa Democrats party must offer ‘transformational change’ - Radio Iowa",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcndTMHV4cmxjVjBUaVp3cXRFZDN6ZHFwanNCeGNGT0taWmFUSVFFVzF0aFUwVjhFbUc2Ym11bmxUS1lRZGdDZXJ3QWJ1VjhLMzZfZGt5TVV3S3VYeXlMTlltZEo2Zkd3YWVQWUlpZGdmNndxREFtUkxnbjhlS1VtZjF3SGdfeFJXY3Z5dVZBZkI2dXRwcmo4aW1pekE2b0lYUkg2ZFlfcVBjQQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-14",
+        "headline": "Democrat Ro Khanna Is Considering A Presidential Bid. He Could Be The Progressive Wing's Candidate. - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSUl6TGlHbDF6U0ZkaTVNSTJVNl9qcDhTb1J0MHk5YmdIX1Q5NmZycmFEbm9jNFNpSXd3cHBVam00dUM1aDZ6cEd5U1FTNU8yT2dQQ3hqNXFqTjRlZENwRjgydF9wc3NtR2ZUS0psVEYzY1RGbTMyYW9vZlZ1NndpVkJiemNWYzctRzFrUHpTVFZUUmNrbVRHQjVZcURkcVc2N0pPM2VR?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-18",
+        "headline": "Ro Khanna for president? Here's why he's considering a 2028 run - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMG9GWjNUcC1OU0pGTkw3REhqRjB2Vmppd0tYalZxZERpbmkya00wa0RiNkNnQ0lWZW95THJGcnB3YmVsaVB2QmszZUNtLVdyeEpDakUxOVhaRWt4WW1QWEhzR0ZEV3FvelNrdGh5OWV1NF9LMVlmZHZHTURaSzZNMERCNElBRWozMXJlVElmbVA5dFV0LTBSV3R0R2tLRWhxX2diZUJYNkN5Z01ZdWNtdW8tQW51bm9zMWJlYjVVRE4?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-30",
+        "headline": "Ro Khanna Leaves Door Open for 2028 Presidential Bid, Calls for Campaign Finance Reform - INDIA New England News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnV6Z2hLWnVoSTZCblRQaEdmc240RVFMRjJJVVRGTV9ySDJZbGtfQ3E0TzdLeXk0NGZDX2N5dGJOcTFoVThiY3hwQUVZYTF5Mk9mckx6ZFh6N3pKS3Z3WENNV1lqN01STmZKajlxbVk4d1p5d1gzX3NTdXA4eVFZUXVsZEFDU2JBcldTSlRNMzJFaG9NWElyZFAycXBRaG4tQUdQRVJlTllKUnFYQzZxb2tFbHF5Zw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-10",
+        "headline": "Khanna, Massie weigh 2028 presidential bids, encourage each other to run",
+        "url": "https://thehill.com/homenews/campaign/6271600-khanna-massie-2028-presidential-bid-prospects/",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3FxVTcyc3RiR2xzaXBwNUJ3TDdKTHV1MzJYQS1NLWZSWTcxbDZZdkN3YTFDWmhfRE1VR18zWUt6UDlKdEFySk9kX1pTNHk1ckwzMG1MOU5JUXpadTZrRmJ4dE1OVE4zeXltLUhSNHdNNUp4bUVycUVSQ1ZKYU5xZXhlYk5hMU1mYkE?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Ro_Khanna"
+    },
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Actively considering",
+      "by": "human review",
+      "source": "No presidential launch; supporters' draft effort, and his Nov 2026 FEC filing is for the House",
+      "url": "https://cabinet2029.com/2028-presidential-candidates/"
+    }
+  },
+  {
+    "id": "gallego",
+    "name": "Ruben Gallego",
+    "party": "Democrat",
+    "role": "U.S. Senator (AZ)",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "earlyState",
+      "staffing"
+    ],
+    "conf": "Medium",
+    "delta": 5,
+    "lastSignal": "2026-10-07",
+    "headline": "Sen. Ruben Gallego To Visit Iowa State Fair Amid 2028 Presidential Bid Speculation Sebastian Aho (TaWGnCR1YI) - Mshale",
+    "why": "Notable upgrade — went from denial to open in weeks.",
+    "quote": "We have to look at it.",
+    "tags": [
+      "senate",
+      "upgrade"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Ruben_Gallego"
+    },
+    "early_states": {
+      "SC": 1,
+      "IA": 5
+    },
+    "early_states_last": {
+      "SC": "2026-06-19",
+      "IA": "2025-08-09"
+    },
+    "evidence": [
+      {
+        "date": "2026-06-19",
+        "headline": "Sen. Ruben Gallego Meets with South Carolina Democrats - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEFxaUUtaXgyNk1wS0FhQWswM3RVeFFlWGc0NFh6RDJmYTBrX3pZcWtCZ2lHa2tydUJzd203MmFJRmgyWnhNREgtb2hmU2ZsbnQyVFJkS0cwWkoyX19fbmdPQUZMbzMyenRSNFNJRXY3VVUyM1lQVGpxTjdkckZtWW9VU3htbzJxcUlUcDgxbXZreTBHOE1handyN0NMWTFXX00tbGxyU0k?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-14",
+        "headline": "Sen. Ruben Gallego To Visit Iowa State Fair Amid 2028 Presidential Bid Speculation Sebastian Aho (TaWGnCR1YI) - Mshale",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yT2YyT1RjU2NKclUxMjI5Z3RTVFpYNDFNRkJvVUNqOHYyV0ZsazZUYUN6R1hVSmxUUWk4RzVYR0V0WWdfTjQ1XzduNlZCaEdnWlFjQjhuWVdlU0w5eDhXMQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-17",
+        "headline": "Sen. Ruben Gallego To Visit Iowa State Fair Amid 2028 Presidential Bid Speculation Sebastian Aho (TaWGnCR1YI) - Mshale",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CclNrVWZhdWhwMnlmcTI4ZGpJdm8zMWFMSU5yeHM1V2xnZWhrZHpkT1dUbzZaTXN2UF80aWo1YkNUdFg0WklCb2phMUlZX1lJRHRCZklmbHc5SDQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2025-07-09",
+        "headline": "Arizona Sen. Ruben Gallego will make stop through Iowa amid early 2028 presidential buzz - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV1VLWG42SFdBaHlpaFBKYWZqU2FMaWpXYlVtMi0xSF9jNlg2VmEyM2NiS3ZZRTh0TVlocmlaUFpBNjBacTRRY2FhT0gwdEdPWjFYYXJVcUkxb3EtMWl4bldsNV9ZdTBONDRvZmdLbExnZWI5UE1jVGZTWF9jd1l0UmNPU0t2aTFNQzd6V0V4UTViOFpCWTBobUR4ZEl2c213Q1FiTkRxSGZPNEhwN0tPMHEyVUhLaUhXZzNjT2RLWVNIcE5aQXA1RHJIUUJyZlh4MG9MUXRXMA?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2025-08-08",
+        "headline": "US Sen. Ruben Gallego tours Iowa State Fair but dodges talk of 2028 run for president - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc3Z1azNCY0lIVmo4LUZBM3Y2bU9DaXo2Ql9PNDQ0VkNxZW1jaERhWWh6dGt0WW5vdnRXcG9TMVg5S0M0VmNGWmVYdjJyb2RDcXZsMmFieGVlQXZaZy1IUzJfVko4eGx3c2xFQTJvQ21FMFJUOGZTVWJIOGgxbURQUThXT1MwY0dQZFg0ZUtEQ1lnMHhDQmc3MVJXR2VuNUZWU0dqYXI1UTBkdV92WDE4Mk8ycWlNSU8xVUUxTXpMT1E2YVpQMGhPYkRfcmpHSTRCNm5PQQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2025-08-09",
+        "headline": "Medicaid, Israel, redistricting: 5 takeaways from Sen. Ruben Gallego's Iowa town hall - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRzZsS0NSRzcxeTg5MEhGSDRMNzducDFyU3NFR0EtWEljRm9PdDBfeno2c2tRNFJ1Z2pVNlBnTmlIeTZGWktDTTFyNTBVSFM3ZnFOaFo1cGhCemZnWDJkTFNuMW1WZERuSzlTRGZNZXMwZVlGUFNXTkF5X3JQZmhtN1Y1YUlQQTRlcWNXWVFwMGZtbjFlZFpkOTZtRWJGNU1EUnBKcFV0aE9UcWtoeXB3V2Rsd28tWmdobDA1SDhCMWVOV3ZQX0thQ0RLYThRLXI3RDVKbmlTMzNPMjNSeEtTNDRzTDh4R0ZfVGEyYjlKN01vTzVtek5YYWpSWGhPTFcw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-07",
+        "headline": "Ruben Gallego, weighing a presidential run, debuts a new economic plan - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0lvRl9uSXd3M2JTTlpQLUZNbWNnVnFBbDRsdllfdUV3aFlSdnhjTmM0TVhxZElDUTlYeUxVZDc0dTZjVVNQc3RDblFjc0VSQVRHM1lldUJfLWVTMkdudDc3SDdyUDF2X1NBTkZPbWI3OXdDbk51Vm9FaUhSZmp3Q3dkUWQ5NkdWY29GbzJoXzJnN3k0UEdTSE1PNTJsVWxOZmpZVXlPRmZYSk1idURRa2Vjb2o5dVE?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "High"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CclNrVWZhdWhwMnlmcTI4ZGpJdm8zMWFMSU5yeHM1V2xnZWhrZHpkT1dUbzZaTXN2UF80aWo1YkNUdFg0WklCb2phMUlZX1lJRHRCZklmbHc5SDQ?oc=5"
+  },
+  {
+    "id": "pritzker",
+    "name": "J.B. Pritzker",
+    "party": "Democrat",
+    "role": "Governor of Illinois",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "donors",
+      "mediaBlitz"
+    ],
+    "conf": "High",
+    "delta": 5,
+    "lastSignal": "2026-11-01",
+    "headline": "Pritzker builds out-of-state party coalitions that may prove helpful in 2028",
+    "why": "Self-funding Illinois governor laying groundwork; vows to be 'very involved' in 2028 and is exploring national fundraising.",
+    "quote": "I can't rule anything out.",
+    "tags": [
+      "governor lane",
+      "self-fund",
+      "Chicago Sun-Times"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/JB_Pritzker"
+    },
+    "evidence": [
+      {
+        "date": "2026-09-08",
+        "headline": "‘Ready for the Fight’: Why JB Pritzker is taking his slogan national with PAC targeting MAGA - Capitol News Illinois",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWFJPaUtNdGdzQ0FHRzNFNTBJendvZVF0MmFPSHJuWHRFTldMQW9YQTZ6bTc0YWlELXVLaVFYeXN6eGxianBHMEhvSzhRaGhNM0dTWGtmaldtVUN4amNocWd0YmM1cVh0RFdkUElBc3FwY1E5R3JsSk9aOFhURmtEcElObnVCbWZTX0U0NEtydy00eldTSTRMc1o0NmhxUC1jb2JMaUhMbVVXd0k5TUQ0UWllWE9VTFlCelJPREVXUVNLN1NfZ0E?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-08",
+        "headline": "Pritzker launches $20M pre-midterms PAC - Politico",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTzNHM01acmRlODZPTmRMX3VzVXc1c3VmZXhxTGZKenNCNzhQS2dEZ1gySFk3WW54Y2RGWkVabnQzaUp3MC0xc3AzZVY5M1d2cXp4NUVTTXQtY2RCbzY0VjhsalZiTE82bmY1VzdsRFJCVUxRS19qemUzQ2dRRFV1NUVBNHkweVo0UkNz?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-30",
+        "headline": "Pritzker's weight loss prompts discussion on changing attitudes over presidential appearance",
+        "url": "https://thehill.com/homenews/campaign/6118765-pritzker-pglp1-weight-loss/",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Medium"
+      }
+    ]
+  },
+  {
+    "id": "emanuel",
+    "name": "Rahm Emanuel",
+    "party": "Democrat",
+    "role": "Former Amb. / Chicago mayor",
+    "bucket": "considering",
+    "keys": [
+      "softConsidering",
+      "mediaBlitz",
+      "donors",
+      "earlyState",
+      "consideringQuote",
+      "staffing"
+    ],
+    "conf": "Medium",
+    "delta": 5,
+    "lastSignal": "2026-11-22",
+    "headline": "Rahm Emanuel is considering a 2028 run for president. Here's what he's weighing - WBUR",
+    "why": "Aggressive media tour to project vitality and viability.",
+    "quote": "",
+    "tags": [
+      "centrist",
+      "testing"
+    ],
+    "history": [
+      {
+        "date": "2026-05-29",
+        "from": 2,
+        "to": 3,
+        "reason": "Rahm Emanuel says he's mulling a 2028 run for president - WBUR"
+      }
+    ],
+    "early_states": {
+      "NH": 8,
+      "IA": 1,
+      "SC": 2
+    },
+    "early_states_last": {
+      "NH": "2026-09-17",
+      "IA": "2025-09-28",
+      "SC": "2026-11-22"
+    },
+    "evidence": [
+      {
+        "date": "2026-06-09",
+        "headline": "Rahm Emanuel's uphill climb in New Hampshire tests a 2028 presidential bid - Ottumwa Courier",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQY3I3RVpYcl9RMDBqX09ucXRWUmFPMnZIc2E4XzY4NUw1ZWdCS3pPc25fY2Utbkl2bnl1LXBHdGk1UWlBOUxXNTlLd2p0TXdKWHl4SE5MOE9TMXhIdVI2QnQyTDZDVGZWZGRiNHdvQVZJdjJhT3h6ejZfN1o3RWkyV3N6ZEROT2ZCM2pXSUhXSFg0OTVqNTI5ME5NMU5maHQ0cHlDYUx5RjdJOXVGeEwtVnduc3VjdEt1N21ySDVsMWk3N19MM1lkdm4tRFZRbjc5dTIxdThUSDYxV0lsQmNTb3ljR1FxRUZWa3Byem1jVGUwMjlsS1lJUnJuZXJTelJjcVhN?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-08",
+        "headline": "Former Chicago mayor, possible presidential hopeful Rahm Emanuel finishes bike tour of New Hampshire - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0JYQVQtSzAzUzBGYTdWN2cycWFiXzBEUHhPaVl4V2REZ01mZkpzLWhudlBXX0M2NzIxWkNZSGc0YTR3dldfOWF5Y24wSDA1RVZUb2lCMlBkel9YcVdWRWR5eDhFcWs5MW5MX3JleDh4MlJ4dFhLa2dRdXN3UmlITXB0NE1pYlNvb3k5VTRxOEd1TmNWRGliMzFQNkVVcjdKTHlCX3NGQVBURTA2Q1RzRTZab1pjU0U?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-09",
+        "headline": "Rahm Emanuel's uphill climb in New Hampshire tests a 2028 presidential bid - McAlester News-Capital",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMEpqM0Joc2VnQXNibmYzcnUyazBDelI0Nkw4X1ZoejE4S09mQlpRZDFrelo4RUdUYkI2LXRnUkVaZ01TQ2RablZmbE1EMm1Fc0VUXzFvSTdvX2xZVGxNWmVrbGNoWjU5Z01TOFZLZXBPb3NxQW1HemhET0VENGNZbzV2RlcyWkZXaUxYampyVUNvU1kxeG5wbFE4NXgzQzZjNXVWbEswUUJrTjlnNnI3SFgtRGtQTmVKbnltM29DU21nUk1SUEItUnF6SXkxb2pwM09kS2JxeUNfblN4OEp6UkN2R2oyTjZHVm1mRHFxNmZrQQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-11",
+        "headline": "Rahm Emanuel is considering a 2028 run for president. Here's what he's weighing - WBUR",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIZUNhRGlYcXlNU05qYVhBa056VnJwdkxuNkRjSEZBZy1PWEhGMXFXMm8zM1FjeGVoTHBFSllIWkwwZi1YOGZ0ODF2RnFXSjFKUnpZd3FqZk9lMlBHREEzS2k2QTdoMzJ4OWs3MWNsM1Q3QXdta2lUVnh0NDhraFk?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-03-29",
+        "headline": "Rahm Emanuel Meets with New Hampshire Voters - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONFBGeklaRjRFZUpNQ2pVWS04eWtUczRGUUxja0N0TGRwcGl3UHJQVDNpVzh2WnluTW53YnExdm9sWFRZUGdRZV9aanRDR0RGODZBVGV4eE96SmZITGl4YVlRbldYdjNYUUswSXpDdDY4LXJfS09mejk5UDFyWXhkQTZzU295TkZjcDlfY1B5eTJVMVZ1UFhzZlp0SzQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-08",
+        "headline": "Former Chicago Mayor Rahm Emanuel fuels 2028 speculation with New Hampshire bike tour - ABC7 Chicago",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc1ZvVkpNVFNSS1RObEh2bk9Ham5tYUxKbkN4bm5EcEJBeXNJT0d2Qk93UDBTSC1tRG1aRUhmTXF5YVpxV2tKVlJDYmhOZTcybDhnOWlCQ3pmUUFUQmk0U0xHUXVJenpYMjhhM1gxdW8yWkxYVUlnTXJMUHpkaW12QjBGSTRGcHUyY3NENFVMcFJRTDlUdzRmS0VFejNHa2E2R1REZVJwM3JLeS1CdUJoMEpIYzB3VUZfWUxmUS1oTHdYdnd5SW03VklobDBNMXZsaGVXVUI3RFV5NzJ1Y2k5X2dnaw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2025-09-28",
+        "headline": "'All eyes' on Iowa in 2026, former Chicago Mayor Rahm Emanuel says - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSlM4YzdRV1lpR29UdW1MOGc2MWpWbk5CWHFHN1hZUnQ0cjRjRWFCYlVVUUtxUUpfZE1zX1pObk1ianhiNnlBejlQQWptYVkzdjVkYVczN3QzN0dOOWpCaGtfNGtsTkk2VFRSMW13ZFpraUhYZUV2NnNKSmYxcVc0Vnp5bWpFY1VVOUFOeTZmUGlLZm85N1BnZ2RFTXBhbTQ3bGJsQWk4cXZRY3RTMkVBY0ZFb0cwekQ0OHgyNFZsZnFJVW1HSDNCc1kzRzBiZFNlVW1TS0U1M1ZZdUNhUGItSVRlNlJuOUJDNkVN?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-09",
+        "headline": "Rahm Emanuel’s uphill climb in New Hampshire tests a 2028 presidential bid - Chicago Tribune",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1USkV4SFNoNUd1UmFua2RNb0NLcEhUN3NBN2RoVUdNNkxIcHpYR0ZETUYyc3ZfX3hmX0VBOE96Z2Q3LVQzbzRVRUZaT3lIQmx0bHV3anNyRi1PU1lscTBXLTNVa2E5SVNyanJZWWljSGhLeDB5VGdmSW54MDE?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-30",
+        "headline": "Rahm Emanuel says he's mulling a 2028 run for president - New Hampshire Public Radio",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3B3Q2lGWXhlN2ZwRURFWFZhUVJSdDZSRnV4VXhDbVowYkN1S0lYb2xnYnpvUHBMQTlEaUxDOFFpX3o0WGNGbGI2WXlDVHB6aWVVWkJpbjlpVEx6RHRoOV9hZlRNdDRKZXVOdnFLTUJFRk0xUGI0U09mRTJqMEhTeXFlckxOZldKMTVDQg?oc=5",
+        "keys": [
+          "consideringQuote",
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-30",
+        "headline": "Rahm Emanuel says he's mulling a 2028 run for president - nhpr.org",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3B3Q2lGWXhlN2ZwRURFWFZhUVJSdDZSRnV4VXhDbVowYkN1S0lYb2xnYnpvUHBMQTlEaUxDOFFpX3o0WGNGbGI2WXlDVHB6aWVVWkJpbjlpVEx6RHRoOV9hZlRNdDRKZXVOdnFLTUJFRk0xUGI0U09mRTJqMEhTeXFlckxOZldKMTVDQg?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-17",
+        "headline": "Rahm Emanuel tests 2028 presidential bid with New Hampshire visits - eciks.org",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VRGVhX1dJYTA5Y3dTQjRFZjBMVGgyZjRTaERKVzBKMmFqR3EzaWhLM1hCdDJMN2xIdUVhZGdTQ1N5aFV0WTlvUVZncmhBdlBFaDdoTElxRTJKc1J1aTYxSXY4MVFUZw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-16",
+        "headline": "Rahm Emanuel tries out a new primary lane: Democratic ‘consultant in chief’ - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY3MxZ3JPdzNWM2RvZkhjRElFWTBhZU5pMEl5ZnZpMnBzSTc1d0NFODJPQV9zZUotTFpZZEhQQ01BdENJQVU1aFY0NmhKSzJmN2lsMmMxWkZ0MEpFMDVuQkpnQkVESl9oNEVJeUdfczdSZW1aU19lYWZvMGZldllrSUtEb21ITFluTkZyNGN2aF_SAZYBQVVfeXFMT0s1Uk91Y01aX2FkNUVqMElOdzdQOVlfSlBHemd4akdTUXpRbmpRdDlucTl4aWZ4Nkd0TURDR2poZVFoXzhNVF9ualhNbndyY2RFMXF2Q3VfNEhrTWJ1RXY4VHRPSm9oZFZCb3lxalBLRU5BeEhQblFCNmVtZVIxbWtvRFY5OEc5RzlMVFZiX0xKUUJ5Vjhn?oc=5",
+        "keys": [
+          "staffing"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-17",
+        "headline": "Rahm Emanuel tries out a new primary lane: Democratic ‘consultant in chief’",
+        "url": "https://thehill.com/homenews/campaign/6155340-rahm-emanuel-democratic-presidential-run/",
+        "keys": [
+          "earlyState",
+          "staffing"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-16",
+        "headline": "Weighing a 2028 White House bid, Rahm Emanuel puts forth economic and education agenda at CMU - TribLIVE.com",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUY1cmVXSzZjWXRzVk16ZFd1cS1wbElZN1J0R2xVMG41QVpZSWw4MXdkNEF2ME42WFBLYTVIck9ZdTdLRk1Deko2M29RTC1od0FIWjVpMkNMSjl6MDh0LUJnWE41eW9lNWJzMmlmMlNCejNweVRWLWsxbUphX0diLWFuSWdEbUl5cnBFMFd0bFNtdHgzYTNNVTgyRUtZM29xT0VEVXk3b255ZG1LSURmTERLQ2thTWp2ZUpIdF9HbDZUcEJBSTNqWnNpeHZ2bThOdXRv?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-22",
+        "headline": "Rahm Emanuel Outlines 2028 Strategy During South Carolina Visit - Demokratis.co.id",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NR0lUM25aREoyNWt1dzZtU2RkM29UZlBMWU5nek45SWduRk9YSnRaWHQxekdZd2tETlVoWUM3cHZrWTc4eWR3T1d2R29ETG5SYmxNSktuSU4ybkJpaVBuYzI4MURhSE9TZFhoNFNiR2JnZw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIZUNhRGlYcXlNU05qYVhBa056VnJwdkxuNkRjSEZBZy1PWEhGMXFXMm8zM1FjeGVoTHBFSllIWkwwZi1YOGZ0ODF2RnFXSjFKUnpZd3FqZk9lMlBHREEzS2k2QTdoMzJ4OWs3MWNsM1Q3QXdta2lUVnh0NDhraFk?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Rahm_Emanuel"
+    }
+  },
+  {
+    "id": "green",
+    "name": "Josh Green",
+    "party": "Democrat",
+    "role": "Governor of Hawaii",
+    "bucket": "considering",
+    "keys": [
+      "softConsidering",
+      "donors"
+    ],
+    "conf": "Low",
+    "delta": 10,
+    "lastSignal": "2026-05-20",
+    "headline": "Among Dems considering; \"open if needed\"",
+    "why": "Outside-lane physician-governor; low national profile.",
+    "quote": "",
+    "tags": [
+      "governor lane"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Josh_Green_(politician)"
+    },
+    "evidence": [
+      {
+        "date": "2026-02-15",
+        "headline": "Special Interests Are Fueling Gov. Josh Green’s Anti-RFK Jr. Super PAC - civilbeat.org",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ083cDVreGx6TjZyemJLV1p1bzJxQnZ1ZjQxZUVuZzBTLWdkc2dfQUdoaUhaalExZWFOTk9ZUWJka0pMMzdOZjFWVXpDNlp3Q0pQUk1rQ3EtVnY3TFdqbUxTVGR1ZjlGZ3U2S0s4UlpsS0hla1hLajFpRzFpcmxrVWtfajFkclYyYmxpNFVpVmFJNC1jS0lKZl9R?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-02-15",
+        "from": 1,
+        "to": 2,
+        "reason": "Special Interests Are Fueling Gov. Josh Green’s Anti-RFK Jr. Super PAC - civilbeat.org"
+      }
+    ]
+  },
+  {
+    "id": "landrieu",
+    "name": "Mitch Landrieu",
+    "party": "Democrat",
+    "role": "Former New Orleans mayor",
+    "bucket": "considering",
+    "keys": [
+      "earlyState",
+      "donors",
+      "consideringQuote"
+    ],
+    "conf": "Medium",
+    "delta": 5,
+    "lastSignal": "2026-11-12",
+    "headline": "Mitch Landrieu launches surprise 2028 presidential bid in New Orleans - mezha.net",
+    "why": "Behavioral signals (travel, donor outreach) ahead of any quote.",
+    "quote": "",
+    "tags": [
+      "soft-launch"
+    ],
+    "history": [
+      {
+        "date": "2026-04-19",
+        "from": 2,
+        "to": 5,
+        "reason": "Mitch Landrieu launches surprise 2028 presidential bid in New Orleans - mezha.net"
+      },
+      {
+        "date": "2026-09-23",
+        "from": 2,
+        "to": 3,
+        "reason": "Mitch Landrieu says he’s thinking about a 2028 presidential run - WWLTV.com"
+      }
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Mitch_Landrieu"
+    },
+    "evidence": [
+      {
+        "date": "2026-09-23",
+        "headline": "Mitch Landrieu says he’s thinking about a 2028 presidential run - WWLTV.com",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYjFTRkZoTEVVdWlZclUwSXlYNjRpcHVMMmpZZW11bU9CNXY5bWszc25wbHFpRHlmNmlWWVI5QVFKZDJuTFVWYzc3c2NMTy1VVFRkNGRqNldxeXNGTENiaFBVUDRaNVlHalBwUVN2TGZVaGFER3dLRXp0MmhlemlzeVJyUF9wSVd4Yi16c3RjYm1RVXZFN01rUGNlODFOTTZIU25kREdXZnNIcWQ0eVgxUnNLeUtLS2o5RW9pbFg0Q19GV2VpNmQtdWFNSTQ0QUV3VkRFUC1LSmZRS0VkdEt0dg?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-23",
+        "headline": "Mitch Landrieu for president? Former mayor is considering a run. Here's what we know - WDSU",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMldIWmxCbERSTG5fRk1XVnE5OFQzNGc5Q292cFF4YWNfaVgtWGVwV3BSZjRtb3FydlFSOUVhSWFaRHFsVmNEQ0hxMFg1UzBpME1BN1VXeUlxcFREMEd4Mm8zWmVwaHhIVUUzZDY4Y0k5QnhmVzRUM19pbmM4bmc0NExwMnBUdw?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-23",
+        "headline": "In interview at Mosca’s, Mitch Landrieu says he’s still thinking about running for president - NOLA.com",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNODBxS1U4SERqS2Q2WXBOby1WVGkxLTZEVzBORy1nOHlHV2NyVzRTRnVGejhydGNOSU5ZM2o0U0FnSU1YUGNrcGV5bGRMWkZOazRBOUs2aERxX1lNX0R1T0NJZnRlNmlTQkF5VmdXZEJSVHFTQVFmZDl3bFFSeG45enp6YnN5VUVqMG5aY1pYaGZiSWxEUmFweUtkX2w5SjJQRWdiblRFRERfd3pqVldHQTNlRnVWU3pTalFNdVlVMmktckVVWGVJeUxVWEZWcUlISWRsdDhMWWdiNUdWdUtwX0J4WExtd9IB6wFBVV95cUxPb0FKWHhKX3JiQlRHSWUwdktxNllvMUlVeWJ1R3VRREpGdVdLQm9Zd0txUVpJNUZkX0NJVEFySlVjYTR4c1lGYlRkWWoyZjBJd2hybGozMTQ4Z181NjZyRDZYVVRHcHFkWjVna0hPemFLUk0yODQ5MWVLN2xqNVhtVUstT2pFRWw3elpIVk05T012ZG5ZN2RuejhiVkN3TThKSHdsMFkxMmY4dEk2NTR3Q2ZLaDl0MWZ0Tm9mcG02SWtBSC0yb3hHaE9EWUFxR3ZMWjJqc2JlMExNeWtJa25WbUx2SzdUWFE0Qkhj?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-12",
+        "headline": "Mitch Landrieu, the former mayor of New Orleans, is considering a run for president - MS NOW",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHZMcGpFWEhGNHduOUJYd01YNU9WRHZHUm1VUG52dEpuZURSaWNCbDRnV1VzYkZSdVNwY3BSZURKeFFaSXY3bi1zcTlQMzN3Y1FKRV9LR3B4MjdVSGc4anQ5NVpNYnJYNUN6bmotMkkzcGgzWlpZdEdDSmE2UDZsZi1TS2Z4M0ZxemVlemFHYXFIRUFjY2JVVTZWU2xPelBja0NfNjFHOFg?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      }
+    ]
+  },
+  {
+    "id": "slotkin",
+    "name": "Elissa Slotkin",
+    "party": "Democrat",
+    "role": "U.S. Senator (MI)",
+    "bucket": "considering",
+    "keys": [
+      "softConsidering",
+      "earlyState",
+      "donors",
+      "consideringQuote"
+    ],
+    "conf": "Medium",
+    "delta": 13,
+    "lastSignal": "2026-11-16",
+    "headline": "Sen. Elissa Slotkin not ruling out 2028 presidential run - MS NOW",
+    "why": "Most recent signal on the board; swing-state freshman senator.",
+    "quote": "",
+    "tags": [
+      "senate",
+      "swing-state",
+      "fresh"
+    ],
+    "history": [
+      {
+        "date": "2026-04-08",
+        "from": 1,
+        "to": 2,
+        "reason": "Elissa Slotkin for president? Michigan’s U.S. senator doesn’t rule it out in visit to Iowa - Michigan Advance"
+      },
+      {
+        "date": "2026-11-16",
+        "from": 2,
+        "to": 3,
+        "reason": "Michigan Sen. Elissa Slotkin for President? She's Considering a Run in 2028. - Deadline Detroit"
+      }
+    ],
+    "evidence": [
+      {
+        "date": "2026-06-17",
+        "headline": "Sen. Elissa Slotkin not ruling out 2028 presidential run - MS NOW",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkRuMktZcnpCQlc4d3dVQkxWT2sxRllQbTJPdEY2Ny1RSnJYckRKWDIzLUYwdjhKMktYYlJNcnAzMlU1NEc1Y3ZUODJZMjdYLXBNb295bWptV3dJci1WSGxmVDhnWGkyWTZDM2F6dUllUFBYZko2Y0t2S3JmaDhkMHNkcFRrVmd6UXg1WGJtdTBPalpqZ2RQamxhMDZnQmhxYVJVS0hB?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-08",
+        "headline": "Sen Elissa Slotkin won't rule out 2028 presidential bid but says midterms come first for Democrats - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVG5jNGd5NV9YVjd0U19EN2NaMmljRFRvT21uRHdxLUVjMkRhLVZudlFEMTZ0aUVFSGhBQzNZYXdZd0RvcTB6ejRLWWpQaFRfeV9sMVZWSGtyZkFtWmFCZ09GOHRleUJha2pBY25kVXA0NHYtdkg0SjlvWVZrUjlPOXQyYW5Ldlp5UThUalE2ZnZQbW4zdTFORVptdklNclo2RUJoLUNDZGJidmRsV2hSaFVINVZDM20yc2c?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-07",
+        "headline": "Sen. Elissa Slotkin Speaks at Iowa Democratic Fundraiser - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2FBUUFTVllhYTJ5SUFLbW1MVHNFbzR5YW9vZXdnR3dmcVhxSF9JSTNrVUd6dE9rU2hTSDhfbWhhdl8xNUd3czNia1VnQXJTWTZyeDJ2UXd1bURDenUtLXdfS0VDUVFreWRRLTdwWDlidlB6enRjZXczYzlScHVwMjkxclF6VEQ0cDdYck03cVJCMzNfcm5DQTVJX3Npdko1S0szbjZCc2ZZWFE?oc=5",
+        "keys": [
+          "donors",
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-08",
+        "headline": "At Iowa event, Slotkin says she would consider presidential run - MLive.com",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSjJZM2stYk42U2RSTEZWVGdIV1FIUTd0NG1RZGRlaWhyUWwzdTlwTkFDXzJBbldiLW83Z09SZ2NmSVR6a1cwbmpGb1NQMDdlUHBBV1g0ZXZwT2dJV0FTMk1aTWhhQmpRVENpaU5LcXhwQVgzbEgzZ09HWXFfNW5XVHlybFA1eEhnRmREUndrRWlDNWo2Q0NtRmppaDdiRTEwU2xfN9IBuAFBVV95cUxNMFNldmlkZkhkVTNJdDUxY1p6OGttRFVmTTIxelUtMHRrWU1hUFltelVialdGR0lISHktNFZHQk5qWExVaDJWNGFhUFV5V3p5a2o0V3ppTlcwNHhmcUpTNjFuNTRBR0h2V3ppV1hnUk0xWGd1TWFBQTIyNFZYMmpKTGxobjBfQzkyYXZoVEhHU3VxRkwtWHNCTHhkVTdNYkEtRXo2SkdpR25FRXRyQm1VZGhGemN3am5h?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-08",
+        "headline": "Sen. Elissa Slotkin sits down with Trump voters in Iowa while campaigning for Democrats - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWtDbFlCU0oyVHgzS19nWVdLSG1kNEt6cWdCejYta25pc0UxbUgxSmhwRy12Zl94bjVKQVByOWNlc1Z2eUExbWl2aXFKLWxGQzV3cnVxVHc0UmM0MVZLcFZGMzNkMlJNb2lZSFFnNDJiaEREcWlSX3B0NEc1OUVQTXgtZGVGeTd0RFY2aE9XUnZlbXdiOERQTHN0ZHhJeEZCTkxEWVdB0gGrAUFVX3lxTE00S04tY3ZLZmc5VGNtUmVVM0JIZFJodlNzTWs5dFI0eTlvZTdGdmE1S1ZxNXUzRWgxTTBmOW1ubS0xd2FjM3lWUFF2cnkySGpvS2xJRk01T2MzTkR3LVRITWNFdzFzR0c0UUdsblduSWNYNUUyUHNHdnUyaU1LdHdRV3FEbElrcjZaMEtOODl4SFFLZmIxc0pXUWRwRzBhZldvSDF2OHlHQXc1QQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-08",
+        "headline": "Slotkin not set on running for president in 2028 but keeping her name in the mix - WCMU Public Media",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM0ZrclhDZ29HaGJaTFF4OHloY2RkMTVBM2JOd0x4NWgxZjZHNlV0N1dXZ2NfanVQSFFtVG1qdGRGdVFTRk1CeF8tLXhNWUtOT2xtX1JpUVlTb0NrSjNXR1g5Qk1IbWlfSmdzVHVESmxCM2N4bzk0RG9uUTFpZlFhZ3M2WTA5R2ZycVdES19NOFpVRHB4cGJNX0VwRHJVZVFTRFNNMEhYZjk3WXg1ZnJ2MTFNRHVZR1BsTjFybklEN2MxbUgtWExNY1VnRDE?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-08",
+        "headline": "Michigan Sen. Elissa Slotkin Doesn't Rule Out Presidential Run in 2028 - Deadline Detroit",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWJDWmI3amZTcXg1dGoyaktzdmJmV1d2VzlsRVhqVFFYaHl4Z3l1MmkyYUdOaFVvVWtKd3dzUWtXek44dnlXTXg0cUlfTTVEZEp0V3BLR3RRc05vZkJXOGxLZTZGTTZ4VnVmVXlrUlhhYUJkeTRDczRrVFA2WkNpTXplN1BIaUFhem1EczREVTFNdndNQ0c2SGxBSDAyNS0tVkF4TUcyTlJLamVRNFhlQmt4YVd1aHc?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-05",
+        "headline": "Scoop: Slotkin swinging through Nevada amid 2028 speculation - Axios",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdnFsdTV2MXZ6bWpFTm11V1IzTV9aTGJ2SUU1UDJzdmxuOEx5RERYNDMwcFowVGgwY3JMOU1LTDBfOEx5VldTTkFENkQ1ZndvYWRvdWR2azZWcTctZHhrcjcwelZEUjFpSFJwTUstOXNqNEQ3T3cyX25lczdiZkJrRktEZ3RMY01aWm1PYkREaFNiQQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-16",
+        "headline": "Michigan Sen. Elissa Slotkin for President? She's Considering a Run in 2028. - Deadline Detroit",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVpqQ3dISXRHQ2lQUGg5aTZSTzR5RUhlWnpxSGl0NU8xRFp5SW1WbXJPRHR0Wnc1dXBEb3hac09QZTFqeHdhTTE5anptMW1QUlE0aFpQSHFWMDBmOWU4NUhIYWhJLTdzMmdFdnh5XzMyakV2V2xhb2EzZFZrS0dDRUN6S3hGbHU2Q0RQSEFBcFJzc093YU5Senc0X0R3VlZGc1NXNjRvNzEyUzMyNVV3cE9qWDVhbE5fTEE1Qw?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkRuMktZcnpCQlc4d3dVQkxWT2sxRllQbTJPdEY2Ny1RSnJYckRKWDIzLUYwdjhKMktYYlJNcnAzMlU1NEc1Y3ZUODJZMjdYLXBNb295bWptV3dJci1WSGxmVDhnWGkyWTZDM2F6dUllUFBYZko2Y0t2S3JmaDhkMHNkcFRrVmd6UXg1WGJtdTBPalpqZ2RQamxhMDZnQmhxYVJVS0hB?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Elissa_Slotkin"
+    },
+    "early_states": {
+      "IA": 3,
+      "NV": 1
+    },
+    "early_states_last": {
+      "IA": "2026-04-08",
+      "NV": "2026-10-05"
+    }
+  },
+  {
+    "id": "cruz",
+    "name": "Ted Cruz",
+    "party": "Republican",
+    "role": "U.S. Senator (TX)",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "donors",
+      "staffing",
+      "earlyState",
+      "mediaBlitz"
+    ],
+    "conf": "High",
+    "delta": 0,
+    "lastSignal": "2026-11-16",
+    "headline": "Sen. Ted Cruz addresses 2028 presidential bid while in Iowa - KWTX",
+    "why": "2016 infrastructure & donor base; explicit intra-MAGA lane.",
+    "quote": "",
+    "tags": [
+      "senate",
+      "anti-Vance lane"
+    ],
+    "early_states": {
+      "IA": 3
+    },
+    "early_states_last": {
+      "IA": "2026-11-16"
+    },
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Ted_Cruz"
+    },
+    "evidence": [
+      {
+        "date": "2026-08-26",
+        "headline": "Ted Cruz says on podcast it’s “no secret that I want to be president” - The Texas Tribune",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3QxLWhhT2hhV0tsWTktSmdsTXk5NmxyUnpBeHJic0x5ZDJQMk1aN0lXOF9qMERyVm5yQzdjbTNsWDBTa3IzOUZhY1hNMEM0cE5vRjFHa3NmUGdOdjZvWVFXd3ZNenZMcFVWa24yaFJ4Z3I5eUNYeFNEYnBQUGd4cjBWLUNTLW4yYk1jLXAzMEhBRW1GREcySWhobFBaZw?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-29",
+        "headline": "Sen. Ted Cruz criticizes Democrats as ‘Marxists and Islamists’ at Hinson event in Iowa",
+        "url": "https://iowacapitaldispatch.com/2026/08/29/sen-ted-cruz-criticizes-democrats-as-marxists-and-islamists-at-hinson-event-in-iowa/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-04",
+        "headline": "Transcript of Senator Ted Cruz Interview: PBD Podcast #851 - The Singju Post",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcU04bDhpTTVqU2dQSkVpSm9DVGdfTUd0eWtYR2hMcTJMeHowNkFCZmxPdUdwVDc2QmRhOUU1OXg1M3NRS0hHQU91S055QWhfTFBab21PNExGTmpLWFAxYjRzdUJhVmpyUG5BOFBEdUxYLXFlZHBLcEFNa1laQ1hwWE9vV0tMd28?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-06",
+        "headline": "Ken Paxton’s secret weapon: Ted Cruz",
+        "url": "https://www.politico.com/news/2026/10/06/ken-paxton-secret-weapon-ted-cruz-01107868",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-16",
+        "headline": "Ted Cruz’s 2028 Path Runs Through Iowa - National Review",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rUWNZN0FnbW5PYk5aUC1ZXzZ3UlJKQmdNTFpLNU9WaTd6RkNKWVNkVVVtOFpRVTVMVzJQRlNadzdIRjBPMWRRb2N6R3hGTEF0V2VpOVpvcE5pMHdMaXZMak52VnBaWTFPNUF0UlNSU0c0R1dKcWRLYkxHWWV3emc?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Actively considering",
+      "by": "human review",
+      "source": "No launch; Kudlow \"suggests\" headline was not an announcement",
+      "url": "https://cabinet2029.com/2028-presidential-candidates/"
+    }
+  },
+  {
+    "id": "desantis",
+    "name": "Ron DeSantis",
+    "party": "Republican",
+    "role": "Governor of Florida",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote",
+      "donors",
+      "staffing",
+      "earlyState",
+      "softConsidering"
+    ],
+    "conf": "Medium",
+    "delta": 5,
+    "lastSignal": "2026-12-14",
+    "headline": "DeSantis Refuses to Rule Out 2028 Run After ‘Begging’ Trump for New Job - The Daily Beast",
+    "why": "2024 national org still partly intact; term-limited in 2026.",
+    "quote": "We'll see. You never know.",
+    "tags": [
+      "governor lane",
+      "retread"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Ron_DeSantis"
+    },
+    "evidence": [
+      {
+        "date": "2026-05-04",
+        "headline": "DeSantis Refuses to Rule Out 2028 Run After ‘Begging’ Trump for New Job - The Daily Beast",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdC1YZ0Ywd0JkZ05HdHlxY0xOZjFIekdybmlNeG9HSW5QNjF5YkptYk5zTVlyUDZmTXloNTRseTB5Qmk4MlBTYUR3NFJMY3M2TVhselR3bFg0dm5zdzdTVG40LTdkbGtjNnF2TmtRQldCTFJMZE9WYkE5bHZTWGhra3VRS2tCZlBjN0VmYmVoRTR4YmFPdWF3bnFqR1RhSjljTklCcVlNb2l5LU5WOTZhOWN4SUpTaHBGS0tpbkpkNHJ2MmM?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2025-10-27",
+        "headline": "Ron DeSantis in seventh place in New Hampshire 2028 poll - Florida Politics",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFNaUkpkenlIZ2xPSFdoZVlSU3BEX2FQaTV5VmMzbktpVV90Wmd0dXBLWEk5MTVORkp3b3pYSE91SGNZcFMzVUhvWnpVdFRDS0lKZUdnTllvaTRCWWhsalZOZXhSaGFHOG01SWs4b3ZLY2dtMERJbUt2YmJuR1JqOU81RTVZYTdmWkJ3OGlRaHdtb1FDdTR1OVk1dGswUmREa1Jz?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2024-07-17",
+        "headline": "Ron DeSantis tells Iowa Republicans: 'I will be rooting for' Biden for Democratic nominee - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNODI3dGlmYk1KYmVYSk9HM0JZaGlJcUJUTVNvcWRUa0FDQzZmbEVpTDJnOTZab0pBUFB4RDVxV0lDN1MtRjhwN1RsQWdXQkhiRW5VVmtVcWNMS1ZrclJ4akNwS0EtMndwbFRjcUprUmxNWjliem9pRUJRZjFHSFduN1ZhdzNCUVV3ckZfXy0tRXlqV0VmMm92UHdxX2tadmYxNTRabHpEUzdVN2o0RG1WdUl6SGtGNG9mTHhMTndDT1gxblFpSTVwNjFMRXJjRklYY0gyUXVoMVUxUUhtMTd2emN3bGJ3VlNXTFhkTEtYamZ0QXQwVm5hWWNINHNtTzVzZkFENi0yamQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-30",
+        "headline": "Ron DeSantis is weighing a 2028 bid. His former advisers have reservations - CNN",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JekwwRUoxOVNMSjBON2ZGN3Vla1dEcXpjVk5VbDBpZ0FDalBwTFJiNU5TR3pjaWwzMEtIUE8yTDI4UmF3cXFscnRYWDFwWHAtS2NuaHpqTFlsbnlHWFl1Mnh6QXpvdW1xVXNlNEJabnlfWnQ1YjZ3M0I1bm9SUWs?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "High"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdC1YZ0Ywd0JkZ05HdHlxY0xOZjFIekdybmlNeG9HSW5QNjF5YkptYk5zTVlyUDZmTXloNTRseTB5Qmk4MlBTYUR3NFJMY3M2TVhselR3bFg0dm5zdzdTVG40LTdkbGtjNnF2TmtRQldCTFJMZE9WYkE5bHZTWGhra3VRS2tCZlBjN0VmYmVoRTR4YmFPdWF3bnFqR1RhSjljTklCcVlNb2l5LU5WOTZhOWN4SUpTaHBGS0tpbkpkNHJ2MmM?oc=5",
+    "early_states": {
+      "NH": 1,
+      "IA": 1
+    },
+    "early_states_last": {
+      "NH": "2025-10-27",
+      "IA": "2024-07-17"
+    }
+  },
+  {
+    "id": "paul",
+    "name": "Rand Paul",
+    "party": "Republican",
+    "role": "U.S. Senator (KY)",
+    "bucket": "considering",
+    "keys": [
+      "consideringQuote"
+    ],
+    "conf": "Medium",
+    "delta": 15,
+    "lastSignal": "2026-11-24",
+    "headline": "\"Thinking about it\" — puts odds around 50-50",
+    "why": "Libertarian-Republican lane; rare explicit probability.",
+    "quote": "I'd put it around 50-50.",
+    "tags": [
+      "senate",
+      "liberty lane"
+    ],
+    "evidence": [
+      {
+        "date": "2026-03-29",
+        "headline": "Rand Paul says he's '50-50' on running for president in 2028, 'thinking about it' - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQTlrWGdOM2ZVUkxIRXJGbEFpZ0tTeUhBNG8tUlJLbnplalhEMUhidG9LTFRhdGJ5TGVDcmc1RW5acVMxUmxYajFGUEtDZENNMF8tQThDUExqckZyZTlqNXBTdkI2STl6eE9oMURZbF9ReWxPM2FKWTVCZmxhdDhfc2pJRmt1eDFOaHNhVkJWX0ZVVmE2YUVNekpKONIBoAFBVV95cUxQMmZrS1NmZzFabGktYklWRDZrMHBfRlRfUnB6UmNSSlhCNGFxY1BybW1fZHV6ckRzTVBUU0t4cklrVnFlVUh6MGcxdjBpNDFjVDcxd05kejlIaDJJdEJhczFueE4tN3RsbWJLQzk4akJKZXVHWk9sel81Z2ZOMEV6blRKQi1kODd5OElTbkM1NXBkYmxlMTFCdkFjQ1BsTjg0?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-03-29",
+        "headline": "Rand Paul says he’s ’50-50′ on running for president in 2028, ‘thinking about it’ - 930 WFMD Free Talk",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXBFbFUtUTZpSWV5NUxoVENWT3E1Wk9vMHhlR0ZCVEtLcVhsQWtxUUdmcGlGNndhbHIyYkV4WmFVMjVQbkI3eU9Ga0wtY2NraUk4bTZ3SlNOa19WZUpJb285OXZ5a0g3dThFV3B5S2FrT1pTUTdMdnZGOFFTZWI1SFUwc0NzMmo3SVZzZk5TMTNERjNmVERKTXRWRjExSUM0dVVPY2txU1BLYmlU?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Rand_Paul"
+    }
+  },
+  {
+    "id": "gabbard",
+    "name": "Tulsi Gabbard",
+    "party": "Republican",
+    "role": "Trump admin official",
+    "bucket": "considering",
+    "keys": [
+      "softConsidering",
+      "mediaBlitz"
+    ],
+    "conf": "Low",
+    "delta": 0,
+    "lastSignal": "2026-03-30",
+    "headline": "Would \"never rule out\" an opportunity to serve",
+    "why": "Admin platform raises visibility; non-committal framing.",
+    "quote": "I'd never rule out an opportunity to serve.",
+    "tags": [
+      "admin",
+      "MAGA"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Tulsi_Gabbard"
+    }
+  },
+  {
+    "id": "bacon",
+    "name": "Don Bacon",
+    "party": "Republican",
+    "role": "U.S. Rep (NE), retiring",
+    "bucket": "considering",
+    "keys": [
+      "softConsidering",
+      "consideringQuote",
+      "earlyState"
+    ],
+    "conf": "Low",
+    "delta": 15,
+    "lastSignal": "2026-11-19",
+    "headline": "Won't rule out governor — or president — in 2028",
+    "why": "Centrist Republican lane; also weighing NE governor.",
+    "quote": "I wouldn't rule it out.",
+    "tags": [
+      "centrist"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Don_Bacon"
+    },
+    "evidence": [
+      {
+        "date": "2026-09-12",
+        "headline": "'Yes, I would love to': Republican Rep. Don Bacon publicly confirms he is considering a presidential run in 2028 - voz.us",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWk1ybzlKMF9vc01vTjJ4ckRqU3BSMThIYXBIemVPaS1BVDZBdTJrQU12T2lvczBGMDNOM1ZDQTlyb25ZQXJNYmNKTmRIZkhaNmtIT3hCRlJaOWZzbkJVaTV5SU9zc1lfdjV2VkhwYWsyeU04RzlzdFZVTVpWTERfM0g3SXZlZ3FwRnljRk9ObTNSaWhCSU5UQTI3MEtaX3BNQmZvUkxjT2JuR2MtcTN5cFVxUGhDSFI1UzltZmpEMWVnM3ExN1JKZGRCLTZNZ0xzYVZiOWxjQUtveDhjWVZhTWRleTRlYzExLWFlZThlYw?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-12",
+        "headline": "Bacon says he's mulling 2028 White House bid",
+        "url": "https://thehill.com/homenews/campaign/6085724-don-bacon-considers-2028-presidency/",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-11-19",
+        "headline": "Nebraska Rep. Don Bacon weighing presidential run, plans to take message to Iowa & New Hampshire - WOWT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkR1Q0xUOHNSMmUwd21Bd29FdnIwTjNDZkprNUVjblROTDdsc2YyaEpaLWtWWmNSZ0M1ZEhMNDFUdmNsb2ZUallFODRvczZmT0xWNTFRcENEV3BXVUlncWNmVXB3S0xWZzVkaGdycVhQTFc3SHh6MzlmcXZBLUVDaUY4SlFpYUxyVzVoOWlTNmNEaDQwQ2l4d3dvSEc5M0p0azBYeHY4T3V6MjJWWkJLa0hYdWVzUGw1SVFN?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-09-12",
+        "from": 1,
+        "to": 3,
+        "reason": "'Yes, I would love to': Republican Rep. Don Bacon publicly confirms he is considering a presidential run in 2028 - voz.us"
+      }
+    ],
+    "early_states": {
+      "IA": 1,
+      "NH": 1
+    },
+    "early_states_last": {
+      "IA": "2026-11-19",
+      "NH": "2026-11-19"
+    }
+  },
+  {
+    "id": "lemon",
+    "name": "Don Lemon",
+    "party": "Democrat",
+    "role": "Media figure",
+    "bucket": "considering",
+    "keys": [
+      "softConsidering",
+      "mediaBlitz",
+      "consideringQuote"
+    ],
+    "conf": "Low",
+    "delta": 0,
+    "lastSignal": "2026-11-20",
+    "headline": "Sky News Australia. . Former CNN host Don Lemon has made another bizarre remark, this time saying that MAGA is America’s version of the Nazi party during his appearance on the Can’t be censored podcast. - facebook.com",
+    "why": "No party structure or office base — celebrity lane.",
+    "quote": "I'm seriously considering it.",
+    "tags": [
+      "celebrity",
+      "no structure"
+    ],
+    "evidence": [
+      {
+        "date": "2026-06-22",
+        "headline": "‘Where careers go to die’: Kamala’s bizarre word salad on Don Lemon’s podcast torched - Sky News Australia",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdVh5eVlyQ2ZuZzFvMXdDNHVFU04ya3Z0NnBjZkhqZ2N6SUc2d0I2RWhlOG5hdTVET3U0c3lodDBoNmdxVDB3eU9zTzA5RWx6QmIyeXNlMXlGaHJocG1iNlNsbmNBNkt2bmZLNFZyU1owLVAtaW50ZEZJU2RTZmRVcjE3NzBuaFNYNzNzc2RpTDdnejlXWldPU1NXMVpaVEpXb2hQeE1NVkJJam8zanpvMVdqVDVFMW1RQzV6eERMX2JoN25SYzZfVk1xWUdfUkMwNjJjMEhSblNlb3J1TU80b1pvQ1JxUk9lWEd2SVBGd9IB7wFBVV95cUxQdVh5eVlyQ2ZuZzFvMXdDNHVFU04ya3Z0NnBjZkhqZ2N6SUc2d0I2RWhlOG5hdTVET3U0c3lodDBoNmdxVDB3eU9zTzA5RWx6QmIyeXNlMXlGaHJocG1iNlNsbmNBNkt2bmZLNFZyU1owLVAtaW50ZEZJU2RTZmRVcjE3NzBuaFNYNzNzc2RpTDdnejlXWldPU1NXMVpaVEpXb2hQeE1NVkJJam8zanpvMVdqVDVFMW1RQzV6eERMX2JoN25SYzZfVk1xWUdfUkMwNjJjMEhSblNlb3J1TU80b1pvQ1JxUk9lWEd2SVBGdw?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-17",
+        "headline": "Don Lemon Says He's Seriously Weighing 2028 Presidential Run - Newser",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTFib3dOR09saVZlZndBbUZyYUNMV3drbFNWXzVlTU41ZEVhaWU1M2xFRjk2ZTJfTVlYZlpyYjlrV3dmbFpnVk1PRVBqck5ncm04Wnp3c0VjSmxLcG5IQnlQV1ZpOEdiTWJ3QjkwUktqU2t6QjN5dUltRy1PUjRXbXhaV3lxUFpBQlQ0d09Bb2UyeXB4cVJJb1pFRlkyWHliSnc?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-17",
+        "headline": "Don Lemon reveals he's 'totally serious' about considering a presidential run - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanV1UThEMV9JS252SWRKQk43Mkx3dEtGUHY0WC1pRUVPWHJvNEN1and4VVR1Q1ZfQzNmd2Zyd1dYcXBGWERGNUVkLTFvcEJ0WEZ0UW1KVHJ6Qmk1U2xKRDM2aFVTN1ViZkpxbXo5QTRCbHcwSUEwalZCRjJmQ2haS1JrSTJyUGdvR1k4VzVwMVNGdHltdFZR0gGcAUFVX3lxTE1OaVZyUHVIdHFfSHBZaDk0ZlNlVkNBSGlzbEljVE41Z1RRSW9qRDdhRlh3UTI5XzR0V2tuVHdLR0VLTHd0cmtNZnJ5bFpCU0RzU09XdGdWUjNOTkFtd2ktQnBwVGVKd2RTVmxUUkxMcWxfNE9FSnlCTG9scW5aTEdyNnF5ak5zM1Yzd3VOaTRpc0YwMHdaNWhjaGdpbg?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-20",
+        "headline": "Sky News Australia. . Former CNN host Don Lemon has made another bizarre remark, this time saying that MAGA is America’s version of the Nazi party during his appearance on the Can’t be censored podcast. - facebook.com",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmd3eWdiNlFOVXpYdEpZYlZaTlc4ZXJOM08xb1M2OUo3cFhNV2tZY2FoUHFYdGVtMUVOaTl6d1E3YWs5SWVSbHBGYkJvRjZpY1htOEtJWndqUC1RazQwTEIzR3lqRmJZSDJ1eFdBWnlxVlB2ZEFjV1NLdXhMM1NuQV92bWdCM20wNE1RcUlpdUVMdnFCWUhTOUw4Q2RjOHNtZGVMTFZTTElJQ3BnX19FdmpubThrS0x5eDRabW5HQXFybFNmeXRzR2lmemhEd2t6ekRuVDRMM0lYRy1vTENCMg?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-16",
+        "headline": "Don Lemon Says He’s ‘Serious’ About Considering a Run for President: ‘People Keep Asking Me To Do It’ - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3NmaHRnVFowcmNmVHJjSUpEM2RfNEQwMDUtOUEwLTdpa214c0o0LXpnVzNVeFd3d2Q5VGFxT2wyRzIzVklXWFBQQ01TbDVkQWs0VlNCX2dnV01hWDgtUGpNUktONjhwQl9fU19felE0VEZEZ3gta3FucW8zenFIWEc4V09BeWZBNjRWMWhPSkhpdTltaGhuM2E1QVdoVHAyV3FNcUhLQQ?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-16",
+        "headline": "Don Lemon Says He’s ‘Serious’ About Considering a Run for President: ‘People Keep Asking Me To Do It’ - aol.com",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc0s5cU91VXJVUnBnOXJJVkkxNlhnNF9wLXlVeGhpbEl5Und4dENpWVhXdU5KU092UHpXYWFycjNHT05xOUQ4NEpPYkQ0Zk1rMWFOTVRUUnJyYnAzekhyc2gtcXNvTG16ZFBWNExNeVVLTFFCNTNGcWluUUlfMFU4dFQwOUQ?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-16",
+        "headline": "Don Lemon Says He’s ‘Serious’ About Considering a Run for President: ‘People Keep Asking Me To Do It’ - Yahoo News UK",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEgtaUktY2M4aDNwa3paSTNIaEg3aGpueERNenU1b3Nkd0M0akZ6N3V4eTFtS3BsOEtVS05kM0xtWkpBT0cxQzlyeF9OeHY0ZEN0am9zdGgyQ1I0eEl2Ni1ZVDZWTWZPWkx1dmlpOUVtTkthMmNBcVRBelZ2NVA5WQ?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-17",
+        "headline": "Don Lemon Says He's 'Seriously' Thinking About Running for President: 'I Actually Think I Would Be Really Good' - aol.com",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fMHRjeGhxWVh0dlMzREw1MWRfb21sLW1RT3Y5Mk8tbHNkeFZMMjlOS2oyTWdScE9HaEg3ODR0ZmlkQ19pOXczZXAzWGxHaE8xbk9NV3pkVWk1TEhJcGktbUFJRlhCM1hZWkptbjFOS1RnOW5ZOU1JMVhmWmk?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-07",
+        "headline": "Don Lemon Still Considering A Presidential Run — And The Odds Are Higher Than You’d Think - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMklmY0RyNkxFSmNxQkFFOXozUnB5MEdyWks2aVRkU1hvUU9iRGZpN1pkYmF6U295YkVRYVpKcUJzblFMSUxVU3RZWm5CMnlkTVJGN3dPcV9PV1pScy1zU1NZTGxuZm9MZlY1d2E5WC1RWmJDdllyTmZRbE1mdE9CMDBtMF8wN2xtV01TYQ?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-20",
+        "headline": "Don Lemon gives condition for presidential bid",
+        "url": "https://thehill.com/homenews/campaign/6233077-don-lemon-presidential-run-condition/",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Medium"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmd3eWdiNlFOVXpYdEpZYlZaTlc4ZXJOM08xb1M2OUo3cFhNV2tZY2FoUHFYdGVtMUVOaTl6d1E3YWs5SWVSbHBGYkJvRjZpY1htOEtJWndqUC1RazQwTEIzR3lqRmJZSDJ1eFdBWnlxVlB2ZEFjV1NLdXhMM1NuQV92bWdCM20wNE1RcUlpdUVMdnFCWUhTOUw4Q2RjOHNtZGVMTFZTTElJQ3BnX19FdmpubThrS0x5eDRabW5HQXFybFNmeXRzR2lmemhEd2t6ekRuVDRMM0lYRy1vTENCMg?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Don_Lemon"
+    },
+    "history": [
+      {
+        "date": "2026-07-17",
+        "from": 2,
+        "to": 3,
+        "reason": "Don Lemon Says He's Seriously Weighing 2028 Presidential Run - Newser"
+      }
+    ],
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Actively considering",
+      "by": "human review",
+      "source": "No launch; \"gives condition for presidential bid\" is conditional",
+      "url": "https://cabinet2029.com/2028-presidential-candidates/"
+    }
+  },
+  {
+    "id": "buttigieg",
+    "name": "Pete Buttigieg",
+    "party": "Democrat",
+    "role": "Former Transp. Secretary",
+    "bucket": "soft",
+    "keys": [
+      "donors",
+      "staffing",
+      "mediaBlitz",
+      "earlyState",
+      "softConsidering",
+      "consideringQuote"
+    ],
+    "conf": "Medium",
+    "delta": 13,
+    "lastSignal": "2026-12-12",
+    "headline": "New Hampshire presidential poll puts Ocasio-Cortez ahead of Buttigieg among 2028 hopefuls - Scripps News",
+    "why": "Back on the trail and openly weighing a run; consistently near the top of Democratic primary polls.",
+    "quote": "",
+    "tags": [
+      "establishment",
+      "polls-high",
+      "NBC News"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Pete_Buttigieg"
+    },
+    "early_states": {
+      "IA": 9,
+      "NH": 4,
+      "SC": 7,
+      "NV": 1
+    },
+    "early_states_last": {
+      "IA": "2026-05-13",
+      "NH": "2026-09-22",
+      "SC": "2026-08-22",
+      "NV": "2026-08-18"
+    },
+    "evidence": [
+      {
+        "date": "2026-07-24",
+        "headline": "New Hampshire presidential poll puts Ocasio-Cortez ahead of Buttigieg among 2028 hopefuls - Scripps News",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZnJILVYzcldkMEQ4QVdrdGU5N21TSFdoS1E3a2JCYjVHaWJpZXR1M2FjS0FQNXhjWkxualdmS01aWlh1TFZMSXBNSGhMQldFS0ozdTBjUlRiRUxrV191eTlyOTBsbE5LNndxdFNHazd3Y1ZwYjlUMFVOYUJaazlvdzJXTlZpRlI4MUZKa3hhUDdWLVBRTXRaeFV4Z0taY2JRVkNoeUprV2p1d29mZlN1ZlZXYU9KU3dydVM0SUZLclRfMVlONHJF?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-23",
+        "headline": "New Hampshire poll puts Ocasio-Cortez ahead of Buttigieg among 2028 Democrats - KXLH News Helena",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1IwaThNSGdNZmpFX1pLUjhFTUYxcldEd2tiX1IzNTBEZU9Xei1kMDF3TUNaRHl3cGVoV3dpMTQyb2ZPeXcxWVN1Z0hKakU5cThReTNhSExaa2dzQVFhZ2xfblpTWlRRbGFnbnVuMWFPQ3c5R2x4QnhYODNPbHdBVFdFcDhBdUR5cFFXUEdlZVVoaEU3OEdubXlqS1dTZTZJR21NOXEyT2Fib1BmdDI2cExFRWczRlR0ODdfd3dR?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-02-11",
+        "headline": "Buttigieg to headline Iowa town hall amid 2028 speculation - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWFA5YTdkREUyblMtZG9xM3VaVzh1cWxPWHNib1dJd0RDdFNHelk4Q1RmeWlJbzEwSUVtSGZDaVNJbk5hdmlTZ2tsYnNVZW9EVWQzM0pnYWpsZjh1YW9CT1NkT1hlWUxzNmRFajl3MnJZVndJd25NZl9wSUtHcWY5RmN6eDFjN2dLTVh2WU5FSjFocVpLYXJNYjRNanVSWmdLTDVCVlZR0gGrAUFVX3lxTE1oTk9naVVmVHQ5WDZHdVZ5djhkV2prNmZMclJOaDVIWnlkeVFQMVdJSG01V0ZmSXdEOHFqQk5MNkVRMXNqQWhBbkZ1U3J5X3dhVHA2V0VkSEVqYVo0ZEIteWNTXzFXWTcyM0xrX3pKTm1pSWhiMjJFQmVtTHp5NUdXbWp6ZjlfSzNrTDNQOUtVWjM2UVlUZ1BDNjJxUG9JUkg4UWdrdGhWbllwdw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-10",
+        "headline": "Pete Buttigieg to headline major South Carolina Democrats conference - washingtonexaminer.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1d0dkthR1dXdmRBc2t3VHM1V1FkVXY5bjRZNGN0bWlEM05kQkdmN25velpPWHp0cXZpakpvcHZoTjR0LXZLMWZMM3ctS09SS0FsbnZnTDVhSXQwemxMV0gza1poU2VwU1dxaWcyci1WWWRkQ1BCMGhjZ0pSVEo4eGZYczkwUHJMTWxYMkpsQ1RIdFVCSzlLXzRhNFc4YzlISzFPS01tV1lJWW1VX3pzMF81NjY1R0Y4ZHBfdw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-13",
+        "headline": "Pete Buttigieg talks potential 2028 presidential run during Iowa visit - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYUtPdjd0R1o0LUVIWXZKMm9FTFJ1c25mejZvU0o4akNSbWJxTWZPeUJYWFQ5eEROeElYTUlqUVhOVDRoTEFOMFhIalpkSHdKNS1UVlRhRTJaNDV5ZzY0c3phVTFFaFZPbGxGYzM1bUY0ZU53LTVMWnBVb2VXMFFyakFEbUZfYmE3YWhYMkVGcDNQSV93QndQdXhOWkc2RDZyNnUwblQwbGZwLW5tT2JLZEVxbm5BdEt0V1Q2cVg3RHV5OWpybGdBbEdlNWRYVDNWbWc?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-18",
+        "headline": "Why Pete Buttigieg thinks Democrats can flip Nevada's only GOP-held congressional seat",
+        "url": "https://thenevadaindependent.com/article/why-pete-buttigieg-thinks-democrats-can-flip-nevadas-only-gop-held-congressional-seat/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-23",
+        "headline": "Pete Buttigieg returns to South Carolina as he weighs another White House run - AP News",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGRqUjN0ODlLTkQ2Q0ZldXRMb0llSEQxVklHWF9Wd1JpMWVwTUIwRGRpWnNRRmFMWXYzaUxESVd6OVVwSUhBbmx3RjJFdGxZWlJzRlZ5LWM3VW15Q0JWRTB5RWQ2Mzlxa1dzcGNudEZPOFBWNzladk5QWHJJNFVuM1FPQ3c3STY3OXFoaEtqbUxEbUlYMHlUSmZXcHJwckVjNm9pZ0VZVWxFMTg1UjNDTkRn?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-24",
+        "headline": "Buttigieg returns to South Carolina as Democrats begin positioning for 2028 - Straight Arrow",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTU3aVR6REhMNm01a1lsUzhqNGM1NVo4dGxmWXRXZGx5M2tBR19iUGlxYm0yNjZuSDhRRVd1M19RMGhPNFJaZVNPNnE4V0htdmtNMFlaX3E5MXA4YmlCMWsxR1kzUUgxNlBEVlhKR2JNWlo5RGEyd19yX211akZwQTJobzJrRGJ2VG54QmJLcm5WMWg0Zm9rcjgwTQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-23",
+        "headline": "Pete Buttigieg returns to first-in-the-nation South Carolina with a fresh appeal to Black voters - CNN",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFZZUTRTNU9RbWVoWW9XQlJDVEVrZEhJMC04a05KN2xnVE9RbVRJLW50cDl4dS1DVFBNalllQi1RdUh3ZE1GVEhaZHhsWl9zYklJV0V3cjlLdGVYQU4zZnMtWjB3VzVSSlBXNXVsLWV3VkE2QnBzUGNnVVlzU3hFS2hPZzB1SU40SEE?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-22",
+        "headline": "Pete Buttigieg swings through South Carolina as 2028 primary draws ever closer - Post and Courier",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZjd2RVlHcHd2dXAwbU9QM1hUY2M0N01UbUxpQVo4Y2h6RVFDWkZtZE0xX1V6eFF3Z3BBWmFtRnpHbF9SakE4RmZTQkxpQjVFSGV5R19JQlU3SUxHX0lVNTJVMDYteGZlRG11N2hrZnNqcTQ3b0NWT2JsXzJNNkNoVnluTVJETy1pZnAtSHNTZjlKVE1DVEJOcXJoaHpqVkV6d0dkdW1UV1lVU3lVYU15UlJjNEtKemRseXFROXE5ZlN3ejdiUEt5Wi1rTmRTc0NBdWFPdA?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-22",
+        "headline": "Pete Buttigieg Headlines South Carolina Democratic Conference - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWV2OGduZ3l5VkRnVWNjYUJlM1NCNVl5TzlWVXVEZ0U2dHBWTlFWRVdNd0FxbERDYnJaSkdkUVp6MVV5LWFrTzVYTS1lYnc1TFFZd3JXbnVyZXpzVHBITlVPOGhWa29QekpxV0Jkd0xwYW40SzFIUV9objAyZ21qVDFpUkRSY1B1cGpLd1NrYTYwNFlaamRUODE2UXVlOWJjQ2dicTllVXBsSXpjMmQxMQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2025-05-13",
+        "headline": "Pete Buttigieg Town Hall in Cedar Rapids, Iowa - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSURSV1dQNmFxX0UxRk5JVnIxek83ckVVYUQ2QU9LMW1rQzE3cUdoMW9zamZLT3NJRHNGY3kyakhLQWtLMFdpWC1pQy1ZVXRQeXFIN2ZOWHNRNFVtY0tIX3M1RTVTSGh0LWFHOExWb0RVZmY2QU1xeDZ5Wk9qbl9BWm82X1pMYjgyVEhjQUhSZHMxbkZnSlV1TklCbTR4dw?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-22",
+        "headline": "Pete Buttigieg doesn't rule out 2028 presidential run - unionleader.com",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd1cwX1V3dUdId2kxRmhOdmI1SmsyZUxrNWZHaGNNT3FDb0ZrZlJsdHBuX3NqbVV5Tzd1TE9ZdzZweTlGVHE3OXJmNkptcTBjbERQUlE4dTJldnpMbFZscmFSLU1BR0xpdGZfOXpvUlp5dnJFMkFKYXY0YzBOOVhEdDVGSFRBWkNtZFNpRjU5d041OFVXdUwybzdXelNFMWE4NE15Z0dsX0ptaWU1cHZXTklhSkozVHJsZmdxUkE5VnNleXh4RHdqMWtRZFdZOUxCV3pZZnkxeHZYamEzTzZ4MC1ERXkzM245?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-22",
+        "headline": "Pete Buttigieg doesn't rule out 2028 presidential run - New Hampshire Union Leader",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmFSRFV3YmY5Qjk5R3dPTDlwQzRxbldhaEJOMGNSSkgwS1dQSXFnS2dUN19nUkE4Vm5seExibVdfbzd4LW5EbFBhZDIzX3FtMkdCclNiYXNPSmRlUzl6TUlqazhxVUh1MXR2anBfS1QtcXNVaFRIdy1WdzBZNVZjWXJmOEd0NzF1Ti1sZTg5Z1VFM2NsUEZCdk9TbzlNejdPU3UycE9R?oc=5",
+        "keys": [
+          "softConsidering",
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-05",
+        "headline": "Pete Buttigieg will rally Iowa Democrats ahead of 2026 midterm - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcnUwNFo4aS1Qc1ZGZnQyRHowVVpNZ2pYMG1mYVN6bndmSmxIVXFjX1R5TXAxMTNMRVdIQkFqR3BiVHFTUTFFYlVDTEhIUEpqVDhiTVFFOUhCRlpPcTJZZXFSc0d5b3AyRmtaRGE3YURteG41SnhWUFVZOUR1aEFxdF9adEVmVFo1SEt5M014MG5hV2t0U0ZENUEtY2o4ZUU2X0VIb0RkZy1iYXVDMnU4dVJuNW5JRVlkOWgyZ05FUkFibU9zWjd4VVNmMUdkTm5iaUNTMDNlbDJYNV82YndqekRYY2FlLWc1LUJHOE5jUDNacnlm?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2025-05-13",
+        "headline": "Pete Buttigieg returns to Iowa to 'campaign for values,' not run for office - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVdTSGVoU2xFRkw1LUk1N3ZUOUcwX2s2X2pYbjc4VWhsWTBMZDYxcWNSU0ZndUNzN3NKZnhkX2lPVlNBWWQ0bmUxdlVITWZ1QXhXOUpyY1Y5elpSeFdIaTNlNVdxYkdHTDIyWU5GX0p1ZEo0UFpJTGd1NHpxTHI5cXRRa0Q2ZUdRakwtWjBZdWMwYktGZWRDWEdlNGxkSjRYRUFJU2w2ZThGTWlzTmdpYWtYRWRaOFFsZm9jcHZiQi00S2NodXU5ZlcyZXBYVFNjcFVRWjhrbm8?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-11",
+        "headline": "Pete Buttigieg, mulling a presidential bid, announces a new book - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkNlUmtUdXVpeHpBWWVXbW43dm9UUU96Q3JnMUQ0eFpRVDFzLWFicXFRWVBPQ0ltWThLaHFTNDhNQXBmLXNWNEJqN1BuVnRxMUpZX1lpRDZ3TXljM05HSnIwWTJxNUFKSk1tR0tTT3VnemZ6WHllVURUU25Yb2NqeVpYanh1cmJGM0ROMVlKRHBwbW14WDJsQW9SaVdPeEdSMXBrWGFndkpxTmhwODNv?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "High"
+      },
+      {
+        "date": "2026-11-19",
+        "headline": "Buttigieg allies launch effort to back another presidential run",
+        "url": "https://www.politico.com/news/2026/11/19/buttigieg-allies-2028-campaign-01174766",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-19",
+        "headline": "New PAC launches effort to recruit Pete Buttigieg for president in 2028 - MS NOW",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVVVLWg1MHVPLUdaSWJ6QUNZRWxwOFh1b2ZZZjdzQ1pWWWZLMHlGeEx3dlRYQ1FmMy0yeWlfWXRZcnZsaW1ZaHd2REFkYmRkMzRHa3ZNdEhzaF9jdm5rYndiVF9TY3J4czJHa1hUV1BaUTJyYlllV09lbVk0TDRDMnNEY3hJQ05leFc1Z01EMVIxUQ?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-19",
+        "headline": "Buttigieg supporters unveil Team Pete PAC ahead of 2028 vote - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjh6Wm16MGlmYTM1V0xvS016cmxzNG9GeHBWS2xPWms1Nl9rQ2VUSU1ZV2U5Z2JzS0pBTER4bDhWblg0WWdFVkwxaDVheWFWX1ItMk5hVnZSREpxVm55enA3ZmFBc0NOc1dYcW9xOGh2em9QdHo2amt3VGt6eVJ0S0EwZThwUdIBiwFBVV95cUxORVJqM1FmNkZTaUV5N3JMMFZxN3BaQXpCQ1Q4M1dCQUFadk9mbkdXTEh3eEpoT3BFS2psVHZaUGlxVWg4dmE3RndraGdCTkxUWHgtUWcwazVtY08xSGpqZHh4dHNEa3NienRfZHd2QW1DTk1NaWFvVzFhWGtSQWFkUnFvZGR5WjVEQk5F?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-22",
+        "headline": "Pete Buttigieg Headlines South Carolina Democratic Conference | Video - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMWprVU1BTXJCUmYyRWQ5YWhGRHZHeHJ6d0s3S1dQUTNYekNRTEQwdHFoS0dxcG5ENGNYdWNHSTRRN3ZaX1R3ODVWeDhPS1ptanJQNEFTUzR1RGtOMkxIRS1OdWZkeVdBZ09vb1M2bU82VTZTaUZ0ZThscjhIc2xJR05TeVhVX2JXRHpRLUFVVk15SVB5Ql8zZlBHSUcyaXdESjg0eUJvRXRqSnBUODAtQzRVQQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Is Pete Buttigieg's book tour a sign he's running for president in 2028? - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGhTNVQwaUY5X2ItZmwwOXo5TlIwQTNVektVdm9oanh1S0EzdzVreEdMQ3VjODN4SXVDNm43QzJsajJ4WlNuOEpRQVFpV3hyUjVQNDVIeDlveUJHdTA0eGpTN2dCYWdlY3NqVktUTGNxdGdZUGFsNEZfNFdNblpfLTcwMkpyOTFaSFVWOW05R0w1MHdHODNxTnpRMldEOGVhZHBOc2ZsSFdXbzNkZTVWTC1jNm1oM2FyU2pKUmV4LXdfSVk?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-12",
+        "headline": "Majority of Pete Buttigieg’s book tour sells out within 24 hours - NewsNation",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93NHozZlhqR21HbXNmV296WVN5YUlYVkpsZkJWaEVWNFRGSzVKeF9ZcTVGVUp1cG9fcUx3bUxKNVdFS0tiNmJKQk9YQjRHZWxmN3dVNU0wcTVidXh5YlY2dk9yUDlsWUphYU0zTVdlcTB2dEF4SWxZdlVqR1DSAYIBQVVfeXFMTmZJRmJ1a0g5WTI5M1pYRHM2OHc4ZkFUcUNCZk51S2RkU095ZENKQ21sUF9hckdiVk5iTW9Tc3VmN3hxVFllTUhXNjlHa1JLSk9XUkRrRXhqWDd2TE43STNwNDMtaWQwRGdqMG8yNVp6bUxFZHhFX05DZVFrZFlJTkoyQQ?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-13",
+        "headline": "Pete Buttigieg endorses Josh Turek in Iowa's Democratic US Senate race - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMUVrSG02UUpyTUwyOEJSWFVrZ3RGRzRtMlNJX1laQjRnN2ZEWTI2MDEtcFd0Q29xY2tXNXZIVThWQTJFQ3lpOThDQkVxb3hON1FtTDhNbkVEeWxJdEtPbnEzT29NdHVXclNlcTNUNVR1MWN0V3VXUm1SeFhhVXFPNDNmSGtUUE1wb0UyZk9iUDZNTVpTZmQ2TlRpSDFaZVNTeEdGQkpzQnpQaE95bmdLNzI0X1g4bzhxQ21jb2RxUjZ3LXFJQzdNUVE5TkVSRXhJNDhZTDI1SDRLS1NaclpURXFwTVBsQ1hr?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZnJILVYzcldkMEQ4QVdrdGU5N21TSFdoS1E3a2JCYjVHaWJpZXR1M2FjS0FQNXhjWkxualdmS01aWlh1TFZMSXBNSGhMQldFS0ozdTBjUlRiRUxrV191eTlyOTBsbE5LNndxdFNHazd3Y1ZwYjlUMFVOYUJaazlvdzJXTlZpRlI4MUZKa3hhUDdWLVBRTXRaeFV4Z0taY2JRVkNoeUprV2p1d29mZlN1ZlZXYU9KU3dydVM0SUZLclRfMVlONHJF?oc=5",
+    "history": [
+      {
+        "date": "2026-11-11",
+        "from": 2,
+        "to": 3,
+        "reason": "Pete Buttigieg, mulling a presidential bid, announces a new book - The Washington Post"
+      }
+    ]
+  },
+  {
+    "id": "aoc",
+    "name": "Alexandria Ocasio-Cortez",
+    "party": "Democrat",
+    "role": "U.S. Rep (NY)",
+    "bucket": "out",
+    "keys": [
+      "donors",
+      "mediaBlitz",
+      "softConsidering",
+      "earlyState",
+      "consideringQuote",
+      "ruledOut"
+    ],
+    "conf": "Medium",
+    "delta": 0,
+    "lastSignal": "2026-12-11",
+    "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News",
+    "why": "Announced a 2028 U.S. Senate run on Dec 8 2026 and passed on a presidential campaign.",
+    "quote": "",
+    "tags": [
+      "progressive",
+      "grassroots"
+    ],
+    "evidence": [
+      {
+        "date": "2026-06-05",
+        "headline": "WATCH: AOC leaves door open to 2028 White House bid: 'Maybe, maybe not' - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORC1xTjUya3dieWxVWVl0UEVLNDJhTWIta3g4eWtDQ1BoRzV4cWxLN09UakZuckxYcVR6T1YtOTgwN3pDbFV5OG9uM0lkM21Eb0l4Z1VqWXlGZlZqSUdJMnJVWUltQWpqWXVDa21PeG1oRlVmVFpKcHZlOGQtSDVHXzNtMUxLNFlBREdmMWl1VUxhTno2c0I40gGcAUFVX3lxTE90MU84ZmNuRllEMWdFZV9wd3B4UXhDUnN5aXBLS240YnFTeTZBSGYzc3A0SG95RE83a0IzQ29mRGQ4RkE4ZE82WERHNmlWaFVrUWNQdTdFd3g4ZlMwa1R3TEZCMGZMNG1HNlNmdzlVS3N4T2t6VFdXbWJpZmZFUWdydDB3WUFlVFZsTGNmVXdGTHRhblZWaTJya0hrbQ?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-22",
+        "headline": "An Early New Hampshire Poll Finds Democratic 2028 Frontrunner . . . AOC - National Review",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHhoNTFIX0VXaUFxOEtONzRuVWlmRVlRUFcyZVNjS3FHMDZwNnpxOEtqakxMZTJqSmd1Vi1DdVlYY0hscTh1TTB1cE9zb09rcEpmMXIwNXAyTVh0Yjd5SmVDeEFlOV9McjZhYW5kazBiY3ZsYjlzcnl4RDV1Z3h1ZF9qcWVpM0tERlJRT3dIVmRjTUVWTHp2bzJOb3BiNEgtMC1nZmZCZ9IBrAFBVV95cUxPSHl3TG1BVG03aHRlUUhtWmpMdFhYeXNRc2QzYjFNSGcyM2sxbnRnV2N0NVgyNWJxWVZ5SXdGd05FUDFqMExpUGFrYzNGcHU4Vzk2Y0NNeFdLQURTMDBSZmw5Q1dWcXpXRHZ0alltWUlqOXU0QjlKWUphZjJsS0s2TUpsYnBMbU8wSDdGcEhHcjI2Yzl1b1dXUGdaUFBFV1pTeGJDYmZkdE5RSktN?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-22",
+        "headline": "AOC picks up steam while Vance loses ground to Rubio: New Hampshire poll - Washington Examiner",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWEMtQmxHRFRwYWhUTXE1aUJ5SGx0cTU4eDVMNE5STXZteWlPNnlDQWtmUVd0WHRPaXpFaDkzOUU2aWdCVjF3LXdvZ2FaRW43TTVZeTY2NWpCUFNGZWEzeE90Y05uXzdFdW12ZWg4aEFSczZEbnhydnBrWU9qbE5ZOG9Kd0JnMk1VUmJFSW9DWjhNYm1xYTRFSG5CU3FKcXprbVNWa1pqc2h2U0ZpdGpNN0ZBZ0xhaUp2TDBXNUFUbUkyNzA?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-23",
+        "headline": "Ocasio-Cortez leading potential 2028 Democratic presidential nominees in New Hampshire survey - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82dnNKdXhocTI3Wnd1cTk1T2hzQUZ0OUhNQl9hNXp1SWEtQ3VZMVo4NEROcXZ3bVpBaXhVekdCUGxISUtmRVU0b3MyYjc0ZFBhQTlBMk1ybmFxT1hiQ1d2Y0J5VnRSRklfTHNFZ2U0eW1WSlgxSlhHeFZMdkFFNFnSAYQBQVVfeXFMT1dLQ0dQTm5rZWVha1RKcnpJUHBmMzdhd25ocTZFemNxRnhWY1ltQjVhTW9zX1duWUpFZzlXUzNSYmNGT0x4QmMxQWwya2RzaTdaZTlWcWliZTNoUzJ5QVhMdU1DazZSSjl3S21iRHJoOGdJR3RkWlduNVh0dmxmdXl2aXZp?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-23",
+        "headline": "WATCH: AOC won't rule out White House bid after poll names her Democrats' top 2028 pick - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWNPQ0Z5MHdHS3lpS19tZFI2ZXBKNE1IakppNnJySlNBMmljMFNnOXg0TVRobUFwaEQ0MzlpX05UdFM4Q2JjQnlNWXd2Z2dYWi14WkpyTUlMMWltMUJVMW5SUXJ4dU45ZzByMHFBUmFJaWtpM2M4a2xpUnJxa2FBRnVHUG1QVjVORnlBY3o5d2Uzamw2Xy1aUXZGWFQ5WkVYQi0ybmlhb3dhVk9GeVlSaHlpUG9YWFRY0gG-AUFVX3lxTE5ScjdIc1phN3lYUzdISXBhd3JtMGRyWWxVYVF3blFRSnZPQjF6UlYtdG1VdEUyRFVyVWlNTWNJRmtXSGdqZnZnWUd1VmU3V2VDXzRvYjNHWDlWaWk0dXlyT0JsTlRPNGNjVzUyeHRwRUNwNE5RZ0dDZ0RHR0ZWZ1AyYjkteWlKc25Xdkc4YWZhbnVzS01BUm1aOUtjY3VqRVZzZ2g2MVQ2UXc4TGFWdXdpLWRwakhYU2ltRlFzZUE?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-26",
+        "headline": "Alexandria Ocasio-Cortez leads 2028 Democratic Primary Poll in New Hampshire, 'humbled' by growing support - Sinar Daily",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObVUtYnQzeW9EQ24tcGlvQ1paaGVMU2NMYjVtb05uSENubndTdERmMGpoNGpGWXRVZWFsM2xXTHhCdno0RnRLX2owQm9BdDdnUnVoaGRTbHgyUFA1QjdCdmFLRFpveTBodTZaSUVtQ0lUUldnNmVXa0NuaFZiSUFHcnN3ZDNhSWVGWFgtODU5YklBM0RmN0J6Vkx3RzVBR2pSSlhyQzNWZGdIT0xIa0lKcUFWbW9wblVFTVM1VFhlU2Q1M2kxb0VzMg?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-09",
+        "headline": "Ocasio-Cortez says she hasn't ruled out running for president in 2028 - Statesman Journal",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVGRjZE5TS2tJYXhacTJuaU1LR3NvbV83MnpWN19wNi0tNC1vWVQwTzU2YWxtVzZURnNkRUxkb0hXN2hQc3U4eC1RR0N1YTNhT3hUekN1Y2hTQ0NWdzFkcUh2UTlleWY1LTdHNXhBVW0tVWVFdF9CeEdTR3JrQ0ZHWTJ5LWRQUmRLVmotLVVtMVRDc3YxWGpjZ3pRTG1rOVZqd1h5OVRzM0xuZ2FIYWdoNkU4eXp1Zw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-09",
+        "headline": "Ocasio-Cortez says she hasn't ruled out running for president in 2028 - Pocono Record",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVXk3UVA4bHhqMmVIazZ4dTFVU0Z1bUpnbkk0aUl3LTBMOU9lUWh6SE5rUG1sWVpTQ0tFV0ktUGdzMS1vODNVN0w2QmNocUU4SlR5V1dRNnhLbWR2Zkk5RGxfZVZTMWRZSGtRSzdkS1Q2YzlmU0V4TkNIYko0LXFLYXFYWU1uOTFFY1RtdmZlazBGZm52YXR4Zk1PUFJaeGppUXNvU25kM0kya05wTDFNVA?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-09",
+        "headline": "Ocasio-Cortez says she hasn't ruled out running for president in 2028 - Shelby Star",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVdOc3RBSGw2eXpOQjRUV0M4SmNmRkRsSV93NTFERWx4SXJ2WjlfTHUwQUlCVll0bmllUVIxZHhBb2VsdHpZTkZON2UtYzJ3dFRVaTBNQTY2Yloxc25XZkxjWEVkODlKaU9LbHBtd295WVVBR1J5RW9OdUYtSS1hRWFSTUhLSDNwRjJZWnlHRE5GMHlEdklHZzlaYkdGNTJjcC10S3Nfekw3Mm1TaUE?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-09",
+        "headline": "Ocasio-Cortez says she hasn't ruled out running for president in 2028 - Cincinnati Enquirer",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2RodmZ4QWdEaTJNOC1xZ2RQQXhOY1pTeHJyaUF2OUptZXh4bXpJWHA0cFdsdVFNWjVGdUR5YnZrdk9LREt3X3lvTzBCN2duaGVJWnAzaHh1c2hWYXI4UWhiN19QUzZhc29JdlNhcFo0Q0hybi1NblBUaTFVcTN3dnRLd2tzZXVkbTl2YUk0N1Rvblh0Wm51OWlBRmdSZDJUZFJZRUpEcG1qSHFTMlE?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-09",
+        "headline": "Ocasio-Cortez says she hasn't ruled out running for president in 2028 - Wilmington Star-News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3lsRnNVTG1GV3YzMFVpLXEzZlpkSzdtMWdGNnhFaUVJVFlXSnFrRVNLRWVPX0t4dXV3NmxWN05QSXJLb1diWVNhSlVURU1saXpDRTF1Ym5ENUd4cmxtRVd6OGQycnhhdHBSM3Q1NjMtYkR5SXQzeHVZb25UdlJVZlpjd3Q1Y0lzQTc4MFBneVpiMDZ6Y3pPLWlkSnJwYnQ0MXdaUVdRVWxqN01DdmlfdWNaMA?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-09",
+        "headline": "Ocasio-Cortez says she hasn't ruled out running for president in 2028 - The Tuscaloosa News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUtoRmF3UnhPUWZ4UjBaNkxwQWx6bV8xTW94UENyLXdHUHhZX1lWNDVtcm5HeTZLV05NbG1QMHRLYlpDYmVJR1VYclE2VXRsZVVKMHhYVnlYcXVVVzZVX2Uzb0RVa3UtU25MdV9EZUZSblBUek1La1Z3c0t5RE5PWWthSGFhTGI3MDVoOWVzbkZwamxxUWNUUGNobHN2YS1pcEc1Ulh6YmdKWERlWEtjTi1Xaw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-10",
+        "headline": "Alexandria Ocasio-Cortez won't rule out running for senator or president in 2028 - NBC New York",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFNvVDNlemVmbHIyRnRXSk04R2xsWlB0Z2N6aDhCTEl5UUJkR1hRSTJIUThUUlgzdFdQWTVqZUp5TlotRmJKbnktX05QTy1vNXpRdUlpNHB6SEpmNkItbVlDUm9ubTd6VEhVWEJHQ2FYUktTQXZJa3hVU2xtZjROREVXdWNpdk1ZVUtxdGVobWNUSkd2VVdHd0I1VmJINUxwaTFHN20xMGx3NFRDWXJrVU84SUg4YTZHbmNjRGN5WTRRand2b3fSAc4BQVVfeXFMTUx6MHNBal9aR2I3LW9PQUdYdldvMWg3YTZmYXppakZrNEtrVmhwTmJuQ0YtR2JTblUwcVpnd2pyVFo1RFVSMXoxUl9jSU00ZHl5Z1dOSFFHMnFaV0lHVjBsMDRrVExlcU5zX2w0eHpUQmM4Zmp4VTJwNmRmZFZNdHU2Ul9UN0ZxVFRIYnhKckpiZWdGNTM5dVV2VVU0TDNObGd0eG5palpySDBYWUtISmplTDB1aHc3UXFONVNMZGFSc2FST0Y2V25DeGR2NGc?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-09",
+        "headline": "Ocasio-Cortez says she hasn't ruled out running for president in 2028 - jacksonsun.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDcxalItdnNxMmdsSFg0dVV6Y1JWRG9xQTg2TEpoWVhGNFE2d2h5ek5xcnJsamhvWExhT0p0XzNYQlJZSXlVR2RlNnhZRnFxbk5oV1lLTC1WYlhSVmtGTnNQZzBZbk96VHBQMXFYYkVJaXRRM2lsUURIemJqNGpqMl9pWS1LSnVQczRLM2pjQm9CZ3dQbFVjUEFOTmlMazdfd21uc1FUVTVBS0JfQ0E?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-10",
+        "headline": "AOC says she's freezing eggs, hasn't ruled out 2028 presidential bid - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMXd6SE1fajc5Sllna3RKbDFScE5IOGw2dEZZSjBrUV81R3Btano0WE1FSFdQS0VlZkJlY3dMVnVfSFVFZlVxNVUtZ2FhRTlGYU1KdThldkdpTUZnN09JcUtwWkxoRldLOFVxQU8yX0ZsazRZQ2hoSXhiY2VBMHM5TVhlZmpnLTNyRnRtZ2piaFBwZEJMZm1mSks2UUllNkIzQmNFV0o2cWl0MGM?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-10",
+        "headline": "Alexandria Ocasio-Cortez has given another hint that she is considering a 2028 presidential run - The Journal",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUlZYmhnQ0o4ZWtMblNDTHZQdUlkRXp2RnBFNUhqM0l5MDl3Vk4zU0JSYjBpSm5kajBNZmRRV0g0RjF2TFFTNHFQU3dPNl9YZ2pIR0xnMlhncVlzUWpTcWJDT0tRV3BoYVJkZDBmME9zRGhJTUVZR0pKa1ZZcGlRUHFSV2V5NUY5MGcxenlfQkdzbWE4?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-22",
+        "headline": "AOC refuses to rule out run against Senate leader Chuck Schumer - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2R0Mm9CQTBoRzZXOUp3TFhnY2xSUjg1Tmt6cDRDRDVXR1RUVnJVdGNQRERJWXZHcDFmelcwSmNDODZiZ3JMMm1vYVN5Z004bGk0eUZzSzhyMjg5blJkWjVFNGVkTmFhekFKYkNabWdtdHRULXJiOEQtaV9BZVk2MXhsSm5BcmNv?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-09",
+        "headline": "Alexandria Ocasio-Cortez Leaves Door Open For 2028 White House Bid, Says Her 'Ambition Is Way Bigger' - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONFZ4Q2ppcHhTaWpPTllFS3lvaEdRc3pwcHhDRElIcEJQZlBENXFESUN5WFptWGowaDZrTU53ODhzVkFvZHJWY2NTSUtEM0ZJVHgyTFQyZnllWDhyQnVBSnZCME42RzVZelo2WENSb0JPSjZDTEliMjJEQ0dxTzBmeGpBb0F6WGt3aWJSMlZla3h3Yms3dmc3UXZMdV92cndVNEJieE90WUlSX2NtYlFyT3RDNjVXaGhXV1ZQTDNPTW9FRWFJMVdrRzdtV3R0S0xpb0IzaXpBb21EN2czLURlMVJmbjNtWWc?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-12",
+        "headline": "Will Rubio, Ossoff and Ocasio-Cortez run for president?",
+        "url": "https://thehill.com/homenews/campaign/6139719-ossoff-whitmer-rubio-skip-2028/",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-10-20",
+        "headline": "PAC boosting third-party NV governor candidate as 'AOC of Nevada' has GOP ties",
+        "url": "https://thenevadaindependent.com/article/pac-boosting-third-party-nv-governor-candidate-as-aoc-of-nevada-has-gop-ties/",
+        "keys": [
+          "donors",
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-19",
+        "headline": "AOC leaves door open to 2028 presidential run, signals willingness to work with Trump - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1JWMUJMQjR3Nko1czJHaTQzTlZSTmZmNjI5ZWwzaWl0LWRCT2VWVGc5dEU3VzJfTVFhYUZ5QlkxQWEzTG5vS2pwbG54cHpvQ1NLazU1RUV2M0plTDRQU1RnYzBabWhocHpxZDZYNzFsQU1uaDlmejI1enBTSmZlNkliMUpjVGsyNkJTMEpLOEcwOG5FdjBLcm5pLTJzX1FVNkUzS2Jpa2J6d9IBrwFBVV95cUxNMjl1UVBOVnZWYWlkakEwQjVvNVZHdjdWTDdXdGpwMHlwd0s5TkNMWmJEZktmbmV0a183NEt3YU5mbzM4bWpEbWd4dUR2S3A0QzNmMG0ydjRkcHJWYjlqUk1mX0QzX21ldV9lMzlVWmNiV2xEb1Zza2pzbXV0NUowQmV1WHlCV0FPVlhlWkJpbnFRUDN4allZUzdoLWF3cHdoNExzRHBvQkV2SUY1dU9J?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-30",
+        "headline": "Ro Khanna Says Alexandria Ocasio-Cortez's 2028 Presidential Bid Won't Rule Out His Own Chances - indica News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeG1QcXFIZGR4dlVLOU1iRzdYRWI5U24wajE5WVc0X0czUU02STZnbk9FNnJlQ3l1UEVlQlZKT24zQ2NKN1lmVnNPMmhmb01ROWVmUlBQVkxmR0ZpUkJPQkJwWWtYQUtpN2E2Mi02UHdydkRfMVltZ0Vzd1NfSVJqdUtQLXhQMUtwcFVTT3VUVGlkazZfcU9NUlhnYmViaGUxd09JNzhnMWJsZ0dvWTRidjA3TGpOWGM?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "Ocasio-Cortez allies launch super PAC supporting White House bid - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGpqU3JNYzB6aUJkaEV1YzFLQmVpNUZ0b2ZKMXZ5TXVraWFNeC1NaUJneHRoVTFibDdJRzFhZUt1Q0hGSkczM3VaVnRsR1ZvWW5GcUNrMHh0cXRsb25reFcycmdYdGZ0X2hVZFVtZGVPNGtoS1lhd0dNaWZLMXY3ckU5MkdZa05L0gGOAUFVX3lxTE8yRGJNRW1na2tmenYxWG9GSGFEdkVnY2hUeTdxQkZBYS1ULTgwbnEyamRUZ0pfMlIxdWFkLUMtd091dWNHeHpYTW5zeExUWlQ2UlRvWUtaUGkyN3U2NHE4ZTJGME1KZm9rZ3o4R1NLaVd1Wjd3WG9YRk9QaWw2MnYyVmhwcjZiMDU5RVlCMVE?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Run AOC PAC faces FEC inquiry over name legality",
+        "url": "https://thehill.com/homenews/campaign/6261954-fec-scrutinizes-run-aoc-pac/",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+    },
+    "early_states": {
+      "NH": 4,
+      "NV": 1
+    },
+    "early_states_last": {
+      "NH": "2026-07-26",
+      "NV": "2026-10-20"
+    },
+    "history": [
+      {
+        "date": "2026-08-10",
+        "from": 2,
+        "to": 3,
+        "reason": "Alexandria Ocasio-Cortez has given another hint that she is considering a 2028 presidential run - The Journal"
+      },
+      {
+        "date": "2026-12-08",
+        "from": 3,
+        "to": 0,
+        "reason": "confirmed from review: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News"
+      }
+    ],
+    "statusReviewed": {
+      "date": "2026-12-14",
+      "status": "Ruled out",
+      "by": "human review",
+      "source": "AP, Dec 8 2026: will forgo a presidential run to seek Schumer's Senate seat",
+      "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c"
+    }
+  },
+  {
+    "id": "shapiro",
+    "name": "Josh Shapiro",
+    "party": "Democrat",
+    "role": "Governor of Pennsylvania",
+    "bucket": "soft",
+    "keys": [
+      "mediaBlitz",
+      "consideringQuote",
+      "donors"
+    ],
+    "conf": "Medium",
+    "delta": 40,
+    "lastSignal": "2026-10-18",
+    "headline": "Shapiro says he has 'profound' differences with a Mamdani-backed candidate",
+    "why": "Swing-state governor drawing moderate contrasts; ranks among the top tier of 2028 Democrats in recent polling.",
+    "quote": "",
+    "tags": [
+      "governor lane",
+      "swing-state",
+      "CNN"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Josh_Shapiro"
+    },
+    "evidence": [
+      {
+        "date": "2026-10-16",
+        "headline": "Gov. Josh Shapiro launches a federal PAC — the strongest signal yet he’s eyeing a 2028 run - Inquirer.com",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjQ2THp2amNMaXNCNHdEZ1RSNHZvVkVIWWFUOE12VTFrZERzQUdIYXhhM2pzSzhEMUVWc2ZCZFQ0Wml2QUFHMnBnTV8zWVdSdXZmcXNzbUU2R1l5NndoSGpTVDQyc1dFN2VjWWpkNFpyVmpwdkxVcm9uTGI0bkwwa05fT2NZSUdheFlIVUdOeGhrUFV4RTN1TTlDakNOSUVrZnROQQ?oc=5",
+        "keys": [
+          "consideringQuote",
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-17",
+        "headline": "Shapiro’s fundraising power shifts to congressional races and maybe a White House bid with new PAC - PennLive.com",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNjBaT1QwZXByUFZRRnVBaXF5VVJWQlgtZUFZSm1jUVExbFUwalZRdE9NeThyei1KUjNOaEhTejBkdm5VaHBxVEdORWZGaTFhb1BKUjZhd3dPYl92YW1xcDNDcmdWNFNmTTlYVHc4bHBKb1pnNVV2QXFUXzZHQUlybjB0N0Y5d0JESUp0dm5wNnBheDBMUTJObFRuMnhNVXBlZE9oYW44YnJjVUxoSHNzcnNkMzdkNnpyalRXSkpRWThBVnhQb1BMZEE0UlpOakVQdTFxZmdMN0tzcEJf?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-16",
+        "headline": "Josh Shapiro takes tentative step toward 2028 run with federal PAC - Washington Examiner",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVF0bW96SzM4R0drajR5U0xNVkZjY0xUZzY4Mjc0WkoxdGR0clFBYTZmb2NTYkFOUEl3QjRTeTdPbXBRQVU2WHA0NFpKSGFwRHYxQm80WUgzSTlrZ3NTT0d0dGU0cDdLSGJOMzZ3UVg4SHpoRjJkemRuRFNUWjBIakNpaVRCampEczRtNXU2TVdfQW0ydmZUeHBJdGI4Z0JRR0VHbldsUXRKSUZIWURBV1NYeXYzUzR5dUFzS01hRDdnNEhxSFVIb0Y0OA?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-18",
+        "headline": "Shapiro launches super PAC as presidential speculation mounts - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96SFpiTmxvLXBTNTRtaFYxTmRuZjhrWFE4Sk90aDVxUnZKaHlYT3psRTNKbURvTERPQnJKVnFQRVIydjJyeFZrZzVvaWJ0TWpiV2hxeTlLcG1nYUFjbDNCZEI5cl9ieHdjSXB6eXZLZnl0ZjF5Z2tfUVYxSklQZ9IBgwFBVV95cUxPZ3A3Wklla1FkTWJ5ZFdZUW5idmxUbFNnM0F5cXZKZ0lBUUNkR2FfTkdTa19kRm1IcEFTb0c2MndtU2JkWEEzb2xwakU4WEFGTU4zdmZZWTJ3SWNPYzdmVHFqZ0ZNRUZlQklUQmNGUVNWbVNxZU9ocTdPeFFMakZnRTRCQQ?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-17",
+        "headline": "Josh Shapiro moves into the starting blocks for 2028 with new PAC - Washington Examiner",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHA4amVndlY0X1FlYjRzLW1pZ0E0U2dDbVVSRVp5QjRRd09lM0dEVFZRM2d2WUxCTVhSODdDTWM2VGZmampIYmNPWldDY3FoNWlwcUJuLU15QmlEcE9pdUFhTkxIQmFsUVdSNGtfRVlMYjlrMmZsRWNkTjJMUWNDT19nT3c5MjVfQ3VsMGlVM0N1TDF3VjNuTHlTNldCQjlLWVY5aXBtc1hVVU9o?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-10-16",
+        "from": 2,
+        "to": 3,
+        "reason": "Gov. Josh Shapiro launches a federal PAC — the strongest signal yet he’s eyeing a 2028 run - Inquirer.com"
+      }
+    ]
+  },
+  {
+    "id": "murphy",
+    "name": "Phil Murphy",
+    "party": "Democrat",
+    "role": "Former NJ governor",
+    "bucket": "soft",
+    "keys": [
+      "softConsidering"
+    ],
+    "conf": "Low",
+    "delta": 0,
+    "lastSignal": "2026-04-15",
+    "headline": "\"Nothing off the table,\" while downplaying the odds",
+    "why": "Term-ended governor; low probability self-assessment.",
+    "quote": "",
+    "tags": [
+      "long-shot"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Phil_Murphy"
+    }
+  },
+  {
+    "id": "yang",
+    "name": "Andrew Yang",
+    "party": "Independent",
+    "role": "Forward Party founder",
+    "bucket": "soft",
+    "keys": [
+      "softConsidering",
+      "mediaBlitz",
+      "donors"
+    ],
+    "conf": "Low",
+    "delta": 10,
+    "lastSignal": "2026-03-18",
+    "headline": "Reported mulling 2028; says odds of running are high",
+    "why": "Third-party/independent lane outside the two primaries.",
+    "quote": "",
+    "tags": [
+      "independent",
+      "Forward"
+    ],
+    "history": [
+      {
+        "date": "2025-10-01",
+        "from": 2,
+        "to": 5,
+        "reason": "Andrew Yang launches mobile network to combat phone addiction, talks shutdown and 2028 Democratic primary - ABC7 Bay Area"
+      }
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Yang"
+    },
+    "evidence": [
+      {
+        "date": "2019-10-04",
+        "headline": "Andrew Yang's 257% fundraising surge blows away all other Democratic candidates - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjRZVWZpU3Rqb19ZOEl3TWNnS0gtUzdGTWw3NDFSQkM3VUlRR1R0QkRhbHhyVUMyM2tTV3JRQVhLOFhYNmpiTmY1YW4wQ3hiUWJBSldWSlZEUFBiQWNvdGhnbFlzeVZBb3NXSW9hNTdVZGtCdVdjbU82NDlDMURkem1aZFRHWWhWcXE3RTN2Q0xlcTQ1UERmaEpOQTVpZ1M4aUI5WUhycjdnOFNt?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      }
+    ]
+  },
+  {
+    "id": "afroman",
+    "name": "Afroman (Joseph Foreman)",
+    "party": "Libertarian",
+    "role": "Musician",
+    "bucket": "soft",
+    "keys": [
+      "softConsidering"
+    ],
+    "conf": "Low",
+    "delta": 0,
+    "lastSignal": "2026-04-20",
+    "headline": "Hinted at a 2028 Libertarian run",
+    "why": "Celebrity LP lane; no committee yet.",
+    "quote": "",
+    "tags": [
+      "celebrity",
+      "Libertarian"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Afroman"
+    }
+  },
+  {
+    "id": "vance",
+    "name": "J.D. Vance",
+    "party": "Republican",
+    "role": "Vice President",
+    "bucket": "soft",
+    "keys": [
+      "donors",
+      "staffing",
+      "mediaBlitz",
+      "earlyState",
+      "consideringQuote",
+      "softConsidering"
+    ],
+    "conf": "Medium",
+    "delta": 5,
+    "lastSignal": "2026-12-19",
+    "pollLead": "GOP poll leader (~35%)",
+    "headline": "Sorry, Marco ... Trump turns to Vance as his successor and tells donors to back vice president in 2028: report - the-independent.com",
+    "why": "Presumptive GOP frontrunner; succession speculation around the sitting VP is building as a 2028 strategy takes shape.",
+    "quote": "I'm not a potential future candidate. I'm a Vice President.",
+    "tags": [
+      "heir-apparent",
+      "downplaying",
+      "USA Today"
+    ],
+    "history": [
+      {
+        "date": "2026-01-14",
+        "from": 2,
+        "to": 3,
+        "reason": "Is Trump’s MAGA ally Steve Bannon eyeing a 2028 Presidential bid? Can he outdo JD Vance - The Economic Times"
+      }
+    ],
+    "early_states": {
+      "IA": 10,
+      "SC": 1
+    },
+    "early_states_last": {
+      "IA": "2026-12-13",
+      "SC": "2026-11-05"
+    },
+    "evidence": [
+      {
+        "date": "2026-08-06",
+        "headline": "Trump privately urges donors to back Vance in 2028 - www.israelhayom.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd05EeGctSVNSampKeHBGRVRWdmlrdXR4YldTZExvT3I4TC1xSTh5QWV0ZjNZeWFuekFPSjhhaFhTbERwNUxpb0FINUZvUzBKWGVKdElRaVltcnFPOFpCYzE0NVFfb3J5QVlNR1VIR0RvYklmZEhqRnNNbC1ja24wdXEzb2p5a1ZCYWZNTHdiaEw0VEtU?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-06",
+        "headline": "Trump pushes back on report telling donors to back Vance in 2028 - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMldWLWJ0VjlaWjB2WEJkZXk0UmhOaWVfcmJNZmlTcTRCMEFzV01rMGIteGZrVDdaVDBhTUxacU9DbGRZMmFtVld3UGY2b25YOTlDMXpRZHBROG9hRGhuQW1BVmRhcWdZTmMzckxBYkx3SHowS1ZzZGduQVVSWnFfS0lmVVhLQdIBiwFBVV95cUxOUm1GZklkSTBMZW5wdzlNMnJOSVpsR09RSDNhY1MwaWI0Qm9ndUdPWm5uNXVoODZKNXFKME1PZ1hNUUhQZDB0RjBMQVNYTnBsSFdHOVViTHZ6LS1VZDlEUi1uckJ6eUQtWk5MdjlBYlI4WHFaS1VTRkFncVY0UnExVWJxN2o4SERoTmgw?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-06",
+        "headline": "Trump says he never privately told donors to support Vance for 2028 election - Washington Times",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFBhSnJURHJGSk9Md2R5TFoyQktzU0xnOUNudE13dGpTeDRJenAzRGNpaDljMEsySnhQMW5VQ1NVRTVCanBLOXZjR2Z0TW9rVDhUVnJtYi1zRE1oQm5kVndfbzZyS0tFUVJFUzZBYmJxeDJPWVBEQm1Sam1XT1d5ZEdudWdRVkhpREdyRmNraGJaYVdKZ05NbUtMaUxRYzlBemdiNmFJemJfeXNXTG84VlRFMVI5VTQ?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-06",
+        "headline": "Sorry, Marco ... Trump turns to Vance as his successor and tells donors to back vice president in 2028: report - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNE9fa3hHTERKcWR1S0M4YnVtWWJKcmFVWlVMWUpkVC1QaWpnTGl0ZHdFRGNhUWlqWmxVNlBNbTRORmxLY2NuRUZYY3E4N29mRGNYenpjQTB1ZWpkXzduZVlMZlp3Y3drU3d2Rktyb09QNl9pOVlzTmt0WF8zYVlGNjdhbjJyb2I0Q3NkUTByM2lFckU2U2RDUEM5WVJ4clpRZDc4RDBGQmE?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-06",
+        "headline": "Trump tells donors to support Vance for 2028: report - National Desk",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm02TU5Sb29fUHZydFJ3c1VyeW9adzlvT3VDMnRDdkhMTTQyODJubDBWMlhMTWxXNFpfOThCQzlCZkUzbzY5R2tzZll6eDFWQzhNU2RHMFlnYzRhNFFfX05zTnFpNXhrbXI1aUpRQmRzeEFFT2NzR3hGRXNxSHFYN2pyS2gtSTFIZ2k4ZmVrVEFERm1veEJkWlI5T3lqM2xKMWEzVUtxNWg2ZVJLenoyZ09jdzJWMmdIVnphQ0dqdUpncTlIdUE?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-06",
+        "headline": "Donald Trump tells donors JD Vance should be Republican presidential candidate in 2028 - The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnUE1LQ3JZYWNYOTFVYlR5UXIxQmtUcThkNGFQdkF3TnhxS0xZUWx3YmppNGJJd2VZVjdEZEJsLWVNZEFMZDlQblc4aUJ1MGF5bzhadVFaZWx2bW8ybjVPM2hIaUQ?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-06",
+        "headline": "Trump tells donors to support Vance for 2028: report - KOKH",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc0NfSjZTeTFHMlpKUGJRcldwRXhWa2h3YkVuTEtLRURTdVFsb0N3b1ZfY2ZmbHdDS2ZTYWdqNUtDYzlHSmJ6X2dVcWRIT3c5UG40NzFYQThBWlhwRW5vemhRM0syTUVKTEIzTG5BTUZsMkNFWUNTQVN2aUhqaWRfcURmTE1tRWZ0bGRRdVJ4OG1nampBdTFVSHlUdDB0LWV4MVQzMHB3R2gxZjc0b21oNllXOA?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-08-06",
+        "headline": "Sorry, Marco ... Trump turns to Vance as his successor and tells donors to back vice president in 2028: report - the-independent.com",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSE9fOW83TE12NUxwMkJlV3Bqc0pBRmZIaXNMTVJtZmwxcGlIWFozNkIzcHF2ekNoSmc3VEZyZ3lXM0xBWkx2UFhkcExJTXlXR3c3b1BCUlAxMU95TS1PMlU4aHg4aTA3cUhIU040aWVOSXhUbkpXVkZaNjVoLUZMc0pIR0cwWTJMZEdRTFAzNm1kb3dVVU45S3ZlN2djV19UT1BjaThHY1dsRE0?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-04-15",
+        "headline": "JD Vance will campaign with Zach Nunn in Iowa ahead of midterms - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQmFFU2s4RnF3cEZESTRvVWctY19YNmRQZW5uQS1CbVFsSENYM0RBMDA5SV9JQkpzT0pRUmkwNzR6UHU2cExDLW1SSGhPU2hsWVRVSUdDNkpSZGV2TktPczZMb244QW1veHVKSWl2VTNYT3RFY3FXWWdXaEh1OFBuYWl2UWx2c0lKVnRxY1ZyQUJKUkJYeGpBVHJ5eUIzU1dXTk9yV3o0Q3VCanh0aHF2Q2RidGR4b21VUVROWHZJQTh1ZVNmNnJCOE01UnZHdU0?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-01",
+        "headline": "What to know about JD Vance's Iowa campaign stop with Rep. Zach Nunn - The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUm4ta3JRanJKd2toSnl4QXhXZlpaMFBReTY3THo5SzZoNGVMNjBZbkctZTUwTGYzQkgwVWxMNVl1Wm1WWDU4M2htRnZjMk1PTVlNZmFqS1Z1ZGxsaU5CNk9Tb2FBWC1zY3l3ZTEydmlZbXh2cHl5WlJTejZDbVpQWURlM1FkVkktWk41MzBVdGZFaTJCTlBzSVc4YkpZeTEycFdwLWxCUWpOQ01KU1BCY2drcjM2aExWdkdRb1pWU3RGcVIzWmo3azVQT1Q5VWtWbHU0REcxNjYwTjZxT05Jag?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-05",
+        "headline": "Vice President Vance woos Iowa Republican voters ahead of 2028 - AP News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmtKbmwxMElIai1NejdFVWRsMTVabDlmM3psTHFYWkpVb2lvRm92WkNsd1F1aTBkdkh2SUx2V2MyWEtnRGFfaDJabl9TeHZiTTBNc0U4MnM4Z1RiaU9yNFdRRzRsY2lnbnNtajhRMlhZc3o2a3NTaUNjLWtfa3FIZzlXaV9TYTZtZHgzWG5vRHBkVjB2OEpKU0hFbmdMYXJHeVJNMV93?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-18",
+        "headline": "WATCH: Vance brands Democrats as 'lunatics' at rally in Iowa - PBS",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGJaS2YwZ2p5amE4bE1QWDFycmFSbm5Jbm5qVlRUZzdaMVlkbDNtSVZ2V1R6MlRUTDJndW5wU05ISl9QOXB2WXczN1AxWm0tRy15X0VTcFU2Z0NwRkFuQTF4bHRTVlJPcGFkWWJmVzJ0VnNwTUE0aDNzUUVGclpjX3RWVkR1WjhPaGItUzFQVnBJRUV3UHlNd1JBMEFBTnhubk1VYWwyMUZxTzdUX2ZZNENsbzdCZ9IBuwFBVV95cUxQbXpiX3BwSmpzU3ZFSXY2YmFNblY3M29TTVYxQnBWZ3o5UEU1d2Y4ZHlPU0pPZjI2aFBHU0FWYnhrYm51SzlULXdZT3ZkNDNRU05QQVlpa2pSWDBSR2d6eHVuRmI4SEtFT3BaNUdhTlJCOGtlWUNMOWdQV2JQVzBKTGJVXzFEMEk3bG0zNlJjVDczcVpEMnlrQlVhcndKSnM5aGQ3VTZVbGJ4bEJBZVlqb25pQVBHLUVEVFVB?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-19",
+        "headline": "Iowa has become tricky territory for GOP in midterm election homestretch",
+        "url": "https://thehill.com/homenews/campaign/6099069-iowa-gop-trump-midterm-strategy/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-18",
+        "headline": "Vance ends Iowa rally with 7-minute censure of Rob Sand",
+        "url": "https://thehill.com/homenews/campaign/6098499-vance-calls-sand-partisan-democrat/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-18",
+        "headline": "Vance rallies Iowa Republicans, says Trump’s trade policies benefit farmers",
+        "url": "https://iowacapitaldispatch.com/2026/09/18/vance-rallies-iowa-republicans-says-trumps-trade-policies-benefit-farmers/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-02",
+        "headline": "Vance set to rally in Alaska as battleground Senate race tightens",
+        "url": "https://thehill.com/homenews/campaign/6126416-vance-rally-alaska-senate-race/",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-18",
+        "headline": "JD Vance leaves door open to skipping 2028 presidential race - Latest news from Azerbaijan",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFNfNkRLVHFsMGNlMHVudjZ0WEt1RGw5ekFZZHBsZVAzT2dfYXpmczFVNElXbGRvM3ZwY0tqTy1mYkdpeUxiOXU3MThXZVluMklCVkJYWjQtem5oRnhjTW05SFFveWFpSldqWHJOUnZNSGxMbEdfLTVZVmFIVTcxMjhPaHpVYzd0?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-18",
+        "headline": "JD Vance leaves the door open for the 2028 election and reveals Washington’s condition regarding Iran - صوت الإمارات",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRlA1NUtEWHUxWEpHMkI0ekcwNWE5LXB2aHg4X05BVGk3UUt6ZHpxdlM0Q05JNS1rX0tPUE1tZ0RBa1BFVmhhQWRyeW9JMXMzQ1hCX01vbS1sdTNxVGM0Y1BzOU8xUC1MdkIxSlhlTENuUlN2aXVTNG1TZ3pJdVdWSUk3bTdPTXE3SGMydFFYdi12UE5RbkdCdU5adDJEZVFBR1NOdng1NndoZDBnQTdBaGhzTUV5S08zRERpTXlhbktHR3dxV19jMkhhS2ZQZzdKQ01ZbVMtOTlyZkloMzFhYnZBYmlzRXJsZ004LQ?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-19",
+        "headline": "JD Vance Says ‘There’s a Chance’ He Won’t Run for President in 2028: ‘I Hate Thinking About It’ - nationalenquirer.com",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTXNmc01iS1ZxMEk4SXFVMXljbHJSQjRzX2pwTWo3bVdGNGh5YW02YVhvaXBuZUZrR1d0UnNGT2JZNjFOZWNveTJUTFlLaHhoUHRiUWlqbUM0T1NsV2VMWXBnN1RrMURjSWZZR1llT2ZydjhQby1oRjNzNHBBUkxfVC1DMlpVZGJpdDgzamh0REJPVUZyaktULXlmZG1xcXNIVWlzdWprVS1Jd2kwZjd5YjJzbktKWWlMcUE?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-05",
+        "headline": "Midterm shellacking shakes up GOP 2028 presidential landscape",
+        "url": "https://thehill.com/homenews/administration/6199661-republican-midterms-reshape-2028-vance-rubio/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-06",
+        "headline": "Christie mulling White House bid, says 'Trump era is over'",
+        "url": "https://thehill.com/homenews/campaign/6204997-chris-christie-2028-presidential-election/",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-12-13",
+        "headline": "Ernst praises Rubio, Huckabee Sanders, Vance amid 2028 speculation",
+        "url": "https://thehill.com/homenews/campaign/6277543-ernst-names-2028-gop-contenders/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-19",
+        "headline": "Marco Rubio May Skip 2028 Presidential Bid if JD Vance Enters Race as Donor Pressure, Political Risks Loom: Report - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUs3M0U4ZDBWd3VMUU9mVHdPeUxXOEpUR1gwS0pNMXFsbnJ6RlBPN0tZb2NCWEJXZTA3UGF6TEJsTC1tNWlXMG1mUDNXMkdDRlBrUmhNUDJ1T3dhR01rRHBPeEpjOXVEYVhXRkZHTE5jNXBadG9xV0NQYjJZMXFpUHZBdkpySlQ0Y2RidVdobzF5YTVaN3JsOXdZMFNTRUZYYlF0Sy01bUptc1VPMFBJNVdPb3YxQnlKbmNycndCM1E?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSE9fOW83TE12NUxwMkJlV3Bqc0pBRmZIaXNMTVJtZmwxcGlIWFozNkIzcHF2ekNoSmc3VEZyZ3lXM0xBWkx2UFhkcExJTXlXR3c3b1BCUlAxMU95TS1PMlU4aHg4aTA3cUhIU040aWVOSXhUbkpXVkZaNjVoLUZMc0pIR0cwWTJMZEdRTFAzNm1kb3dVVU45S3ZlN2djV19UT1BjaThHY1dsRE0?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/JD_Vance"
+    },
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Actively considering",
+      "by": "human review",
+      "source": "No launch or exploratory committee; says he will decide next year",
+      "url": "https://cabinet2029.com/2028-presidential-candidates/"
+    }
+  },
+  {
+    "id": "whitmer",
+    "name": "Gretchen Whitmer",
+    "party": "Democrat",
+    "role": "Governor of Michigan",
+    "bucket": "out",
+    "keys": [
+      "softConsidering",
+      "mediaBlitz",
+      "ruledOut"
+    ],
+    "conf": "Low",
+    "delta": 15,
+    "lastSignal": "2026-12-17",
+    "headline": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump - AP News",
+    "why": "Said in an AP interview on Dec 10 2026 that she is not running for president in 2028.",
+    "quote": "Never say never.",
+    "tags": [
+      "swing-state",
+      "contradictory"
+    ],
+    "evidence": [
+      {
+        "date": "2026-05-29",
+        "headline": "Detroit Evening Report: Whitmer says she is not running for president in 2028, but leaves door open - WDET 101.9 FM",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3BnQWJ1SkFvaDZIMXoxZGlwWkxacGhNd3dCSnZVQXJ5Wml3Mm53SlVTaTVSNkJ2Q3BIZHN2VVQxZFNMaWxFTVFvQmw0U1ZaVGNXUTBXaFlwc2U0akNSbk5xV1RSSjEwZlAyMy1YZ2ZSTU43ODN0OVk5YS14bUJ4SjFXRm0wMFFqbElUTVAxZWZ4TTlscE5jZmJxWWRGR3NzZnIwazBHZ1FnRFV6WXdyZjBFbF9vRWk3ZzRsUS1NXzNnRndH?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-28",
+        "headline": "'Never Say Never,' Whitmer Says, Hours After Vowing She Won't Run For President In 2028 - Patch",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZERBdk0wejh1N2RVS3dXWTJzRHotSjJZdjY2cHMwV2hsSEpia3FwcGNoeXZWbFNOcUNwaDVNMWNJRlI5TjB5alFLdnZoMVhVNllMT0RIdEQxZWx2c2hTVGpNcnBCMHFPRnlpTHVianZwMmpEZ3p6eGNuNGI0OUhZVmZscWVjb3NMY2Q0SUxlbw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-05-28",
+        "headline": "Gretchen Whitmer on 2028 presidential aspirations: ‘Never say never’ - Bridge Michigan",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUnNIZlEtYTZfRGJpbWJ6MG1aZlBybENmbUJySDItbF9jYTZBMGRIWFhLbUlPOXNydDBLckNBV0RjU3Z4N3VRVVBCMmZlQ2lEVUJkeDI4UGY4SkR5MkJtS0p0VmNOOGwwRGlaVEhkSG5VeUhMR3UxUW9WcmpoMHdyT3dNbGtEclZWQ3oza2hSbzhUcU1XRUY2Tk9GR2pBNU00OThhdVUwM3c?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://apnews.com/article/gretchen-whitmer-2028-trump-democrats-michigan-b9d0fbf16190784897455ade1e518211",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Gretchen_Whitmer"
+    },
+    "history": [
+      {
+        "date": "2026-12-10",
+        "from": 2,
+        "to": 0,
+        "reason": "confirmed from review: Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump - AP News"
+      }
+    ],
+    "statusReviewed": {
+      "date": "2026-12-14",
+      "status": "Ruled out",
+      "by": "human review",
+      "source": "AP, Dec 10 2026: \"I am not running for president in 2028\"",
+      "url": "https://apnews.com/article/gretchen-whitmer-2028-trump-democrats-michigan-b9d0fbf16190784897455ade1e518211"
+    }
+  },
+  {
+    "id": "bannon",
+    "name": "Steve Bannon",
+    "party": "Republican",
+    "role": "Strategist / media",
+    "bucket": "edge",
+    "keys": [
+      "softConsidering"
+    ],
+    "conf": "Low",
+    "delta": 0,
+    "lastSignal": "2026-03-12",
+    "headline": "Refuses to rule out a run; posture muddy",
+    "why": "Tied up with Trump-third-term advocacy; no structure.",
+    "quote": "",
+    "tags": [
+      "media",
+      "conditional"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Steve_Bannon"
+    }
+  },
+  {
+    "id": "flynn",
+    "name": "Michael Flynn",
+    "party": "Republican",
+    "role": "Former NSA / general",
+    "bucket": "edge",
+    "keys": [
+      "softConsidering"
+    ],
+    "conf": "Low",
+    "delta": 0,
+    "lastSignal": "2026-02-01",
+    "headline": "Conditional: would run only if Mike Pence runs",
+    "why": "Pure contingency — not an independent signal.",
+    "quote": "",
+    "tags": [
+      "conditional"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Michael_Flynn"
+    }
+  },
+  {
+    "id": "carlson",
+    "name": "Tucker Carlson",
+    "party": "Republican",
+    "role": "Media figure",
+    "bucket": "out",
+    "keys": [
+      "softConsidering",
+      "consideringQuote",
+      "mediaBlitz",
+      "ruledOut"
+    ],
+    "conf": "Noise",
+    "delta": 5,
+    "lastSignal": "2026-12-14",
+    "headline": "Tucker Carlson Rules Out 2028 Run—As He Bashes Rubio - Forbes (via Yahoo News)",
+    "why": "Told Politico Playbook (Dec 14 2026) he has no interest or plans to run for president.",
+    "quote": "",
+    "tags": [
+      "media",
+      "noise"
+    ],
+    "history": [
+      {
+        "date": "2026-04-28",
+        "from": 1,
+        "to": 3,
+        "reason": "Is Tucker Carlson eyeing a 2028 presidential run? | Arwa Mahdawi - The Guardian"
+      },
+      {
+        "date": "2026-12-14",
+        "from": 3,
+        "to": 0,
+        "reason": "confirmed from review: Tucker Carlson Rules Out 2028 Run—As He Bashes Rubio - Forbes (via Yahoo News)"
+      }
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Tucker_Carlson"
+    },
+    "evidence": [
+      {
+        "date": "2026-09-03",
+        "headline": "Tucker Carlson: El-Sayed campaign 'literally Trumpian'",
+        "url": "https://thehill.com/homenews/media/6069453-tucker-carlson-el-sayed-campaign-trumpian/",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://www.yahoo.com/news/politics/articles/tucker-carlson-rules-2028-run-151707814.html",
+    "statusReviewed": {
+      "date": "2026-12-14",
+      "status": "Ruled out",
+      "by": "human review",
+      "source": "Forbes via Yahoo, Dec 14 2026: dismissed 2028 run rumors",
+      "url": "https://www.yahoo.com/news/politics/articles/tucker-carlson-rules-2028-run-151707814.html"
+    }
+  },
+  {
+    "id": "hunter",
+    "name": "Hunter Biden",
+    "party": "Democrat",
+    "role": "—",
+    "bucket": "out",
+    "keys": [
+      "softConsidering",
+      "mediaBlitz",
+      "consideringQuote",
+      "ruledOut"
+    ],
+    "conf": "Noise",
+    "delta": 0,
+    "lastSignal": "2026-09-06",
+    "headline": "Hunter Biden reveals he's 'definitely not running' for office despite media tour - Fox News",
+    "why": "Joke/troll posting, incl. VP talk with Newsom — not a real candidacy.",
+    "quote": "Let's take another crack with a Biden.",
+    "tags": [
+      "noise",
+      "troll"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Hunter_Biden"
+    },
+    "evidence": [
+      {
+        "date": "2026-07-30",
+        "headline": "Hunter Biden reveals he's 'definitely not running' for office despite media tour - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjJwVXJsN2hzcUR0VWJJWlZfaEJ2dHQ4d2RxOTJVVUlEVzlISTdIUUhnLXphU3Z1UFdrLXVoMWlrTkxDbEpqb0xMUnppRmUxSWN6RVhEYWV1aGFILUtYUk10VFFzVnM1MVlyWF9WZWs1NTBtOXFCelRnQlpRQkYxV01ub2FwUXJKdXl1c08tcndrdTZOZnp6REVWa0ZrZDBOVnlrVTln0gGrAUFVX3lxTE1QU0Rka3VuaUpNaTY5MDFUTW4tQngwMExTbUlWemtEYTJ4TnBGZjZGUkJEWXNicG45Y0VNV21hLWN5OXVlLVJfd0dVNlBFU0ljeFh6c3l3U2RCOVZYX2lDVXh5U09YWnZxQmh3MlIzMFlWRVg0cHZjNTlHTjRvd29La3lHMzg4V1RWZnRwNnJzQkpqbHI4MFpmaklfZVlpVFEyRFlHbWxORDBOOA?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-07-30",
+        "headline": "Hunter Biden reveals he's 'definitely not running' for office despite media tour - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDVnT240eW10ZWx3OFNQQWE1ZFRzUG9fbFBQR3pqcVJWUG9TTHFfQS1aSDhhNUFhcHNVc2F5YWk0SW1sVnBrbURPUWpndUxlaGVvZ3Fyak1fOTF2ZTBENlRBYmxUdmQ0NGxfc3dObUVqNGxQdENhS2xPX2t0R29PVktReFMzN1BGYU55Z3BDNFhKRlhyN1RmVml1dw?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-06",
+        "headline": "Hunter Biden: 'I may have to' run for president in 2028",
+        "url": "https://thehill.com/homenews/campaign/6073586-hunter-biden-says-i-may-have-to-run-in-2028/",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-09-06",
+        "headline": "Hunter Biden Says He May Consider a 2028 Presidential Run - mezha.net",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aS2dlNmd6VEdVSEFCYkI0T0s0bGlzM1lQOUxKa2VQVjdZLU51c3liby1lWkhVaHVTSGlUNlBiMjZGNHNvM24xU1RZbnU2TmdhQ3dxc2hVX3pSN0poMGNQUTg4WWVlODhU?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-06",
+        "headline": "Hunter Biden Says He May Consider a 2028 Presidential Run - Mezha.net",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aS2dlNmd6VEdVSEFCYkI0T0s0bGlzM1lQOUxKa2VQVjdZLU51c3liby1lWkhVaHVTSGlUNlBiMjZGNHNvM24xU1RZbnU2TmdhQ3dxc2hVX3pSN0poMGNQUTg4WWVlODhU?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjJwVXJsN2hzcUR0VWJJWlZfaEJ2dHQ4d2RxOTJVVUlEVzlISTdIUUhnLXphU3Z1UFdrLXVoMWlrTkxDbEpqb0xMUnppRmUxSWN6RVhEYWV1aGFILUtYUk10VFFzVnM1MVlyWF9WZWs1NTBtOXFCelRnQlpRQkYxV01ub2FwUXJKdXl1c08tcndrdTZOZnp6REVWa0ZrZDBOVnlrVTln0gGrAUFVX3lxTE1QU0Rka3VuaUpNaTY5MDFUTW4tQngwMExTbUlWemtEYTJ4TnBGZjZGUkJEWXNicG45Y0VNV21hLWN5OXVlLVJfd0dVNlBFU0ljeFh6c3l3U2RCOVZYX2lDVXh5U09YWnZxQmh3MlIzMFlWRVg0cHZjNTlHTjRvd29La3lHMzg4V1RWZnRwNnJzQkpqbHI4MFpmaklfZVlpVFEyRFlHbWxORDBOOA?oc=5",
+    "history": [
+      {
+        "date": "2026-07-30",
+        "from": 1,
+        "to": 2,
+        "reason": "Hunter Biden reveals he's 'definitely not running' for office despite media tour - Fox News"
+      }
+    ],
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Ruled out",
+      "by": "human review",
+      "source": "Fox News, Jul 30 2026: \"definitely not running\"",
+      "url": "https://www.foxnews.com/media/hunter-biden-reveals-hes-definitely-not-running-office-despite-media-tour"
+    }
+  },
+  {
+    "id": "trump",
+    "name": "Donald Trump",
+    "party": "Republican",
+    "role": "President",
+    "bucket": "out",
+    "keys": [
+      "barred",
+      "declared",
+      "donors",
+      "earlyState",
+      "softConsidering"
+    ],
+    "conf": "High",
+    "delta": 0,
+    "lastSignal": "2026-12-21",
+    "headline": "Donald Trump Reportedly Told Donors ‘We Need to Elect JD’ in 2028 - people.com",
+    "why": "Legally ineligible; tracked only because of the chatter he generates.",
+    "quote": "",
+    "tags": [
+      "ineligible",
+      "22nd Amdt"
+    ],
+    "evidence": [
+      {
+        "date": "2026-10-18",
+        "headline": "Iowa Down Ballot: Trump back to Iowa, the latest debates and more to come",
+        "url": "https://iowacapitaldispatch.com/2026/10/18/iowa-down-ballot-trump-back-to-iowa-the-latest-debates-and-more-to-come/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-20",
+        "headline": "What to know about Donald Trump’s visit to Clemson and how to attend",
+        "url": "https://www.postandcourier.com/politics/donald-trump-sc-campaign-rally-clemson/article_bb32f3d3-f68d-4513-acfd-1eef8b130818.html",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-21",
+        "headline": "Trump set to campaign in tight US Senate contests in Iowa, Texas, Ohio, Michigan",
+        "url": "https://iowacapitaldispatch.com/2026/10/21/repub/trump-set-to-campaign-in-tight-us-senate-contests-in-iowa-texas-ohio-michigan/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-21",
+        "headline": "NV voter fraud is shockingly rare, bears scant resemblance to Trump’s portrayal, analysis shows",
+        "url": "https://nevadacurrent.com/2026/10/21/nv-voter-fraud-is-extremely-rare-bears-scant-resemblance-to-trumps-portrayal-analysis-shows/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-23",
+        "headline": "Trump calls for Omar to resign, defends Ramaswamy campaign ad at Iowa rally",
+        "url": "https://iowacapitaldispatch.com/2026/10/22/trump-calls-for-omar-to-resign-defends-ramaswamy-campaign-ad-at-iowa-rally/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-23",
+        "headline": "Republicans call Annie Andrews ‘anti-gun.’ She explains her platform to end gun violence.",
+        "url": "https://scdailygazette.com/2026/10/23/republicans-call-annie-andrews-anti-gun-she-explains-her-platform-to-end-gun-violence/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-25",
+        "headline": "Commentary: Iowa Down Ballot:  Trump’s Iowa stops, close US House races and early voting",
+        "url": "https://iowacapitaldispatch.com/2026/10/25/iowa-down-ballot-trumps-iowa-stops-close-us-house-races-and-early-voting/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-26",
+        "headline": "President Trump to return to SC days ahead of midterms",
+        "url": "https://scdailygazette.com/2026/10/26/president-trump-to-return-to-sc-days-ahead-of-midterms/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-27",
+        "headline": "Federal government is again sending election monitors to New Hampshire next week",
+        "url": "https://newhampshirebulletin.com/2026/10/27/federal-government-is-again-sending-election-monitors-to-new-hampshire-next-week/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-28",
+        "headline": "Ponder ‘a prolific sexual predator’ says prosecutor as judge lowers bail",
+        "url": "https://nevadacurrent.com/2026/10/28/ponder-a-prolific-sexual-predator-says-prosecutor-as-judge-lowers-bail/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-29",
+        "headline": "Trump cancels weekend Kansas and Iowa rallies 5 days ahead of election",
+        "url": "https://iowacapitaldispatch.com/2026/10/29/repub/trump-cancels-weekend-kansas-rally-5-days-ahead-of-election/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-29",
+        "headline": "Trump says his 2nd visit to SC in 2 weeks is part of his fight against the odds",
+        "url": "https://scdailygazette.com/2026/10/29/trump-says-his-2nd-visit-to-sc-in-2-weeks-is-part-of-his-fight-against-the-odds/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-30",
+        "headline": "Trump will hold in-person rallies in Iowa and Kansas after all as election nears",
+        "url": "https://iowacapitaldispatch.com/2026/10/30/repub/trump-will-hold-in-person-rallies-in-iowa-and-kansas-after-all-as-election-nears/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-30",
+        "headline": "Texas congresswoman campaigns to help SC Democrats, says she’s ‘not one of those’ 2028 contenders",
+        "url": "https://scdailygazette.com/2026/10/30/texas-congresswoman-campaigns-to-help-sc-democrats-says-shes-not-one-of-those-2028-contenders/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-02",
+        "headline": "Two days out from Election Day, Trump rallies for Iowa Republicans in Dubuque",
+        "url": "https://iowacapitaldispatch.com/2026/11/01/two-days-out-from-election-day-trump-rallies-for-iowa-republicans-in-dubuque/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-02",
+        "headline": "A blue wave beckons in Nevada. Will Lombardo be the last Republican standing?",
+        "url": "https://thenevadaindependent.com/article/a-blue-wave-beckons-in-nevada-can-lombardo-hold-on/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-04",
+        "headline": "Affordability takes center stage as New Hampshire voters head to the polls",
+        "url": "https://newhampshirebulletin.com/2026/11/03/affordability-takes-center-stage-as-new-hampshire-voters-head-to-the-polls/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-04",
+        "headline": "Benitez-Thompson makes history as first Democrat to win NV 2nd congressional district",
+        "url": "https://nevadacurrent.com/2026/11/04/benitez-thompson-makes-history-as-first-democrat-to-win-nv-2nd-congressional-district/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-11",
+        "headline": "Did Donald Trump sink Nevada Republicans? Here's what the data says.",
+        "url": "https://thenevadaindependent.com/article/did-donald-trump-sink-nevada-republicans-heres-what-the-data-says/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-16",
+        "headline": "These Nevada Assembly seats were 'safe' for Republicans. Here's how Democrats flipped them.",
+        "url": "https://thenevadaindependent.com/article/these-nevada-assembly-seats-were-safe-for-republicans-heres-how-democrats-flipped-them/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-23",
+        "headline": "Trump says he ordered Army to cancel lead azide detonation unless court, Sand agree",
+        "url": "https://iowacapitaldispatch.com/2026/11/23/repub/trump-says-he-ordered-army-to-cancel-lead-azide-detonation-unless-court-sand-agree/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "Gaming regulators silent on Trump pardon of former casino exec Sibella",
+        "url": "https://nevadacurrent.com/2026/12/04/gaming-regulators-silent-on-trump-pardon-of-former-gaming-exec-sibella/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Cortez Masto: DREAM Act, legal status for longtime residents, top Senate Hispanic Caucus agenda",
+        "url": "https://nevadacurrent.com/2026/12/09/cortez-masto-dream-act-legal-status-for-longtime-residents-top-senate-hispanic-caucus-agenda/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Did California transplants turn Nevada blue? Here's what the data shows",
+        "url": "https://thenevadaindependent.com/article/did-california-transplants-turn-nevada-blue-heres-what-the-data-shows",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLVFVVVc4dnU0YU1CeWZkSnV0WGdOZ3NYcHpyQ1JDUjZUdEF1d25xT056YzlBZXFwNTRfdUxDdTF3Z3pzaXFJdjFETm91OXpmMEhUVEU4cUtGOWREWG4tb016Z0Z0UDRGUnlHd2VoaURyV2tKbC1CeW1ZS1EySzEwcQ?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Donald_Trump"
+    },
+    "early_states": {
+      "NH": 7,
+      "NV": 13,
+      "SC": 9,
+      "IA": 15
+    },
+    "early_states_last": {
+      "NH": "2026-11-04",
+      "NV": "2026-12-21",
+      "SC": "2026-10-30",
+      "IA": "2026-11-23"
+    }
+  },
+  {
+    "id": "rubio",
+    "name": "Marco Rubio",
+    "party": "Republican",
+    "role": "Secretary of State",
+    "bucket": "out",
+    "keys": [
+      "endorsedOther",
+      "staffing",
+      "earlyState",
+      "softConsidering",
+      "donors"
+    ],
+    "conf": "Medium",
+    "delta": 10,
+    "lastSignal": "2026-12-18",
+    "headline": "Not planning a run; signals support for Vance",
+    "why": "Trump floats him as Vance's running mate, not a rival.",
+    "quote": "",
+    "tags": [
+      "VP talk",
+      "deferring"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Marco_Rubio"
+    },
+    "evidence": [
+      {
+        "date": "2026-11-19",
+        "headline": "Rubio is more seriously weighing a 2028 run, allies say - CNN",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14U0lJamdMQzdBaXNmNVBxakNBdEdndF82QjVoYmZBZ1dSVnJoWFRmM0lTZk9kWHhxUndWcXlEQTF2WGxQVjg5QWlHZVJwSzdRUk1pa3RtUHB0b012MVlKWjNteWV6Z2plMHNKa1hKdFduSmZVOVczSFI2Zi1kUQ?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-11-19",
+        "headline": "Allies say Marco Rubio is increasingly weighing a 2028 presidential run - Mezha.net",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVNMMVZMQUJkdm15c2xkeE51aHRNU0RDS0pYMVFQUE8xaHFnYzRGLVRUNlRXSUR1RGhnQjd6aVRuYWVsOWRFbEZ6REVWSDVURE1jSVhDdlJvbExUV29pSXF5dG04Q3ExeUtiQ1ppZzFSZVl5SG5HYUZuQ0ZUQ3RxZA?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Marco Rubio leaves door open for White House bid",
+        "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium",
+        "trusted": true
+      },
+      {
+        "date": "2026-12-14",
+        "headline": "Rubio is Reportedly Considering a Presidential Run. Tucker Carlson is Firmly Against It. - International Business Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPby1Pd0RTZDFwRGpmNXctelhOaDlyTDFSZ0JXR0FiM1dNa3o1c1hCNklTeE9OM0Jxc2dScXBWVmFBbWpPYVMtRS0wbktOTzlybmF5SXNJdjhLaDEzRVVfM2YwZW04VkgtakRVaXB2VU9rdm1oaDhzeTNmc2lhNExHTXpsRkw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Marco Rubio considering sitting out 2028 presidential race despite support from donors - report - The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kUjdGeXgxZjlCbHZyWVhmYUlHOFF3bm43NVJiYXJqMXk3R1pYUERURGpHU055QWgtU0x1ZEJ1bXM0NHN3R1M1ZUhRSkkzY296bGh0dzA0REpGWkstRjhCY09qWUU?oc=5",
+        "keys": [
+          "donors"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "statusReviewed": {
+      "date": "2026-11-30",
+      "status": "Positioning",
+      "by": "human review",
+      "source": "Not planning a run; signals support for Vance (\"expected to ... launch\" headline was speculative)",
+      "url": "https://cabinet2029.com/2028-presidential-candidates/"
+    }
+  },
+  {
+    "id": "moore",
+    "name": "Wes Moore",
+    "party": "Democrat",
+    "role": "Governor of Maryland",
+    "bucket": "out",
+    "keys": [
+      "ruledOut",
+      "consideringQuote",
+      "earlyState"
+    ],
+    "conf": "High",
+    "delta": 0,
+    "lastSignal": "2026-10-06",
+    "headline": "Gov. Wes Moore answers 'whether he's considering a run' for President in 2028 - Modern Ghana",
+    "why": "Clear denial; often cited as a future-cycle prospect instead.",
+    "quote": "I am not running.",
+    "tags": [
+      "denied"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Wes_Moore"
+    },
+    "early_states": {
+      "SC": 1
+    },
+    "early_states_last": {
+      "SC": "2026-07-14"
+    },
+    "evidence": [
+      {
+        "date": "2026-07-14",
+        "headline": "Wes Moore Flipping The Future in South Carolina - The Maryland Wire",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45Q09Mb1pRYW9URndGRW1ET3V1RlJETFFPRVVpZTQ2ZXFJZXBHN3V6czJQbkJXdXUwa0w2Q1dlYTFzdjVaOUR2anZLcXhwUFl1RmdKTFRJbU8tMWpfdUhDTnhia2gtYlZRTXRrbDBDbHQwUElyd1lfR0NXWQ?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      }
+    ]
+  },
+  {
+    "id": "raimondo",
+    "name": "Gina Raimondo",
+    "party": "Democrat",
+    "role": "Former Commerce Secretary",
+    "bucket": "out",
+    "keys": [
+      "ruledOut"
+    ],
+    "conf": "Medium",
+    "delta": 0,
+    "lastSignal": "2026-11-30",
+    "headline": "Said yes, then later reporting: no longer considering",
+    "why": "Cooled off after initial openness.",
+    "quote": "",
+    "tags": [
+      "cooled"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Gina_Raimondo"
+    }
+  },
+  {
+    "id": "walz",
+    "name": "Tim Walz",
+    "party": "Democrat",
+    "role": "Governor of Minnesota",
+    "bucket": "out",
+    "keys": [
+      "ruledOut",
+      "softConsidering",
+      "earlyState"
+    ],
+    "conf": "Medium",
+    "delta": 0,
+    "lastSignal": "2026-02-10",
+    "headline": "Earlier \"may run,\" later \"not thinking about 2028\"",
+    "why": "2024 VP nominee who walked back earlier interest.",
+    "quote": "",
+    "tags": [
+      "cooled"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Tim_Walz"
+    },
+    "evidence": [
+      {
+        "date": "2025-03-03",
+        "headline": "Minnesota Gov. Tim Walz is not ruling out presidential run in 2028 - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2lMLUE3Y0kwOTNOVFBKMUtURGxpcnRSZDlJVlR3R0JrMVRpSEhQWUNXQVhuVUI5dmtHQUZDdDBtWVFiNHJ0Sk5mWDQ3Y2xidHN6UTJfbTRnTmVONFczcWhOU0RkY09hNFBvMUlKcEtpUFNrZVBGU09zRkRybVgxQ3J3MGY3ZUNvdWF1Qnln0gGTAUFVX3lxTE1OOW91TkIxQkZMaDc4UGM2aklHTEpPN2hubGFNREMwRkxRX2J3OGFYUFlpNnNyZEhmZzlDWlgxX2NZVFhPTVVsMEY2MnNhQTN4RDdyS2M3RW90SVVwUVFXcUNhM2JoQVlXNHN5U2ZQRzlWT29md0lJQTU1ZDFhZjctb2ZvQ0hzVDFfQ2t5SW1Ydnl5dw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2025-06-05",
+        "headline": "Gov. Tim Walz calls for less ‘rigid’ Democratic nominating calendar in future election cycles - Iowa Capital Dispatch",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNEdSMmg3dXl6Y3V3M2tGQktpN3V2Y0h5NjJkZFY2TmlWa3R3eHF6Q2h4SVdST2RyTWlkTkd0Z3BIUFUwUHB5VUVCMlVvVExsSUdkR0pmcWlkSFRLMHk3THBTY2N2S0RXUUZWQ0E3ZFFsdTlxYWhoX3FBNkhKZEJwNkNHbmNCWEtWcDctcS1NWXZraThJZm1KdFhNU2p0STZRUURBRVA2eS1vR0dnMktLeXU2MkZPRlUzQS1COXEtSGJiVHRWdlZTa040MGZ6RjA?oc=5",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "early_states": {
+      "IA": 1
+    },
+    "early_states_last": {
+      "IA": "2025-06-05"
+    }
+  },
+  {
+    "id": "mtg",
+    "name": "Marjorie Taylor Greene",
+    "party": "Republican",
+    "role": "U.S. Rep (GA)",
+    "bucket": "out",
+    "keys": [
+      "ruledOut",
+      "mediaBlitz"
+    ],
+    "conf": "Low",
+    "delta": 0,
+    "lastSignal": "2026-11-10",
+    "headline": "TIME reported private interest; she publicly denied it",
+    "why": "Source conflict resolved toward denial.",
+    "quote": "",
+    "tags": [
+      "denied",
+      "conflict"
+    ],
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Marjorie_Taylor_Greene"
+    },
+    "evidence": [
+      {
+        "date": "2025-10-13",
+        "headline": "Marjorie Taylor Greene Dodges Questions About 2028 Presidential Run After Podcast Comments - Dallas Express",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS2EzNnpUa0dLYjhMRFBTVHFvQ1VjeUIwMFlnZ0ZHWDBLUlFoVkhFVnpMNDdoMEs5eWVaOGhzQzE3WGR1RnZETlZybklYYnZaSnFieVg1ajVRS2g5NUpFY245Z2V5SlBtZTB2eVhyTldkbVFoWGxVcDRZLWxVY052QV81Y2owX2ZTR29ES2YyVGdXT0hYcUN6VE9MRkdRdERJUVpnR2xqeWx0Uzh1RHJVU1h3S3VlRjF0cEUxV1NqQzVJcEFB?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      }
+    ]
+  },
+  {
+    "id": "smith",
+    "name": "Stephen A. Smith",
+    "party": "Independent",
+    "role": "Sports media",
+    "bucket": "out",
+    "keys": [
+      "ruledOut",
+      "softConsidering",
+      "consideringQuote"
+    ],
+    "conf": "Low",
+    "delta": 0,
+    "lastSignal": "2026-09-04",
+    "headline": "Stephen A. Smith Says He's Open to 2028 Run After Pastor's Advice: 'You Don't Know What God Has Planned' - Beliefnet",
+    "why": "Backed away from earlier flirtation.",
+    "quote": "",
+    "tags": [
+      "celebrity",
+      "backed away"
+    ],
+    "evidence": [
+      {
+        "date": "2026-02-11",
+        "headline": "Stephen A. Smith says he has 'no choice' but to consider a run for president - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWlRdTU3TXJ0bEVPMU42aFl5VUF2aDdwY1I2bE1mbTRYcFFsZWIyM09RRXNRNW9ERjFVN0dhUXdfdVFZakhQdmdHMXBrLVdYcmpJS1g4VHp4QlZWaFBXU3l4UG5rVVFYOGdvcXRMRTA5WUZrUFFiYm1EU2Q2NXYwaGg0dVN2cmJlZGfSAY8BQVVfeXFMTkMwLXN1UkVReXRtYnloX3drQzBjRFBPZEhVckg5MVVsVWViRVpLUlJIbmVQNm5lYTNkTTNfSWc5YkhKMVhPV3pKNVFaZFVzbFdCTFpla0JWTTB3dHEwQUd2WkZQVlpOOXE0RWRlWEllS3BzanExelFDVEtmLWd5NVJGMVRfX19wa3VLOHRwdUE?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-10",
+        "headline": "Stephen A. Smith Says He's Open to 2028 Run After Pastor's Advice: 'You Don't Know What God Has Planned' - Beliefnet",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ1hRTlBXVURNZjBBOGl5MEY1RDNtN21rNGpOLVRjZUpOcUZEZlgwdEhXdUpEN1l6enYtejlmN2lrZHFCVG1xOHE5aER6WHJDR3NZTTdJQU5CSlRCNWUyV3Q1RmZRUlRrUV9TeVNPZEhORWY4cS1ob25rdlVLbTdkbjhfQi1acklIQ3BpWWNYc1RmVzQ4SEJfd1llSFUwZGZKTDJJTVNDakYtS3R6Tzl1UTIxcFNNOGRqLW9ENklNVEZSWUVmSkxOM1d0QnRlYXRqbGpLQWtyR1NYVTBNUXI5VGQ4cmtCMFd2WGI2V3Q1SlU?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-02-13",
+        "headline": "Stephen A. Smith continues to tease a presidential run, telling CBS Sunday Morning that while he has \"no desire\" to run he's not ruling it out. Read more below. - facebook.com",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQanZCeXRqd243dVFsSVJSOEs4dG9FYzkwQVZmVDd0Sm9nV01lOWowUHlFY1Fsd2p0UFJsZmJkdGl5WFJJV1hYY1hxak1GM0hyNHdkNjJVdVRsUXJycVdjUDJ2SDhwbWU2Z2xnU3hkTXZJZlRoTndKVEt1YXlfNFFQUEl6dVRkOTV5aHJiTXBybGlMNjRobzQ2YzQzNjhoc0xVSUplOGlqSnkzSFRTQ2FVdmMzcHdwR2ZkeHVfOWxfSS0zWENqSHVycVlNelJMdWt4T0NKaw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-02-16",
+        "headline": "Stephen A. Smith not ruling out presidential bid - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNTFNaU5MSEFVNVBmNW1YMEhYLTlhTzBFQzNQeE11NjNZT2dBOHliaGhhSEJaWUVreHlLTE5sZDhoVkRYUkcwLWY3T2JHZ0dCTk1nQ0h2Z0diS2o5V3dHUkM3bW9hOHRYcktNSVp4YThGaWpKSDVKSFYyajIxRS1scGVrQzk?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-02-13",
+        "headline": "Stephen A. Smith downplays 2028 campaign interest, but ‘not ruling it out’ - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMbzFhUmRtdTM4QWo5anlTSTRERXF4LUh3NFdYYlVqZzl0bENWSXpxVm1IdktkVW9vZmJUcTdPdzlQek43VlJJUlhSTzZXZkstOGJUMVBnM291SFFwYl9OX2I5LU5yREdaRmFXbmEwYjVvSzBuRFl0VTR2VGU0Z9IBgwFBVV95cUxPa2xoVE5Ub2dlbDhUNzRGdThmaVczWTVqa05oZTJXaDN1UFVYZ3lOM01idkxRZjcyNTh5MnVlaVR1Ynp5MlhTNjY2aGtoSnJsLXNCUWFSY0VVeFZEbWpPSTJEdTZ2VlNEamFRSlVvcTRmYjdlZlBYMFh3T1ZLUm5rdG9pcw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ1hRTlBXVURNZjBBOGl5MEY1RDNtN21rNGpOLVRjZUpOcUZEZlgwdEhXdUpEN1l6enYtejlmN2lrZHFCVG1xOHE5aER6WHJDR3NZTTdJQU5CSlRCNWUyV3Q1RmZRUlRrUV9TeVNPZEhORWY4cS1ob25rdlVLbTdkbjhfQi1acklIQ3BpWWNYc1RmVzQ4SEJfd1llSFUwZGZKTDJJTVNDakYtS3R6Tzl1UTIxcFNNOGRqLW9ENklNVEZSWUVmSkxOM1d0QnRlYXRqbGpLQWtyR1NYVTBNUXI5VGQ4cmtCMFd2WGI2V3Q1SlU?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Stephen_A._Smith"
+    }
+  },
+  {
+    "id": "kennedy",
+    "name": "John Kennedy",
+    "party": "Republican",
+    "role": "U.S. Senator (LA)",
+    "bucket": "soft",
+    "keys": [
+      "softConsidering",
+      "earlyState",
+      "donors",
+      "consideringQuote"
+    ],
+    "conf": "Low",
+    "delta": 5,
+    "lastSignal": "2026-12-11",
+    "headline": "Sen. John Kennedy not ruling out White House bid - The Hill",
+    "why": "Confirmed from the review queue.",
+    "quote": "",
+    "tags": [
+      "The Hill"
+    ],
+    "history": [
+      {
+        "date": "2026-06-17",
+        "from": 0,
+        "to": 1,
+        "reason": "confirmed from review: Sen. John Kennedy not ruling out White House bid - The Hill"
+      },
+      {
+        "date": "2026-09-18",
+        "from": 1,
+        "to": 2,
+        "reason": "Senate Republican on campaigning in 'close' red state races: 'These oughta be fat guy layups'"
+      },
+      {
+        "date": "2026-10-05",
+        "from": 2,
+        "to": 3,
+        "reason": "Republican senator John Kennedy is thinking about running for president: ‘Why not me on a rainy day?’ - The Independent"
+      }
+    ],
+    "evidence": [
+      {
+        "date": "2026-06-17",
+        "headline": "Sen. John Kennedy not ruling out White House bid - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkJyQ3lfcTBRbW1POWtaWkFtOWpvRWpXMHRCalQ3bzN4VEx6TVdmRUZjR19hdUdvYU5wUzhDem1kaTY0QkFZSExWRHRnajNJME44ZGdidXQ5R0JPRm8tV1loQmdQVHBKVlVGUEpxMnhxSkhvM2V6T1FycUVSUEJKdlRUcExSUTDSAYwBQVVfeXFMTXM3QmxpS09ESWJid0FKYzhYd3hrSUttT1JvM2k4Z09XRnJ3TnJKNnA4LWd6djFXa1NKb09yNFo3eDR2ZU5xR0ZFVnkydldfbG5LR0o2YTdXWVJCRWlLdXNtSDZGMUJwSTZpQVNFTms3ckM5WTdRTFVQdHhLYi1UbVBqc1VmVUhLWWc0NGc?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-06-16",
+        "headline": "GOP Senator John Kennedy Leaves Door Open For 2028 White House Run - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsdHgxWWotZ0tOZ3dsVmM4RndHdXBJcy1WNXpmVmJnYkZqVHFtVS1Vc3lpbEpmamw4VnB1UUptYXRhY0ZvX3NPbkxYYjlwSkh4WWpaNkxfb2hqRFNVOW8tU3VWNWEzSmlzdkpOb2NoWFQ1akp5c0NvLTgwSQ?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-16",
+        "headline": "GOP Senator John Kennedy Leaves Door Open For 2028 White House Run - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeG1PM193Nm9ZVVBaWUZxcHF6VFFYQWxEaTBCbkZSUUNzRzZtMFM2NThMNUgwOVRwanRsTkVSQTM5Q3kwNzlhSkttYjFoM3ZaTlMtZkRjMFRDVTZSa0lPd2hmUVh2WVo5WGNVU1hISnlsM1A4OXljMjNCRnFaZW1STg?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-06-17",
+        "headline": "Sen. John Kennedy not ruling out White House bid - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkJyQ3lfcTBRbW1POWtaWkFtOWpvRWpXMHRCalQ3bzN4VEx6TVdmRUZjR19hdUdvYU5wUzhDem1kaTY0QkFZSExWRHRnajNJME44ZGdidXQ5R0JPRm8tV1loQmdQVHBKVlVGUEpxMnhxSkhvM2V6T1FycUVSUEJKdlRUcExSUTA?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Medium"
+      },
+      {
+        "date": "2026-09-18",
+        "headline": "Senate Republican on campaigning in 'close' red state races: 'These oughta be fat guy layups'",
+        "url": "https://thehill.com/homenews/campaign/6097894-sen-kennedy-campaigns-red-states/",
+        "keys": [
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-09-20",
+        "headline": "US Sen. John Kennedy, in Iowa, predicts end of Iran war in 6 months",
+        "url": "https://iowacapitaldispatch.com/2026/09/19/us-sen-john-kennedy-in-iowa-predicts-end-of-iran-war-in-6-months/",
+        "keys": [
+          "donors",
+          "earlyState"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-10-05",
+        "headline": "Republican senator John Kennedy is thinking about running for president: ‘Why not me on a rainy day?’ - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0lrNXdLM1JTaUhtU0VDeExvUjRuVkgtV1J5bHZQR3NIMFhhR1c0OV9wY3VvcENzeW56emxvTnE5ejhxVk02NXVWdmw2bEFzeTlQNmk1SFRENXA1ZFNodVFZbEh3eG9GQklUa1liR3l5TTRmVGJjX1l6QWlsWTZmVXFNaEhWWnBfUXYxSXpSRUJhSDJ1aWlrZjhLMUoxWlFiLUZ6ZXI1d3ZRSnZOTEI0eHVTajVDTlk?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-23",
+        "headline": "Sen. John Kennedy leaves door open to possible 2028 presidential bid - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNmxlVnlpeEhOQVNSX2tQR3NRVWtKM3FGWTlIMV9sVjBmaTBPRERuOF9TdW00MzZhaXNWbU9KX2UtZ0Rnb1ZQX2xhWjlONDd2QVBPalFmNFFneXl2V1MzVjJMeVNDbWVoWjl4dEQyQjJwNDhoRTQyYVBwbWx2YWNvM3N2bw?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-24",
+        "headline": "Republican Sen. John Kennedy leaves door open to 2028 presidential campaign - Baltimore Sun",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXFwTUxNZ3hKYmVBcUlTSGdtVWFhUk02ZGtEcF8tdTdIMHBzeUJscGRLMU9YUXRFOWVrNnpPbTBZNEs3MF9QS3ZQbjhvaGRzejY0Q19hNWxlU1NGQ0pzUjdyM3c2R3BfQUhiY0lGSTVSb2U2NW0wem02S1p2OEd4WmNtcFkwS2ZSXzdSbHk1ODBCNGt4dDZlcXRsOEE2LUViOWVQSjZrUm14dXRBd2hiLS16VFV2UQ?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-11-23",
+        "headline": "Watch Sen. John Kennedy leaves door open to possible 2028 presidential bid - FNC - FOX One",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1hXekFFMUExMVRTbnR4bzczZW93ODFZYXh4RW9vdGNZa0xTZmU4UUNfS0RTWjZhVGEzN0ttVnBEcW5jLXQ1QTlVdHQzWXB5ZEZYamtxdy1GbWxSZjg2eWEyYkxXa29vWTlTVkF0QWN5eExvVDlEUk5GSWFsQkJaSXNTLTY1SHZheVZOZTIzQS1UWWpvYUs4TzBpZHZvdmd5enhBbl92dDVFWTYtbjVFZEJ3?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "John Kennedy Doesn't Rule Out A 2028 Run: Report - Yahoo News Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xbkFiaEtmc2R5dDJwNGhPNklObk5wS1hWRlJBMlBCQk5paW9feHBfTUtPdThZbVFZWmV5MXRVVUQ0ZVRRcy1vd053eHVWaURuel9NNjFBSU92Ri1lWFFuUHJnVmJobU1jN0FNeGhXck9PcG0xdEZBRHBR?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
+      }
+    ],
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkJyQ3lfcTBRbW1POWtaWkFtOWpvRWpXMHRCalQ3bzN4VEx6TVdmRUZjR19hdUdvYU5wUzhDem1kaTY0QkFZSExWRHRnajNJME44ZGdidXQ5R0JPRm8tV1loQmdQVHBKVlVGUEpxMnhxSkhvM2V6T1FycUVSUEJKdlRUcExSUTDSAYwBQVVfeXFMTXM3QmxpS09ESWJid0FKYzhYd3hrSUttT1JvM2k4Z09XRnJ3TnJKNnA4LWd6djFXa1NKb09yNFo3eDR2ZU5xR0ZFVnkydldfbG5LR0o2YTdXWVJCRWlLdXNtSDZGMUJwSTZpQVNFTms3ckM5WTdRTFVQdHhLYi1UbVBqc1VmVUhLWWc0NGc?oc=5",
+    "links": {
+      "wikipedia": "https://en.wikipedia.org/wiki/John_Kennedy_(Louisiana_politician)"
+    },
+    "early_states": {
+      "IA": 2
+    },
+    "early_states_last": {
+      "IA": "2026-09-20"
+    }
+  }
+]
