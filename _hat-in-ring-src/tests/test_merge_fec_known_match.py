@@ -56,20 +56,20 @@ def test_fec_matches_existing_record_by_fec_id(tmp_path):
     assert ds.review == []
 
 
-def test_fec_matches_existing_record_by_name_fallback(tmp_path):
-    # No fec_ids on the record -> match must fall through to the name comparison
-    # (merge.py:109-111), then seed the fec_id onto the record (merge.py:140-142).
+def test_fec_name_only_match_no_longer_binds(tmp_path):
+    # AUD-006: a filer is bound by FEC candidate ID only. A record with no
+    # fec_ids is not matched by name; the filer goes to review instead.
     rec = _rec(id="x", name="Jane Roe", keys=["softConsidering"], conf="Low")
     ds = Dataset([rec], today=TODAY)
     changed = ds.apply_fec(_sig(fec_id="P80000002", name="ROE, JANE",
                                 key="exploratory", confidence="High",
                                 headline="Registered with FEC (no Form 2 yet)",
                                 committee_id=None))
-    assert changed is True
+    assert changed is False
     r = ds.by_id["x"]
-    assert r["fec_ids"] == ["P80000002"], "fec_id must be seeded onto the matched record"
-    assert "exploratory" in r["keys"]
-    assert r["history"][-1]["from"] == 1 and r["history"][-1]["to"] == 4
+    assert "fec_ids" not in r or r["fec_ids"] == []
+    assert "exploratory" not in r["keys"]
+    assert any(i.get("fec_id") == "P80000002" for i in ds.review)
 
 
 def test_fec_known_record_duplicate_key_is_noop(tmp_path):
