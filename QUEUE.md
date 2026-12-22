@@ -27,14 +27,14 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `done_when:` `tests/golden/` holds a corpus of the historical false positives (Oct 19, Nov 30, Dec 8, Dec 16 incidents plus the audit probe list) and sampled real headlines, each with title, source, expected person and expected keys; a test runs the corpus under pytest (so it runs in the daily ingest's test step) and reports a readable diff on change; a replay script re-classifies stored headlines for the last 7 days and lists status changes against a committed baseline, and the replay over the stored signal history shows only the expected diff. No behaviour change to the classifier or pipeline.
   - `notes:` Done Dec 21: merged d5022376 (#25, commit 5111f6a3). 266-row golden corpus (tests/golden/headlines.jsonl) ratcheted to current output; tests/test_golden_corpus.py runs in pytest (401 passed, was 397). Replay: python -m tests.golden.replay [--days 7|--check] over frozen Dec 21 snapshot; full history 622 stored headlines / 141 differ from stored, last 7 days 17 / 6 changed; baseline matches. Test-only, no classifier or pipeline change.
 
-- [ ] **Q-002** — AUD-009: Honest freshness on news outage
-  - `status:` `claimed`
-  - `claimed_by:` `grokbot:wire-desk`
+- [x] **Q-002** — AUD-009: Honest freshness on news outage
+  - `status:` `done`
+  - `claimed_by:` `none`
   - `claimed_at:` `2026-12-22T00:02:09-05:00`
   - `lease_until:` `2026-12-22T02:02:09-05:00`
-  - `branch_or_pr:` `feat/q-002-honest-freshness`
+  - `branch_or_pr:` `https://github.com/DaveHomeAssist/hatinring/pull/28`
   - `done_when:` Fetch returns per-source status; ingest stats (feeds ok/total, items) are written into `freshness.json` and a committed `ingest_health.jsonl`; the job fails when items == 0 or feeds ok < 50%; a test with feedparser patched empty exits non-zero, and one dead feed shows `ok:false`. Changes to the public freshness contract must stay backward compatible with the dashboard.
-  - `notes:` Independent of Q-001. Alerting on a trusted source missing three days and the on-page "data not refreshed since X" text are part of AUD-009; keep any new issue-filing consistent with the existing pipeline-failure alert.
+  - `notes:` Done Dec 22: merged be60f3aa (#28, commit 850f04c9). Per-source status from fetch; freshness.json gains an ingest block (feeds ok/total, items, problems) and data/ingest_health.jsonl gets one row per day; news ingest exits 3 when items==0 or feeds ok <50 percent, so the workflow skips commit and fires the pipeline-failure alert. tests/test_ingest_health.py: empty feedparser exits 3, one dead feed shows ok:false. Local 427 passed; CI green. Not included: on-page text (failed run is not published, existing 48h banner covers it).
 
 - [x] **Q-003** — AUD-030: Add workflow and socket timeouts
   - `status:` `done`
