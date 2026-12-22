@@ -93,8 +93,112 @@ def _freshness_payload(today: date) -> dict:
 def write_freshness(today: date) -> Path:
     DATA.mkdir(exist_ok=True)
     out = DATA / "freshness.json"
-    out.write_text(json.dumps(_freshness_payload(today), indent=2) + "\n", encoding="utf-8")
+    payload = _freshness_payload(today)
+    # Keep the ingest health block written by the last news ingest (AUD-009);
+    # build and iOS-sync rewrites must not drop it.
+    if out.exists():
+        try:
+            prev = json.loads(out.read_text(encoding="utf-8"))
+            if isinstance(prev, dict) and "ingest" in prev:
+                payload["ingest"] = prev["ingest"]
+        except (json.JSONDecodeError, OSError):
+            pass
+    out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     return out
+
+
+# AUD-009: a news ingest is unhealthy when it fetched no items at all, or when
+# fewer than half of the sources answered.
+MIN_FEEDS_OK_RATIO = 0.5
+TRUSTED_ZERO_DAYS = 3
+
+
+def _trusted_feed_ids(cfg: dict) -> set[str]:
+    """Registry ids of trusted outlets (AP, Reuters, ...), matched by name."""
+    out = set()
+    for f in cfg.get("feeds", []) or []:
+        if clf.is_trusted(f.get("name") or "", ""):
+            out.add(f.get("id"))
+    return out
+
+
+def record_ingest_health(today: date, health: dict, cfg: dict,
+                         fetch_error: str = "") -> tuple[dict, list[str]]:
+    """Append one row to data/ingest_health.jsonl, mirror the summary into
+    freshness.json, and return (summary, problems). Idempotent per date: a
+    re-run on the same day replaces that day's row."""
+    sources = list(health.get("sources") or [])
+    total = len(sources)
+    ok = sum(1 for s in sources if s.get("ok"))
+    items = int(health.get("items") or 0)
+    problems: list[str] = []
+    if fetch_error:
+        problems.append(f"news fetch failed: {fetch_error}")
+    if items == 0:
+        problems.append("news ingest returned 0 items")
+    if total and ok / total < MIN_FEEDS_OK_RATIO:
+        problems.append(f"only {ok}/{total} news sources ok (< 50%)")
+    if not total and not fetch_error:
+        problems.append("no news source status recorded")
+
+    path = DATA / "ingest_health.jsonl"
+    rows = []
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                try:
+                    rows.append(json.loads(line))
+                except json.JSONDecodeError:
+                    continue
+    rows = [r for r in rows if r.get("date") != today.isoformat()]
+
+    # Trusted sources (AP, Reuters) returning 0 items N days running.
+    trusted = _trusted_feed_ids(cfg)
+    zero_streak: dict[str, int] = {}
+    by_id = {s.get("id"): s for s in sources}
+    for tid in sorted(trusted):
+        streak = 0
+        if by_id.get(tid, {}).get("items", 0) == 0:
+            streak = 1
+            for r in reversed(rows):
+                prev = {s.get("id"): s for s in r.get("sources", [])}.get(tid)
+                if prev is None or prev.get("items", 0) != 0:
+                    break
+                streak += 1
+        zero_streak[tid] = streak
+    alerts = [f"trusted source {t} returned 0 items {n} days running"
+              for t, n in zero_streak.items() if n >= TRUSTED_ZERO_DAYS]
+
+    row = {
+        "date": today.isoformat(),
+        "items": items,
+        "feeds_ok": ok,
+        "feeds_total": total,
+        "healthy": not problems,
+        "problems": problems,
+        "alerts": alerts,
+        "sources": sources,
+    }
+    rows.append(row)
+    DATA.mkdir(exist_ok=True)
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+
+    summary = {k: row[k] for k in ("date", "items", "feeds_ok", "feeds_total", "healthy", "problems", "alerts")}
+    summary["sources"] = [{k: s.get(k) for k in ("id", "ok", "items")} for s in sources]
+    fp = DATA / "freshness.json"
+    payload = _freshness_payload(today)
+    if fp.exists():
+        try:
+            cur = json.loads(fp.read_text(encoding="utf-8"))
+            if isinstance(cur, dict):
+                payload = cur
+        except (json.JSONDecodeError, OSError):
+            pass
+    payload["ingest"] = summary
+    fp.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    for a in alerts:
+        log.warning("ingest health: %s", a)
+    return summary, problems
 
 
 def _attach_ios_images(records: list[dict]) -> None:
@@ -247,6 +351,9 @@ def run(args):
     ds = Dataset(records, today=today)
 
     fec_signals, news_items = [], []
+    news_health: dict = {}
+    news_fetch_error = ""
+    news_requested = bool(args.news or args.all)
     if args.offline:
         fx = Path(args.fixtures)
         if (args.fec or args.all) and (fx / "fec_signals.json").exists():
@@ -255,6 +362,10 @@ def run(args):
         if (args.news or args.all) and (fx / "news_items.json").exists():
             raw = json.loads((fx / "news_items.json").read_text(encoding="utf-8"))
             news_items = [newsmod.NewsItem(**r) for r in raw]
+            if news_requested:
+                news_health = {"sources": [{"id": "fixtures", "kind": "offline", "ok": True,
+                                            "items": len(news_items), "error": ""}],
+                               "items": len(news_items)}
     else:
         if args.fec or args.all:
             try:
@@ -268,9 +379,11 @@ def run(args):
                     throttle=cfg.get("news_throttle", 1.0),
                     feeds=cfg.get("feeds", []),
                     feed_limit=cfg.get("feed_limit", 40),
-                    feed_timeout=cfg.get("feed_timeout", 20))
+                    feed_timeout=cfg.get("feed_timeout", 20),
+                    health=news_health)
             except Exception as e:
                 log.error("news fetch failed: %s", e)
+                news_fetch_error = f"{type(e).__name__}: {e}"
 
     classified = clf.classify_batch(news_items, watchlist) if news_items else []
 
@@ -336,6 +449,24 @@ def run(args):
                TEMPLATES, out, built=today)
         print(f"built dashboard -> {out}")
 
+    if ingest_mode and news_requested:
+        if not news_health and not news_fetch_error:
+            # A caller that replaced fetch_all (tests) reports no per-source
+            # status; judge by the items it returned.
+            news_health = {"sources": [{"id": "news", "kind": "unknown",
+                                        "ok": bool(news_items), "items": len(news_items),
+                                        "error": ""}],
+                           "items": len(news_items)}
+        summary, problems = record_ingest_health(today, news_health, cfg, news_fetch_error)
+        log.info("ingest health: %d items, %d/%d sources ok, healthy=%s",
+                 summary["items"], summary["feeds_ok"], summary["feeds_total"], summary["healthy"])
+        if problems:
+            # Exit non-zero so the workflow stops before commit and its failure
+            # alert fires; the health row is written for local inspection.
+            for pr in problems:
+                log.error("ingest health: %s", pr)
+            return 3
+
     if args.sync_ios:
         sync_ios_bundle(
             today,
@@ -364,8 +495,8 @@ def main(argv=None):
         format="%(levelname)s %(name)s: %(message)s")
     if not any([a.all, a.fec, a.news, a.build, a.sync_ios]):
         p.error("nothing to do: pass --all, --sync-ios, or some of --fec/--news/--build")
-    run(a)
-    return 0
+    rc = run(a)
+    return rc if isinstance(rc, int) else 0
 
 
 if __name__ == "__main__":

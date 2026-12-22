@@ -156,8 +156,17 @@ def _socket_timeout(seconds: float | None):
         socket.setdefaulttimeout(prev)
 
 
+def _response_ok(feed) -> tuple[bool, str]:
+    """Did the HTTP fetch behind a parsed feed succeed? feedparser reports the
+    status when it made the request; a stubbed feed without one counts as ok."""
+    status = getattr(feed, "status", None)
+    if isinstance(status, int) and status >= 400:
+        return False, f"HTTP {status}"
+    return True, ""
+
+
 def fetch_query(query: str, limit: int = 25, source_id: str = "gnews",
-                timeout: float = 20.0) -> list[NewsItem]:
+                timeout: float = 20.0, status: dict | None = None) -> list[NewsItem]:
     """One Google News query. Bounded by the socket timeout like fetch_feed; a
     stalled or failed query logs and returns [] so it degrades the run instead
     of hanging it (AUD-030)."""
@@ -167,14 +176,22 @@ def fetch_query(query: str, limit: int = 25, source_id: str = "gnews",
             feed = feedparser.parse(url, agent=UA)
     except Exception as e:                                   # noqa: BLE001
         log.error("news: query %s failed (%s: %s)", query[:48], type(e).__name__, e)
+        if status is not None:
+            status.update(ok=False, error=f"{type(e).__name__}: {e}")
         return []
+    ok, err = _response_ok(feed)
+    if getattr(feed, "bozo", 0) and not feed.entries:
+        ok, err = False, str(getattr(feed, "bozo_exception", "unparseable"))
+    if status is not None:
+        status.update(ok=ok, error=err)
     items = _to_items(feed.entries, limit=limit, query=query, source_id=source_id,
                       scoped=True, fallback_source="")
     log.info("news: %-48s -> %d items", query[:48], len(items))
     return items
 
 
-def fetch_feed(spec: dict, limit: int = 40, timeout: float = 20.0) -> list[NewsItem]:
+def fetch_feed(spec: dict, limit: int = 40, timeout: float = 20.0,
+               status: dict | None = None) -> list[NewsItem]:
     """Fetch one registry entry. Never raises: a dead or malformed feed logs and
     returns [] so one bad outlet degrades the ingest instead of failing it."""
     fid = spec.get("id") or "?"
@@ -188,7 +205,7 @@ def fetch_feed(spec: dict, limit: int = 40, timeout: float = 20.0) -> list[NewsI
                 return []
             # Routed through Google News, but attributed to the real outlet so
             # RELIABILITY grades it as that outlet and the audit log can show it.
-            items = fetch_query(q, limit=limit, source_id=fid)
+            items = fetch_query(q, limit=limit, source_id=fid, status=status)
             for it in items:
                 if not it.source:
                     it.source = name
@@ -202,22 +219,35 @@ def fetch_feed(spec: dict, limit: int = 40, timeout: float = 20.0) -> list[NewsI
         if getattr(feed, "bozo", 0) and not feed.entries:
             log.warning("news: feed %s did not parse (%s); skipped", fid,
                         getattr(feed, "bozo_exception", "unknown"))
+            if status is not None:
+                status.update(ok=False, error=str(getattr(feed, "bozo_exception", "unparseable")))
             return []
+        if status is not None:
+            ok, err = _response_ok(feed)
+            status.update(ok=ok, error=err)
         items = _to_items(feed.entries, limit=limit, query=f"feed:{fid}",
                           source_id=fid, scoped=False, fallback_source=name)
         log.info("news: %-24s -> %d items", fid, len(items))
         return items
     except Exception as e:                                   # noqa: BLE001
         log.error("news: feed %s failed (%s: %s)", fid, type(e).__name__, e)
+        if status is not None:
+            status.update(ok=False, error=f"{type(e).__name__}: {e}")
         return []
 
 
 def fetch_all(watchlist: list[dict], broad_queries: list[str],
               throttle: float = 1.0, per_person_limit: int = 12,
               feeds: list[dict] | None = None, feed_limit: int = 40,
-              feed_timeout: float = 20.0) -> list[NewsItem]:
+              feed_timeout: float = 20.0, health: dict | None = None) -> list[NewsItem]:
     """Google News (one scoped query per tracked person + broad discovery
-    queries), then every registry feed. Deduped by URL across all sources."""
+    queries), then every registry feed. Deduped by URL across all sources.
+
+    When health is given it is filled with per-source status (AUD-009):
+    {"sources": [{"id", "kind", "ok", "items", "error"}...], "items": n}.
+    The Google News per-person and broad queries count as one source, "gnews",
+    which is ok when at least half of its queries succeeded."""
+    sources: list[dict] = []
     seen: set[str] = set()
     out: list[NewsItem] = []
     queries: list[str] = []
@@ -232,13 +262,37 @@ def fetch_all(watchlist: list[dict], broad_queries: list[str],
                 seen.add(item.url)
                 out.append(item)
 
+    g_ok = 0
+    g_items = 0
+    g_err = ""
     for q in queries:
-        _absorb(fetch_query(q, limit=per_person_limit))
+        st: dict = {}
+        got = fetch_query(q, limit=per_person_limit, status=st)
+        g_items += len(got)
+        if st.get("ok", True):
+            g_ok += 1
+        elif not g_err:
+            g_err = st.get("error", "")
+        _absorb(got)
         time.sleep(throttle)
+    if queries:
+        ok = g_ok * 2 >= len(queries)
+        sources.append({"id": "gnews", "kind": "gnews", "ok": ok,
+                        "items": g_items, "queries_ok": g_ok,
+                        "queries_total": len(queries),
+                        "error": "" if ok else (g_err or "queries failed")})
 
     for spec in (feeds or []):
-        _absorb(fetch_feed(spec, limit=feed_limit, timeout=feed_timeout))
+        st = {}
+        got = fetch_feed(spec, limit=feed_limit, timeout=feed_timeout, status=st)
+        _absorb(got)
+        sources.append({"id": spec.get("id") or "?", "kind": spec.get("kind", "direct"),
+                        "ok": bool(st.get("ok", True)), "items": len(got),
+                        "error": st.get("error", "")})
         time.sleep(throttle)
+    if health is not None:
+        health["sources"] = sources
+        health["items"] = len(out)
 
     by_source: dict[str, int] = {}
     for it in out:
