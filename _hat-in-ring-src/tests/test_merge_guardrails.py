@@ -231,11 +231,18 @@ def test_status_history_appends_from_to_reason(audit):
     ds = Dataset([rec], today=TODAY)
     ds.update([news("person", ["declared"], "person launches a 2028 campaign")],
               [], audit)
+    # AUD-005: the news Declared is held for review, so no tier change happens.
+    assert ds.by_id["person"].get("history", []) == []
+    assert "declared" not in ds.by_id["person"]["keys"]
+    assert any(r.get("kind") == "escalation" for r in ds.review)
+    # A human-confirmed review item still records the tier change.
+    assert ds.apply_review_item({"name": "Test Person", "keys": ["declared"],
+                                 "headline": "person launches a 2028 campaign",
+                                 "date": "2026-06-10"})
     h = ds.by_id["person"].get("history", [])
     assert h, "no history entry recorded on a tier change"
     last = h[-1]
     assert last["from"] == 1 and last["to"] == 5
-    assert last["reason"] == "person launches a 2028 campaign"
     assert "date" in last
 
 

@@ -82,7 +82,8 @@ def test_trusted_news_escalation_on_ruled_out_is_held_for_review(tmp_path, pid, 
     assert not ({"declared", "exploratory"} & set(rec["keys"])), pid
     assert derive_status(rec["keys"]) == (0, "Ruled out")
     assert rec["bucket"] == "out"
-    held = [i for i in ds.review if i.get("note") == RULED_OUT_HOLD_NOTE]
+    # Since AUD-005 every news escalation is held, so the note is the general one.
+    held = [i for i in ds.review if i.get("kind") == "escalation"]
     assert held and held[0]["name"] == BY_ID[pid]["name"]
     assert held[0]["kind"] == "escalation"
 
@@ -95,7 +96,7 @@ def test_non_escalation_keys_still_apply_to_ruled_out(tmp_path):
     assert "declared" not in ds.by_id["carlson"]["keys"]
 
 
-def test_trusted_escalation_still_applies_to_candidates_not_ruled_out(tmp_path):
+def test_trusted_escalation_is_held_for_review_for_every_candidate(tmp_path):
     rec = {"id": "landrieu", "name": "Mitch Landrieu", "party": "Democrat",
            "role": "x", "bucket": "considering", "keys": ["earlyState"],
            "conf": "Medium", "delta": 0, "lastSignal": "2026-09-01",
@@ -106,4 +107,7 @@ def test_trusted_escalation_still_applies_to_candidates_not_ruled_out(tmp_path):
                    url="https://apnews.com/y", source="AP News", date="2026-12-16",
                    trusted=True)
     ds.update([c], [], tmp_path / "s.jsonl")
-    assert derive_status(rec["keys"])[1] == "Declared"
+    # AUD-005: news never sets Declared by itself; the escalation waits for review.
+    assert derive_status(rec["keys"])[1] != "Declared"
+    assert "declared" not in rec["keys"]
+    assert any(i.get("kind") == "escalation" for i in ds.review)

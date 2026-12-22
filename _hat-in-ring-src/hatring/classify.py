@@ -186,23 +186,64 @@ def _guess_name(title: str) -> str:
     return title.split(" - ")[0][:40]
 
 
-def _match_person(text: str, watchlist: list[dict]):
-    """Return (id, alias) for the first watchlist person whose alias appears.
+# Other offices / non-candidacy objects. A considering or denial phrase whose
+# object is one of these is not about the presidential race (CODE-002).
+OTHER_OFFICE = re.compile(
+    r"\b(senate|senator|governor|governorship|gubernatorial|mayor|mayoral|"
+    r"house seat|congress|congressional|attorney general|secretary of state|"
+    r"lieutenant|leadership|leader|re-?election|prop(?:osition)?\s*\d+|"
+    r"pac-?12|state senate|state house)\b", re.I)
+PRESIDENTIAL = re.compile(r"\b(president|presidential|white house|2028)\b", re.I)
+# "says", "said", "tells" right after a name marks that person as the speaker,
+# i.e. the grammatical subject of a headline ("Ro Khanna says AOC's 2028 bid...").
+_SPEAKER_AFTER = re.compile(r"^\s*(?:[a-z.]+\s+){0,2}?(says|said|tells|told|argues|insists|claims)\b", re.I)
+_POSSESSIVE_AFTER = re.compile(r"^['’]s\b")
+
+
+def _alias_hits(text: str, watchlist: list[dict]):
+    """All valid alias hits: (start, end, person_id, alias)."""
+    hits = []
+    for order, p in enumerate(watchlist):
+        first = p["name"].split()[0]
+        for alias in (p.get("aliases") or [p["name"]]):
+            for m in re.finditer(r"\b" + re.escape(alias) + r"\b", text, re.I):
+                if " " not in alias:
+                    prev = re.search(r"([A-Z][a-zA-Z.'\-]+)\s+$", text[:m.start()])
+                    if prev and prev.group(1) not in _TITLES and prev.group(1).lower() != first.lower():
+                        continue
+                hits.append((m.start(), m.end(), p["id"], alias, order))
+    return hits
+
+
+def _match_person(text: str, watchlist: list[dict], title: str | None = None):
+    """Return (id, alias) for the headline SUBJECT (AUD-005 / CODE-003).
+
+    The subject is the person named earliest in the title, except that a person
+    immediately followed by a speech verb ("Khanna says ...") is preferred, and a
+    possessive mention ("AOC's 2028 bid") is not treated as the subject when
+    another person is named. Falls back to the summary when the title names no
+    one. Ties keep watchlist order.
 
     A bare single-token surname alias (e.g. "Harris") only matches if it is NOT
     immediately preceded by a different capitalized first name — so "Mike Harris"
     does not bind to Kamala Harris (M4). A title ("Gov.", "Sen.") or the person's
     own first name before the surname is fine; sentence-initial use is allowed.
     """
-    for p in watchlist:
-        first = p["name"].split()[0]
-        for alias in (p.get("aliases") or [p["name"]]):
-            for m in re.finditer(r"\b" + re.escape(alias) + r"\b", text, re.I):
-                if " " not in alias:                       # bare surname / single token
-                    prev = re.search(r"([A-Z][a-zA-Z.'\-]+)\s+$", text[:m.start()])
-                    if prev and prev.group(1) not in _TITLES and prev.group(1).lower() != first.lower():
-                        continue                            # different person, same surname
-                return p["id"], alias
+    if title is None:
+        title, _, summary = text.partition(". ")
+    else:
+        summary = text[len(title):] if text.startswith(title) else text
+    for scope in (title, summary):
+        hits = _alias_hits(scope, watchlist)
+        if not hits:
+            continue
+        hits.sort(key=lambda h: (h[0], h[4]))
+        speakers = [h for h in hits if _SPEAKER_AFTER.search(scope[h[1]:])]
+        if speakers:
+            h = speakers[0]
+            return h[2], h[3]
+        h = hits[0]
+        return h[2], h[3]
     return None, None
 
 
@@ -212,6 +253,47 @@ def is_cycle_relevant(text: str, watchlist: list[dict]) -> bool:
     if RACE_RX.search(text):
         return True
     return _match_person(text, watchlist)[0] is not None
+
+
+_CONSIDER_RXS = None
+
+
+def _other_office_object(text: str) -> bool:
+    """True if every considering phrase in text is followed (same clause) by
+    another office and no presidential word."""
+    global _CONSIDER_RXS
+    if _CONSIDER_RXS is None:
+        rules = dict(RULES)
+        _CONSIDER_RXS = (rules["consideringQuote"], rules["softConsidering"])
+    found = False
+    for rx in _CONSIDER_RXS:
+        for m in rx.finditer(text):
+            found = True
+            tail = text[m.end():m.end() + 60]
+            cut = _CLAUSE_BREAK.search(tail)
+            if cut:
+                tail = tail[:cut.start()]
+            span = m.group(0) + tail
+            if PRESIDENTIAL.search(span) or not OTHER_OFFICE.search(tail):
+                return False
+    return found
+
+
+def _is_question_headline(title: str) -> bool:
+    """A headline that asks rather than reports. Google News appends
+    ' - Source', which is ignored. A '?' that ends an opening hook followed by a
+    statement ('Who Is Dan Greaney? The Simpsons writer announces...') is not a
+    question headline."""
+    t = (title or "").strip()
+    if " - " in t:
+        head, tail = t.rsplit(" - ", 1)
+        if 0 < len(tail) <= 45:
+            t = head.strip()
+    if t.endswith("?"):
+        return True
+    # A trailing question after a statement: "... in 2028. Would you vote for him?"
+    last = max(t.rfind(". "), t.rfind("! "))
+    return last != -1 and t[last + 2:].strip().endswith("?") and "?" in t[last + 2:]
 
 
 def classify_item(item, watchlist: list[dict]) -> Classified | None:
@@ -250,6 +332,17 @@ def classify_item(item, watchlist: list[dict]) -> Classified | None:
     soft_rx = dict(RULES)["softConsidering"]
     if ruled_rx.search(soft_rx.sub(" ", text)):
         keys = [k for k in keys if k not in ESCALATION_KEYS and k != "consideringQuote"]
+    # AUD-005: a question headline ("Will X run for president?") is speculation,
+    # not a statement: it cannot set Declared, Exploratory or considering.
+    if _is_question_headline(item.title):
+        keys = [k for k in keys if k not in ESCALATION_KEYS
+                and k not in ("consideringQuote", "softConsidering")]
+    # AUD-005: considering keys about ANOTHER office ("considering a run for
+    # governor") are not presidential signals. Drop them unless the phrase's own
+    # clause names the presidency.
+    if {"consideringQuote", "softConsidering"} & set(keys):
+        if _other_office_object(text):
+            keys = [k for k in keys if k not in ("consideringQuote", "softConsidering")]
     keys = list(dict.fromkeys(keys))                # dedup, preserve order
     if not keys:
         return None                                 # no political signal -> drop
@@ -260,7 +353,7 @@ def classify_item(item, watchlist: list[dict]) -> Classified | None:
         STRENGTH.get(declarative, 0), "Low")
     confidence = _min_conf(item.confidence_ceiling, sig_conf)
 
-    pid, alias = _match_person(text, watchlist)
+    pid, alias = _match_person(text, watchlist, title=item.title)
     official = next((w.get("official_domains") or [] for w in watchlist if w.get("id") == pid), [])
     trusted = is_trusted(item.source, item.url, official)
     # Parody/satire never auto-applies to the live board: force it to review
