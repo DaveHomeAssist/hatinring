@@ -76,14 +76,14 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
 
 ## Phase 3 — Public history cleanup
 
-- [ ] **Q-007** — AUD-016: Correct false Landrieu and Yang Declared events and deduplicate timeline rows
-  - `status:` `claimed`
-  - `claimed_by:` `grokbot:wire-desk`
+- [x] **Q-007** — AUD-016: Correct false Landrieu and Yang Declared events and deduplicate timeline rows
+  - `status:` `done`
+  - `claimed_by:` `none`
   - `claimed_at:` `2026-12-22T00:20:35-05:00`
   - `lease_until:` `2026-12-22T02:20:35-05:00`
-  - `branch_or_pr:` `feat/q-007-timeline-corrections`
+  - `branch_or_pr:` https://github.com/DaveHomeAssist/hatinring/pull/31 (merged f1ebffc5; feature commit c9bf681d)
   - `done_when:` The Landrieu "Declared" (Apr 19) and Yang "Declared" (Oct 1, 2025) events are removed or marked corrected; Landrieu's displayed mezha.net headline is replaced with the MS NOW Nov 12 item; reconstructed rows within 2 days are de-duplicated; no Declared transition remains in the timeline except Greaney; no (id, from, to) appears twice. Data correction only; no destructive deletion of history beyond marking corrected.
-  - `notes:` Independent.
+  - `notes:` Done 2026-12-22. History entries kept and marked corrected (not deleted). timeline.json 32 -> 20 events. tests/test_timeline_corrections.py (6 new); full suite 464 passed. Security baseline green. Deploy green; live data/latest.json timeline has 20 events, 0 Declared rows, 0 mezha.net, no duplicate (id, from, to); /c/landrieu/ shows the MS NOW headline. The iOS Build check was cancelled before running because its runner label macos-14-arm64-us-default is not supported (same on Dec 15); not caused by this change.
 
 ## Parked (blocked)
 
