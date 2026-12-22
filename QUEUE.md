@@ -57,11 +57,11 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
 ## Phase 2 — Classifier and FEC correctness (after Q-001)
 
 - [ ] **Q-005** — AUD-005: Classifier guards for news-sourced Declared/Exploratory, considering keys, and subject attribution
-  - `status:` `open`
-  - `claimed_by:` `none`
-  - `claimed_at:` `none`
-  - `lease_until:` `none`
-  - `branch_or_pr:` `none`
+  - `status:` `claimed`
+  - `claimed_by:` `grokbot:wire-desk`
+  - `claimed_at:` `2026-12-22T00:09:01-05:00`
+  - `lease_until:` `2026-12-22T02:09:01-05:00`
+  - `branch_or_pr:` `feat/q-005-classifier-guards`
   - `done_when:` News-sourced Declared and Exploratory route to review (trust gate kept and tightened); office and question-mark guards on the considering keys; attribution follows the headline subject, not the first watchlist match; golden corpus shows no unreviewed diff; "AOC announces run for the Senate" and a "?" headline cannot set Declared or considering. Do not just widen the denylist; no LLM classifier.
   - `notes:` Depends on Q-001. AUD-005 also lists AUD-004 (Q-008, blocked on Dave) so review can absorb the load; proceed only if the corpus/replay shows the added review volume is bounded, otherwise park as blocked.
 
