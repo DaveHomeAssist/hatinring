@@ -38,6 +38,7 @@ _DOWNGRADE_KEYS = {"ruledOut", "barred"}
 # and use apply_fec, which this gate does not touch.
 _ESCALATION_KEYS = {"declared", "exploratory"}
 ESCALATION_NOTE = "escalation — needs a trusted source or human review"
+NEWS_ESCALATION_REVIEW_NOTE = "news escalation from a trusted outlet — confirm before applying (AUD-005)"
 RULED_OUT_HOLD_NOTE = "escalation on a ruled-out candidate — confirm before applying"
 
 
@@ -213,24 +214,19 @@ class Dataset:
         # Escalations (Declared / Exploratory) from an untrusted outlet are never
         # applied on keyword evidence alone: hold them for a human, apply the rest.
         held = set()
-        if _ESCALATION_KEYS & set(c.keys) and not getattr(c, "trusted", False):
+        # AUD-005: NO news item puts Declared / Exploratory on the board by
+        # itself, trusted outlet or not. Every news escalation is held for human
+        # review (kind=escalation); only an FEC filing or a confirmed review
+        # decision sets it. The trust flag is kept and marks priority.
+        if _ESCALATION_KEYS & set(c.keys):
             held = _ESCALATION_KEYS & set(c.keys)
+            note = (NEWS_ESCALATION_REVIEW_NOTE if getattr(c, "trusted", False)
+                    else ESCALATION_NOTE)
             self.review.append({"name": rec["name"], "headline": c.headline,
                                 "url": c.url, "source": c.source, "date": c.date,
-                                "keys": sorted(held), "note": ESCALATION_NOTE,
-                                "kind": "escalation"})
-        # A human-confirmed rule-out (ruledOut / barred already on the record) is a
-        # standing decision: news never adds Declared / Exploratory on top of it, even
-        # from a trusted outlet. The label would still read "Ruled out" (it outranks
-        # them), but the stray key fails the status-label tests and blocks the daily
-        # publish (AOC, 2026-12-16). Hold it for a human instead; only a confirmed
-        # review decision can reverse a rule-out.
-        elif (_ESCALATION_KEYS & set(c.keys)) and (_DOWNGRADE_KEYS & set(rec.get("keys", []))):
-            held = _ESCALATION_KEYS & set(c.keys)
-            self.review.append({"name": rec["name"], "headline": c.headline,
-                                "url": c.url, "source": c.source, "date": c.date,
-                                "keys": sorted(held), "note": RULED_OUT_HOLD_NOTE,
-                                "kind": "escalation"})
+                                "keys": sorted(held), "note": note,
+                                "kind": "escalation",
+                                "trusted": bool(getattr(c, "trusted", False))})
         for k in c.keys:
             if k in DOWNGRADES or k in held:
                 continue

@@ -4,7 +4,7 @@
   "items": 622,
   "signal_log_rows": 868,
   "items_in_signal_log": 622,
-  "changed": 141,
+  "changed": 148,
   "changes": [
    {
     "date": "2019-10-04",
@@ -43,6 +43,20 @@
      "earlyState"
     ],
     "now_person": null,
+    "now_keys": [
+     "earlyState"
+    ],
+    "now_dropped": false
+   },
+   {
+    "date": "2025-09-05",
+    "headline": "Buttigieg, Newsom and Vance top way-too-early 2028 New Hampshire poll - Politico",
+    "origin": "evidence",
+    "stored_person": "newsom",
+    "stored_keys": [
+     "earlyState"
+    ],
+    "now_person": "buttigieg",
     "now_keys": [
      "earlyState"
     ],
@@ -481,6 +495,34 @@
     "now_dropped": false
    },
    {
+    "date": "2026-07-23",
+    "headline": "New Hampshire poll puts Ocasio-Cortez ahead of Buttigieg among 2028 Democrats - KXLH News Helena",
+    "origin": "evidence",
+    "stored_person": "buttigieg",
+    "stored_keys": [
+     "earlyState"
+    ],
+    "now_person": "aoc",
+    "now_keys": [
+     "earlyState"
+    ],
+    "now_dropped": false
+   },
+   {
+    "date": "2026-07-24",
+    "headline": "New Hampshire presidential poll puts Ocasio-Cortez ahead of Buttigieg among 2028 hopefuls - Scripps News",
+    "origin": "evidence",
+    "stored_person": "buttigieg",
+    "stored_keys": [
+     "earlyState"
+    ],
+    "now_person": "aoc",
+    "now_keys": [
+     "earlyState"
+    ],
+    "now_dropped": false
+   },
+   {
     "date": "2026-07-30",
     "headline": "Hunter Biden reveals he's 'definitely not running' for office despite media tour - Fox News",
     "origin": "evidence",
@@ -753,6 +795,18 @@
      "earlyState"
     ],
     "now_dropped": false
+   },
+   {
+    "date": "2026-09-22",
+    "headline": "AOC refuses to rule out run against Senate leader Chuck Schumer - The Guardian",
+    "origin": "evidence",
+    "stored_person": "aoc",
+    "stored_keys": [
+     "softConsidering"
+    ],
+    "now_person": null,
+    "now_keys": [],
+    "now_dropped": true
    },
    {
     "date": "2026-09-22",
@@ -1406,6 +1460,18 @@
     "now_dropped": true
    },
    {
+    "date": "2026-11-18",
+    "headline": "U.S. Rep. Jamie Raskin said he is not ruling out a run for president in 2028. Would you vote for him for president? - The Frederick News-Post",
+    "origin": "review:discovery",
+    "stored_person": null,
+    "stored_keys": [
+     "softConsidering"
+    ],
+    "now_person": null,
+    "now_keys": [],
+    "now_dropped": true
+   },
+   {
     "date": "2026-11-19",
     "headline": "Buttigieg allies launch effort to back another presidential run",
     "origin": "evidence",
@@ -1595,6 +1661,20 @@
     "now_person": null,
     "now_keys": [],
     "now_dropped": true
+   },
+   {
+    "date": "2026-11-30",
+    "headline": "Ro Khanna Says Alexandria Ocasio-Cortez's 2028 Presidential Bid Won't Rule Out His Own Chances - indica News",
+    "origin": "evidence",
+    "stored_person": "aoc",
+    "stored_keys": [
+     "softConsidering"
+    ],
+    "now_person": "khanna",
+    "now_keys": [
+     "softConsidering"
+    ],
+    "now_dropped": false
    },
    {
     "date": "2026-12-01",
@@ -1845,6 +1925,20 @@
     "now_dropped": true
    },
    {
+    "date": "2026-12-19",
+    "headline": "Marco Rubio May Skip 2028 Presidential Bid if JD Vance Enters Race as Donor Pressure, Political Risks Loom: Report - Benzinga",
+    "origin": "evidence",
+    "stored_person": "vance",
+    "stored_keys": [
+     "donors"
+    ],
+    "now_person": "rubio",
+    "now_keys": [
+     "donors"
+    ],
+    "now_dropped": false
+   },
+   {
     "date": "2026-12-21",
     "headline": "Did California transplants turn Nevada blue? Here's what the data shows",
     "origin": "evidence",
@@ -1868,7 +1962,7 @@
   "items": 17,
   "signal_log_rows": 868,
   "items_in_signal_log": 17,
-  "changed": 6,
+  "changed": 7,
   "changes": [
    {
     "date": "2026-12-15",
@@ -1930,6 +2024,20 @@
     "now_person": null,
     "now_keys": [],
     "now_dropped": true
+   },
+   {
+    "date": "2026-12-19",
+    "headline": "Marco Rubio May Skip 2028 Presidential Bid if JD Vance Enters Race as Donor Pressure, Political Risks Loom: Report - Benzinga",
+    "origin": "evidence",
+    "stored_person": "vance",
+    "stored_keys": [
+     "donors"
+    ],
+    "now_person": "rubio",
+    "now_keys": [
+     "donors"
+    ],
+    "now_dropped": false
    },
    {
     "date": "2026-12-21",

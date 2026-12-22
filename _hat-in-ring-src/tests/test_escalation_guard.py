@@ -176,12 +176,14 @@ def test_untrusted_exploratory_is_held_but_other_keys_apply(tmp_path):
     assert any(r.get("kind") == "escalation" for r in ds.review)
 
 
-def test_trusted_declared_applies(tmp_path):
+def test_trusted_declared_is_held_for_review(tmp_path):
     c = classify_item(mk("Mitch Landrieu announces 2028 presidential campaign",
                          source="Associated Press"), WATCH)
     ds = Dataset([_rec()], today=date(2026, 10, 19))
     ds.update([c], [], tmp_path / "signals.jsonl")
-    assert derive_status(ds.by_id["landrieu"]["keys"])[1] == "Declared"
+    # AUD-005: even a trusted news Declared is held for review, not applied.
+    assert derive_status(ds.by_id["landrieu"]["keys"])[1] != "Declared"
+    assert any(r.get("kind") == "escalation" for r in ds.review)
 
 
 def test_human_confirmed_escalation_applies(tmp_path):

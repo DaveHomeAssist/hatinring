@@ -89,7 +89,7 @@ def test_formal_bucket_matches_status_label():
         assert (r["bucket"] == "formal") == formal_label, (r["id"], r["bucket"])
 
 
-def test_trusted_escalation_moves_bucket_to_formal(tmp_path):
+def test_trusted_escalation_waits_for_review_and_bucket_stays(tmp_path):
     rec = {"id": "landrieu", "name": "Mitch Landrieu", "party": "Democrat",
            "role": "x", "bucket": "considering", "keys": ["earlyState"],
            "conf": "Medium", "delta": 0, "lastSignal": "2026-09-01",
@@ -101,5 +101,7 @@ def test_trusted_escalation_moves_bucket_to_formal(tmp_path):
                    date="2026-11-30", trusted=True)
     ds = Dataset([rec], today=date(2026, 11, 30))
     ds.update([c], [], tmp_path / "signals.jsonl")
-    assert derive_status(ds.by_id["landrieu"]["keys"])[1] == "Declared"
-    assert ds.by_id["landrieu"]["bucket"] == "formal"
+    # AUD-005: a news escalation is held for review; the bucket does not move.
+    assert derive_status(ds.by_id["landrieu"]["keys"])[1] != "Declared"
+    assert ds.by_id["landrieu"]["bucket"] == "considering"
+    assert any(r.get("kind") == "escalation" for r in ds.review)
