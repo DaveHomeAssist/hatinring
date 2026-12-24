@@ -15,4 +15,4 @@ Status Check Runs "Human Name"):
 
 ## Work queue
 
-Planned work lives in [QUEUE.md](QUEUE.md). Claim a task there with a git commit before starting (see its "How to Claim" header).
+Planned work lives in [QUEUE.md](QUEUE.md). Claim a task there with a git commit before starting (see its "How to Claim" header). Each task is also a row in `DB | Agent Work Queue` in Dave's Notion, the one task list for every agent: add, claim and close the row to match, with the date, the result and a commit or PR link.
