@@ -7,7 +7,7 @@
 4. If the push is rejected, `git pull --rebase origin main` and re-read this file. If someone else claimed your task, drop your claim and pick the next `open` task. Never force-push or overwrite an active claim.
 5. Do the work on a feature branch, open a PR, run the full `pytest -q` in `_hat-in-ring-src` locally, and merge when CI is green (merges and deploys do not wait for Dave's yes, per Dave's Dec 15 rule). No force-push, no `--no-verify`.
 6. Close: mark `[x]`, `status: done`, fill `branch_or_pr` and verification proof in `notes:`, commit `queue: complete Q-XXX (<agent>)`, push. Blocked: `status: blocked`, `claimed_by: none`, exact blocker in `notes:`. Handoff: push the WIP branch, `status: open`, `claimed_by: none`, resume notes plus branch name in `notes:`.
-7. Park as `blocked` (never run autonomously): spending, destructive deletions, external sends, and Notion writes (paused per Dave's Dec 20 rule). One active claim per agent unless tasks are independent. Never remove or disable analytics.
+7. Park as `blocked` (never run autonomously): spending, destructive deletions, and external sends. Notion writes are allowed. One active claim per agent unless tasks are independent. Never remove or disable analytics.
 
 Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definitions: `audit-11-reconciliation.md` (AUD-### IDs below).
 
@@ -151,13 +151,13 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `notes:` Waiting on Dave.
 
 - [ ] **Q-015** — Refresh stale `SFT | Hat In Ring` Notion `Next Step` and Open Items table
-  - `status:` `blocked`
+  - `status:` `open`
   - `claimed_by:` `none`
   - `claimed_at:` `none`
   - `lease_until:` `none`
   - `branch_or_pr:` `none`
   - `done_when:` Notion page reflects current state.
-  - `notes:` Notion writes paused per Dec 20 hold.
+  - `notes:` Unblocked Dec 24: there is no Notion write hold. Dave never asked for one.
 
 - [ ] **Q-016** — AUD-001 14-day deploy-fix watch summary
   - `status:` `blocked`
