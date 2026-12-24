@@ -4187,5 +4187,68 @@
     ],
     "rid": "ee5d09a3d4e6",
     "kind": "denial"
+  },
+  {
+    "name": "Gavin Newsom",
+    "headline": "Newsom Says His Kids Aren’t Ready for Him to Launch a 2028 Campaign - NOTUS",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFRPT2ZHN3k5Ry1HazlQQURrQzI3eVQwdGdDbUdYVFdRaUpfVXhkc1dlbkhMOG80NHZEdmRKMXRwRU1hTnhqay01X29XSUp5dDJmYXI0ZU8wOU5fQVR2ZEk1dUNCUjZmVm15SGwzRXN2eG81b3dvMXVOXy1oTkZlUDV1NzE4TEhpaGRXaDZ6aFZDeW5lVzJmaUl3?oc=5",
+    "source": "NOTUS",
+    "date": "2026-12-23",
+    "keys": [
+      "declared"
+    ],
+    "note": "escalation — needs a trusted source or human review",
+    "kind": "escalation",
+    "rid": "6660ab6ebf36"
+  },
+  {
+    "name": "J.D. Vance",
+    "headline": "RFK Jr. rules out 2028 presidential run and lines up behind JD Vance - The Independent",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHJUMzVvU08zRzBMUV9FdkNFS3FlLVJScHg2c3d2Uk5udE53cER0M3hDelFJRlNEbnlpcUl4ZGJZcjROMmF0djVRM2dBVWZsVnV1cWUzMURIUmJLVFBwM1VGbXFCbmlIdjhNajdxUG5yWmdVTjcyak42dERGLWNsYjFIcF8yTUowamlXSVpKalJuNFFiMXppMGE2NVVtT21wamZHU1JRMEVESkg5bFRPLQ?oc=5",
+    "source": "The Independent",
+    "date": "2026-12-21",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "93c46933491a",
+    "kind": "denial"
+  },
+  {
+    "name": "Steve Bannon",
+    "headline": "Steve Bannon Claims Marco Rubio Will 'Leave the Trump Administration' and Shoots Down Rumors State Sec. Will Run for Prez - AOL.com",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeE41QmVEaXVoN1hrXzYyTE11bFptRWx0MUVPUjZOcDFDd21VVV8tRmhyYzF5bjBEaGNfLWRHOUFGNWxkWFE2b1NoN3V4bDlVdFhzQUFJdks3bjNVdmJkNDl6d3MwcFp6SEJHOVZGbzZSeEpsM2dxVENmUlVSdzA4Sg?oc=5",
+    "source": "AOL.com",
+    "date": "2026-11-16",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "0bce48b5deef",
+    "kind": "denial"
+  },
+  {
+    "name": "Soulja Boy",
+    "headline": "Soulja Boy posts a photo with an American flag to his Instagram. Then he reveals he is exploring a run for the presidency in 2028 - The Mary Sue",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWjZGR0ZkNmhyZGVaUFI3Q3N3Z2NUTXZXY0t6ZHZUZ3RfaHhIUWJjakhOVnFsOXlRbXAxTjA4QjlCVzFMcVFoWjhQNDduUVdIWnF2LVRsVHRaTUlvRGphd0hKRkpremFzazM5T2dtTUswbkRZMWJnUDdTeWt4S3ozcllvTERUTVNUUEhoS1RjcnNYQnRRQXdfY3B3MEZJanBJRGhsdGxKMHJHWVl0OTlHQVJrbk05TTVLb2F0cW9jNkdvT1dLeXR4ZDdXc0U0WWlBT2hsTUpZNWMtOFZuR3JwWHV6bjJ4d3VRbnJqbg?oc=5",
+    "source": "The Mary Sue",
+    "date": "2026-10-12",
+    "keys": [
+      "consideringQuote"
+    ],
+    "rid": "7c78585f9277",
+    "kind": "discovery"
+  },
+  {
+    "name": "Des Moines Register",
+    "headline": "Here's how the new farm bill affects Iowa - The Des Moines Register",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXdhZ0ZhY0dyc3BPaGstNEU3SDBsbERzVTROZ3Z2M0xrNjBWR1F1WEZQb0xnR3RlUjNGRTRlV1hpdlpfQjQtR2JHbXhGc0Q3WUE4Wk1SX2xGbmZDX19ncmdCTlNkaXd5VHc5amtDUzJzUWhLRXFUVXozYXd6Mnl3SW1RWEFPNXcwQ0Zvd1NJMVFBSjlNdkdqR3FFb2ppMGgwOHRRbmFqU1JzVEoxNGo0UkNPNi1ReDF4dHc?oc=5",
+    "source": "The Des Moines Register",
+    "date": "2026-12-21",
+    "keys": [
+      "earlyState"
+    ],
+    "rid": "7d48eb7fd751",
+    "kind": "discovery"
   }
 ]

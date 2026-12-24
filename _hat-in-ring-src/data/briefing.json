@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "movers": [
     {
       "id": "shapiro",
@@ -18,6 +18,15 @@
       "score": 50,
       "tier": 5,
       "statusLabel": "Declared"
+    },
+    {
+      "id": "pritzker",
+      "name": "J.B. Pritzker",
+      "party": "Democrat",
+      "delta": 15,
+      "score": 50,
+      "tier": 3,
+      "statusLabel": "Actively considering"
     },
     {
       "id": "bacon",
@@ -45,20 +54,11 @@
       "score": 0,
       "tier": 0,
       "statusLabel": "Ruled out"
-    },
-    {
-      "id": "buttigieg",
-      "name": "Pete Buttigieg",
-      "party": "Democrat",
-      "delta": 13,
-      "score": 60,
-      "tier": 3,
-      "statusLabel": "Actively considering"
     }
   ],
   "new_filers": [],
   "transitions": [],
-  "review_count": 343,
+  "review_count": 348,
   "totals": {
     "tracked": 41,
     "formal": 3,
