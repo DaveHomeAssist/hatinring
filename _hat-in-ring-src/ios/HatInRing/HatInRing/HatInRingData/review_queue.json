@@ -4250,5 +4250,29 @@
     ],
     "rid": "7d48eb7fd751",
     "kind": "discovery"
+  },
+  {
+    "name": "PODCAST: Iran vows revenge, Ukraine ball",
+    "headline": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-22",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "680255df1ac3",
+    "kind": "discovery"
+  },
+  {
+    "name": "Book of Lives",
+    "headline": "Book of Lives - A Memoir of Sorts - C-SPAN",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSa1pwRXNhbzhTSHhIb2cwejBTRklUcTExM01sdDRuSk1uc0p1dkJlZEliYkRZZ3poakoxTGRnN1hfb3Jt?oc=5",
+    "source": "C-SPAN",
+    "date": "2021-07-09",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "a9020c527c64",
+    "kind": "discovery"
   }
 ]

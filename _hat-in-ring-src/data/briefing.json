@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "movers": [
     {
       "id": "shapiro",
@@ -42,7 +42,7 @@
       "name": "Rand Paul",
       "party": "Republican",
       "delta": 15,
-      "score": 25,
+      "score": 20,
       "tier": 3,
       "statusLabel": "Actively considering"
     },
@@ -58,7 +58,7 @@
   ],
   "new_filers": [],
   "transitions": [],
-  "review_count": 348,
+  "review_count": 350,
   "totals": {
     "tracked": 41,
     "formal": 3,
