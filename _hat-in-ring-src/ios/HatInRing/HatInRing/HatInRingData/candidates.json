@@ -4016,7 +4016,7 @@
     ],
     "conf": "Low",
     "delta": 0,
-    "lastSignal": "2026-11-10",
+    "lastSignal": "2026-12-26",
     "headline": "TIME reported private interest; she publicly denied it",
     "why": "Source conflict resolved toward denial.",
     "quote": "",
@@ -4032,6 +4032,15 @@
         "date": "2025-10-13",
         "headline": "Marjorie Taylor Greene Dodges Questions About 2028 Presidential Run After Podcast Comments - Dallas Express",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS2EzNnpUa0dLYjhMRFBTVHFvQ1VjeUIwMFlnZ0ZHWDBLUlFoVkhFVnpMNDdoMEs5eWVaOGhzQzE3WGR1RnZETlZybklYYnZaSnFieVg1ajVRS2g5NUpFY245Z2V5SlBtZTB2eVhyTldkbVFoWGxVcDRZLWxVY052QV81Y2owX2ZTR29ES2YyVGdXT0hYcUN6VE9MRkdRdERJUVpnR2xqeWx0Uzh1RHJVU1h3S3VlRjF0cEUxV1NqQzVJcEFB?oc=5",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-26",
+        "headline": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+        "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
         "keys": [
           "mediaBlitz"
         ],

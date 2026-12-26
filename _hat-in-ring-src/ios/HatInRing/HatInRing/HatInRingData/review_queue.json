@@ -4274,5 +4274,55 @@
     ],
     "rid": "a9020c527c64",
     "kind": "discovery"
+  },
+  {
+    "name": "Forget the donor calls. The big 2028 con",
+    "headline": "Forget the donor calls. The big 2028 conversations are happening at home. - Politico",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR25hUWpKLWtCYk1EZHJIbm9NUExLMktFcXlqV1NxbF9XVmNyYlFwNS1tdXVzVGlnTTdOY0Z1d0dsWkJXMFZEOGJvYlV2alBQWHItc3oxaHUzR3JuWWJkQmlGbzZ3cjc1LVlyRnpyWE1QeVk4NHcyOWNVcHdycVR0aVFKRm9DTm1iQzVneVNzSkdfTGdCYVhOaV93?oc=5",
+    "source": "Politico",
+    "date": "2026-12-25",
+    "keys": [
+      "donors"
+    ],
+    "rid": "6158e12025e2",
+    "kind": "discovery"
+  },
+  {
+    "name": "Ron DeSantis",
+    "headline": "Ron DeSantis' Rep Denies Florida Governor Is Not Running for President in 2028 Over Fears He Won't Win - Yahoo Lifestyle Canada",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tN1N2bnh1a0l0d2I1alFCbm9tUF93VnBrMy00aVFOUzhPV2hJVVhtWUZOMjM5UGlKc0dURVdpMXl2UUhOZTRxYTNZa3VPbFl3MzFhLXZxYlBVczBKUHA1eE9YWi15NUhjMFRaNXk3QXNVczF0bFVwRXJxMk45dw?oc=5",
+    "source": "Yahoo Lifestyle Canada",
+    "date": "2026-12-21",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "02081b89e31f",
+    "kind": "denial"
+  },
+  {
+    "name": "Tucker Carlson",
+    "headline": "Tucker Carlson Rules Out 2028 Run—As He Bashes Rubio - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd3BKczVVMml6SWg4OE51R3VDUXdibmVZN3dTN3ZvMkhya0ZKc3FuU2tOMHhENjF6VmNEbG1mTkREUE01UTNuVDV5Y09kSHZsMDdLQzBORURvUmxSYl9jYndPSlo5YmY3eXhoMDAtTjdqRm14N0F2bWtpcVRqSTA2YVpZSzlhUnhwTFhqcW44SmFJOVU?oc=5",
+    "source": "Yahoo",
+    "date": "2026-12-14",
+    "keys": [
+      "ruledOut"
+    ],
+    "note": "denial/downgrade — confirm before applying",
+    "rid": "b160a6754bb8",
+    "kind": "denial"
+  },
+  {
+    "name": "Reid Hoffman",
+    "headline": "‘Blue billionaire’ mega-donor Reid Hoffman names 2 Democrats to watch ahead of 2028 who really get AI - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemgtUHE1d08xbHozMUcyVmEzVFhZc3NCTVNXNk9PcmlLc2NYTlNXMW1WWWNydGZ3VjBocFppRExDOENRRzVma1BXeDhBeDRqQTVMY1NLVmJVSzVxdl8tZW9DYnYzTjNTSWFEN3NEQjVuY05Ka1dheDYyRC1hVUhxcmhTWlk1YTdYajV3alJCbUU2eFJpUU9zWEI4a3JNSEtMeWc?oc=5",
+    "source": "Fortune",
+    "date": "2026-12-08",
+    "keys": [
+      "donors"
+    ],
+    "rid": "6af2b2c90367",
+    "kind": "discovery"
   }
 ]
