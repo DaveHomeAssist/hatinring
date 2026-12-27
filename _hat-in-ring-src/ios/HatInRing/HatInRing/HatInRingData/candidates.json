@@ -1084,7 +1084,7 @@
     ],
     "conf": "High",
     "delta": 0,
-    "lastSignal": "2026-12-24",
+    "lastSignal": "2026-12-25",
     "headline": "Khanna finishes another New Hampshire visit as he considers White House run - WMUR",
     "why": "First clear public timeline from the progressive-pragmatist lane.",
     "quote": "We'll look at that after the midterms.",
@@ -1212,6 +1212,15 @@
         ],
         "conf": "High",
         "trusted": true
+      },
+      {
+        "date": "2026-12-25",
+        "headline": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid - PBS",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGlhNHdaNEpfZ0E4bFRKYm1JUGZ3VHc3UXE3QWhianZpb1IzYl9lTTVHc004T1ZYNERRQzV1MGJ1aFV1eldyUzB6bXdwVy1kd3JIaTRLY1lVOE9QWlgtVUVUV3NkMVhaOU9fSGFYMkxPTjVGVUJfa1hYUnNTV0RIYWkxU3RrRUM5VUFWck5SRHllM2lyNkdkVGhndzB6Nm5iRlk4ejZ4ZHNWRWNZMmZlOGRR?oc=5",
+        "keys": [
+          "softConsidering"
+        ],
+        "conf": "Low"
       }
     ],
     "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3FxVTcyc3RiR2xzaXBwNUJ3TDdKTHV1MzJYQS1NLWZSWTcxbDZZdkN3YTFDWmhfRE1VR18zWUt6UDlKdEFySk9kX1pTNHk1ckwzMG1MOU5JUXpadTZrRmJ4dE1OVE4zeXltLUhSNHdNNUp4bUVycUVSQ1ZKYU5xZXhlYk5hMU1mYkE?oc=5",
@@ -3806,11 +3815,12 @@
       "staffing",
       "earlyState",
       "softConsidering",
-      "donors"
+      "donors",
+      "mediaBlitz"
     ],
     "conf": "Medium",
-    "delta": 10,
-    "lastSignal": "2026-12-23",
+    "delta": 5,
+    "lastSignal": "2026-12-26",
     "headline": "Not planning a run; signals support for Vance",
     "why": "Trump floats him as Vance's running mate, not a rival.",
     "quote": "",
@@ -3877,6 +3887,15 @@
         ],
         "conf": "Low",
         "trusted": true
+      },
+      {
+        "date": "2026-12-26",
+        "headline": "Carville says Rubio has 'more skill' than he thought",
+        "url": "https://thehill.com/homenews/campaign/6302754-carville-praises-rubio-skill/",
+        "keys": [
+          "mediaBlitz"
+        ],
+        "conf": "Low"
       }
     ],
     "statusReviewed": {
