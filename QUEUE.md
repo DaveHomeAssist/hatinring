@@ -153,10 +153,10 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `notes:` Waiting on Dave.
 
 - [ ] **Q-015** — Refresh stale `SFT | Hat In Ring` Notion `Next Step` and Open Items table
-  - `status:` `open`
-  - `claimed_by:` `none`
-  - `claimed_at:` `none`
-  - `lease_until:` `none`
+  - `status:` `claimed`
+  - `claimed_by:` `grokbot:wire-desk`
+  - `claimed_at:` `2026-12-28T00:08:00-05:00`
+  - `lease_until:` `2026-12-28T02:08:00-05:00`
   - `branch_or_pr:` `none`
   - `done_when:` Notion page reflects current state.
   - `notes:` Unblocked Dec 24: there is no Notion write hold. Dave never asked for one.
