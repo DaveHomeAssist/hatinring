@@ -152,14 +152,14 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `done_when:` Money panel shows the coverage date as a date only.
   - `notes:` Waiting on Dave.
 
-- [ ] **Q-015** — Refresh stale `SFT | Hat In Ring` Notion `Next Step` and Open Items table
-  - `status:` `claimed`
+- [x] **Q-015** — Refresh stale `SFT | Hat In Ring` Notion `Next Step` and Open Items table
+  - `status:` `done`
   - `claimed_by:` `grokbot:wire-desk`
   - `claimed_at:` `2026-12-28T00:08:00-05:00`
   - `lease_until:` `2026-12-28T02:08:00-05:00`
-  - `branch_or_pr:` `none`
+  - `branch_or_pr:` `main (Notion-only task; claim a6ff3840)`
   - `done_when:` Notion page reflects current state.
-  - `notes:` Unblocked Dec 24: there is no Notion write hold. Dave never asked for one.
+  - `notes:` Done 2026-12-28 (about 12:15 AM ET). Updated https://www.notion.so/3b5255fc8f4481208814c86b6853dfd5 (SFT | Hat In Ring): Next Action and Next Step rewritten to the Dec 28 state, Last Update set to 2026-12-28, and a dated Dec 28 status entry with commit links, live URL and the Dec 15 to 27 watch table appended. The stale Open items (Dec 14) table is no longer on the page (moved Dec 26 to LOG | Hat In Ring | Project page updates, 442255fc8f44814c8efdfa91ca83c0b7, kept as history); the new entry records that its rule-out and money-fix rows are out of date. Re-fetched and verified. Live check: latest.json HTTP 200, as_of 2026-12-27. DB | Agent Work Queue row hatinring/Q-015 left for Sgt Pepper.
 
 - [ ] **Q-016** — AUD-001 14-day deploy-fix watch summary
   - `status:` `blocked`
@@ -168,4 +168,4 @@ Full protocol: `/home/box/Dave/queues/CLAIM-PROTOCOL.md` (box). Audit definition
   - `lease_until:` `none`
   - `branch_or_pr:` `none`
   - `done_when:` Summary of deploy runs Dec 15–28 written after the window ends.
-  - `notes:` Watch window ends Dec 28; green Dec 15 and Dec 17–21 so far.
+  - `notes:` Ledger verified Dec 28, about 12:10 AM ET (gh run list). Dec 15 success (ingest 49526733299, deploy 49527129290). Dec 16 scheduled ingest failed 49782673909 (AOC label test), deploy skipped; fixed and rerun 49804969750, deploy 49805452390. Dec 17 to 21 success every day (deploys 50039388427, 50283176227, 50480140434, 50617484137, 50787779101). Dec 22 scheduled ingest failed 51042182764 (review-queue schema and Rubio tests), deploy skipped; fixed by cdce9755, rerun 51069028102, deploy 51069543571. Dec 23 scheduled ingest failed 51317368561 (tests/test_ingest_health.py::test_trusted_source_zero_three_days_alerts, expected 3 days running, got 4), deploy skipped 51317843711, no same-day rerun; site kept Dec 22 data until Dec 24. Dec 24 to 27 success every day (deploys 51572794194, 51775765783, 51939205209, 52099791288). Day 14, the Dec 28 6:00 AM ET scheduled run, is the final check before closing Q-016.
