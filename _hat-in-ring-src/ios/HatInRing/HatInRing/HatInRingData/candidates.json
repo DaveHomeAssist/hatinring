@@ -1084,7 +1084,7 @@
     ],
     "conf": "High",
     "delta": 0,
-    "lastSignal": "2026-12-25",
+    "lastSignal": "2026-12-30",
     "headline": "Khanna finishes another New Hampshire visit as he considers White House run - WMUR",
     "why": "First clear public timeline from the progressive-pragmatist lane.",
     "quote": "We'll look at that after the midterms.",
@@ -1095,12 +1095,14 @@
     "early_states": {
       "NV": 2,
       "NH": 1,
-      "IA": 2
+      "IA": 2,
+      "SC": 1
     },
     "early_states_last": {
       "NV": "2026-06-13",
       "NH": "2026-07-20",
-      "IA": "2026-10-12"
+      "IA": "2026-10-12",
+      "SC": "2026-12-30"
     },
     "evidence": [
       {
@@ -1219,6 +1221,15 @@
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGlhNHdaNEpfZ0E4bFRKYm1JUGZ3VHc3UXE3QWhianZpb1IzYl9lTTVHc004T1ZYNERRQzV1MGJ1aFV1eldyUzB6bXdwVy1kd3JIaTRLY1lVOE9QWlgtVUVUV3NkMVhaOU9fSGFYMkxPTjVGVUJfa1hYUnNTV0RIYWkxU3RrRUM5VUFWck5SRHllM2lyNkdkVGhndzB6Nm5iRlk4ejZ4ZHNWRWNZMmZlOGRR?oc=5",
         "keys": [
           "softConsidering"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-30",
+        "headline": "Rep. Ro Khanna to court Black voters in South Carolina as he mulls likely presidential bid - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQzZFOGluQmRQS1NNalgtLUttSWUzRVNxN0JHUEM2Z3hCeVIyMVY2dzI2MzVxc2xIajcxUV9RcU1Bc3ZiekRwUURYUG1sRHAwQUdnNm1YOFZhZXJPV3NuZVNMV1ZtZ2hwNncxMTJjRVF3U21tZkZkQmNsRVZkV2VaZDhpR01HLWhwQW8yYXhsQXBZQ1pkbTZiWmdad9IBoAFBVV95cUxOWmJCdE90SXM4Z2ZyTWh3VXhzU1o1ZFo4LUhzd3hrMkE5amI4N3l0anIwZG5RdEF1OVBjZF9saXh4b3d6VHhBUmczVVlTT2s1V1pGNDFEVXAxMFQwaDM4Y2JGWVgxSGFZbl9SLXl2bGhxQmtpZ1BUcWRsSWRNckxzWnF0YVdxQnhLWTVIVVFRVm9tU1FMWmZpLXNzOWp5VnY0?oc=5",
+        "keys": [
+          "earlyState"
         ],
         "conf": "Low"
       }
@@ -3820,7 +3831,7 @@
     ],
     "conf": "Medium",
     "delta": 5,
-    "lastSignal": "2026-12-26",
+    "lastSignal": "2026-12-29",
     "headline": "Not planning a run; signals support for Vance",
     "why": "Trump floats him as Vance's running mate, not a rival.",
     "quote": "",
@@ -3894,6 +3905,15 @@
         "url": "https://thehill.com/homenews/campaign/6302754-carville-praises-rubio-skill/",
         "keys": [
           "mediaBlitz"
+        ],
+        "conf": "Low"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes",
+        "url": "https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/",
+        "keys": [
+          "donors"
         ],
         "conf": "Low"
       }
