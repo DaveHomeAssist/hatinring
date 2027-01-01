@@ -4360,5 +4360,17 @@
     ],
     "rid": "ced4be5115dc",
     "kind": "discovery"
+  },
+  {
+    "name": "Ranking All",
+    "headline": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President - The Intercept",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmltcGktMDdqUVppcDAweVdkLWF1aFM3Wm1pZ3pkWnFQNkxYNU1mQlA2ZVpTRzR4VTJTb3UwbWN1RmtxM0ZpR3l3aUZ2QjhLN25sSVh1YWM3LWktekxtZl82azFqWXZzdVpNRUxWQnVGeGN6cEpBR2xab21NM0dMYXVyRQ?oc=5",
+    "source": "The Intercept",
+    "date": "2027-01-01",
+    "keys": [
+      "ruledOut"
+    ],
+    "rid": "b9442752fd8e",
+    "kind": "denial"
   }
 ]
