@@ -43,7 +43,11 @@ def refresh(records: list[dict], out_path: Path, cycle: int = 2028,
     fetched = 0
     for r in records:
         for fid in (r.get("fec_ids") or []):
-            tot = client.candidate_totals(fid, cycle=cycle)
+            # Pass the caller's clock through so the FEC reporting cycle is
+            # resolved from the same `today` (pipeline --today / tests), not
+            # the wall clock. Before this, a simulated 2026-12-14 refresh
+            # started asking for cycle 2028 once the real date hit 2027.
+            tot = client.candidate_totals(fid, cycle=cycle, today=today)
             if tot:
                 tot["fetched"] = today.isoformat()
                 fin[r["id"]] = tot
