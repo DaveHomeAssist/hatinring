@@ -148,3 +148,39 @@ def test_refresh_degrades_gracefully_and_keeps_prior(tmp_path, caplog):
                             client=client, today=date(2026, 12, 14))
     assert fin == prior                                        # never blanked
     assert "FEC_API_KEY is unset" in caplog.text               # loud, not fatal
+
+
+def test_refresh_resolves_cycle_from_injected_today_not_wall_clock(tmp_path, monkeypatch):
+    """Regression for the 2027-01-01 daily failure: refresh(today=2026-12-14)
+    must ask only for reporting cycle 2026 even when the real clock is in 2027."""
+    import datetime as _dt
+
+    class _Future(_dt.date):
+        @classmethod
+        def today(cls):
+            return cls(2027, 6, 1)
+
+    from hatring import fec as fecmod
+    monkeypatch.setattr(fecmod, "date", _Future)
+    monkeypatch.setattr(money, "date", _Future)
+    fake = _FakeFec()
+    fin = money.refresh([{"id": "greaney", "fec_ids": [GREANEY]},
+                         {"id": "jorgensen", "fec_ids": [JORGENSEN]}],
+                        tmp_path / "financials.json",
+                        client=FecClient(session=fake), today=date(2026, 12, 14))
+    assert [p["cycle"] for _, p in fake.calls] == [2026, 2026]
+    assert fin["greaney"]["receipts"] == pytest.approx(78022.97)
+
+
+def test_refresh_in_2027_tries_2028_then_falls_back_to_2026(tmp_path):
+    """From 2027 the 2028 reporting cycle is open: query 2028 first, fall back
+    to 2026 while 2028 has no rows, so the money panel keeps its figures."""
+    fake = _FakeFec()
+    fin = money.refresh([{"id": "greaney", "fec_ids": [GREANEY]},
+                         {"id": "jorgensen", "fec_ids": [JORGENSEN]}],
+                        tmp_path / "financials.json",
+                        client=FecClient(session=fake), today=date(2027, 1, 1))
+    assert [p["cycle"] for _, p in fake.calls] == [2028, 2026, 2028, 2026]
+    assert fin["greaney"]["cycle"] == 2026
+    assert fin["greaney"]["receipts"] == pytest.approx(78022.97)
+    assert fin["jorgensen"]["receipts"] == pytest.approx(11766.14)

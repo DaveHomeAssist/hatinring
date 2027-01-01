@@ -12,7 +12,7 @@ class _FakeClient:
     def __init__(self, totals):
         self._t = totals
 
-    def candidate_totals(self, fid, cycle=2028):
+    def candidate_totals(self, fid, cycle=2028, today=None):
         return self._t.get(fid)
 
 
