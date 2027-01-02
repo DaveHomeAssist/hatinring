@@ -4372,5 +4372,42 @@
     ],
     "rid": "b9442752fd8e",
     "kind": "denial"
+  },
+  {
+    "name": "Andy Beshear",
+    "headline": "Andy Beshear to announce presidential bid week of Jan. 18 - MS NOW",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcTllZEJXaWpFLU5DSkhHZFZtS2lPSkhMaUNCZHFnR1Eyd2xETXg1VmhpTkdfVkx4OWkxU2dzeU53QldaSVBqZlJWaXVNZldVVGRFS1oyb0pHRTZ3cWd3Njc1QzBjSWtmQ0VRQVNhQUJJaFhNWHc1RFJOaUlNckZnQk1POWJsaEE?oc=5",
+    "source": "MS NOW",
+    "date": "2026-12-31",
+    "keys": [
+      "declared"
+    ],
+    "note": "escalation — needs a trusted source or human review",
+    "kind": "escalation",
+    "rid": "638442b84bb3"
+  },
+  {
+    "name": "‘This is anyone’s game’: Why big Democra",
+    "headline": "‘This is anyone’s game’: Why big Democratic donors are ready to hedge their bets for 2028 - CNN",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1FFRE1ILTJtT3NmX2d6dm5ZaVAtalhlbk1aTkVtTEMzeFR4SDRNeGZOYVNGY3JFMlp6WExjV2JtV2xjYjdKd2U3eUFUajBCdEtfbExhbkpiMEx4elExLXk5eVRxOUhPZXNHaGxlT2I4YmdDdHNEV2hCTTZTOUZGY1VTS1R0UQ?oc=5",
+    "source": "CNN",
+    "date": "2026-12-31",
+    "keys": [
+      "donors"
+    ],
+    "rid": "218cd88913d0",
+    "kind": "discovery"
+  },
+  {
+    "name": "PODCAST: British tobacco ban, Canada tar",
+    "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+    "source": "Reuters",
+    "date": "2027-01-01",
+    "keys": [
+      "mediaBlitz"
+    ],
+    "rid": "10b4066d0c10",
+    "kind": "discovery"
   }
 ]

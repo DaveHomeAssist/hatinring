@@ -432,15 +432,6 @@
     ],
     "evidence": [
       {
-        "date": "2026-08-27",
-        "headline": "Josh Turek says Kamala Harris should not campaign for him",
-        "url": "https://thehill.com/homenews/campaign/6053965-josh-turek-denies-kamala-harris-campaign/",
-        "keys": [
-          "earlyState"
-        ],
-        "conf": "Low"
-      },
-      {
         "date": "2026-08-29",
         "headline": "Democrats on campaign trail divided by Kamala Harris",
         "url": "https://thehill.com/homenews/campaign/6058417-harris-political-viability-concerns/",
@@ -646,6 +637,15 @@
           "consideringQuote"
         ],
         "conf": "Low"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Watch Kamala Harris says she’s ‘actively’ considering a 2028 presidential run - FNC - FOX One",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcG1mWXloSUprVFN2QjhXSVpxVE5XYlBrNV9BWjFUbGZkVUhnREh6MXI5WjBOSnpfRVpUeHVfekdfVk5tVWRxNGFFajAtMmxaYnZJVmJjOVJOMmRpU1Y4NVd0WEpLb3VpWmt6dUZ2S2JBVF96NTVDUzhTa2daQjFxUWlWbnVRaXlvQUcyY0pkYWZZRFR5Q25CMmVja3BCLVdNRHZobGw3Vmh3U1J1U29ha1Exb2Y?oc=5",
+        "keys": [
+          "consideringQuote"
+        ],
+        "conf": "Low"
       }
     ],
     "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1BzWkNZc19aWWh3R2luZFZxWUVJT2oyZFo1LXFzQ0c2aHk1MExoNENNZk5nMkFtaS1lRWZlRXpZanVpUEhRV20tVWtIOF95MGJ4amJ0Mlpqc3lseEtxZ3A0VlVockFVdFN2Wm10eGNJWDVJUUtSd3hIb0FnRDN2VENUUkNMRnh6WGIyc0pTdnZrSmNmclJ4QWY3TDlTdEdKWjVmZkoyeDRBdzhrSWVyUnh5OHh1MDhwUEtLN1VjdDBTOEZn?oc=5",
@@ -790,8 +790,8 @@
       "staffing"
     ],
     "conf": "High",
-    "delta": 10,
-    "lastSignal": "2026-11-02",
+    "delta": 5,
+    "lastSignal": "2026-12-31",
     "headline": "Riding into 2028: on the midterms trail, Beshear eyes a bigger prize",
     "why": "Red-state Democratic governor; cross-country and early-state travel (Iowa, Nevada, Ohio) is fueling open 2028 speculation.",
     "quote": "I'd consider it under the right circumstances.",
